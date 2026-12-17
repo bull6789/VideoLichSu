@@ -13,7 +13,7 @@ Kho này chỉ dùng cho kênh **Hồ Sơ Lịch Sử**. Video truyện ma (Tạ
    - `anh/`: mọi ảnh, đặt tên đúng mã trong prompt (ví dụ `LB_01.jpg` … `LB_27.jpg`, `CHAR_*.jpg`). Khung 16:9, nên dùng cỡ 1920x1080, không có chữ.
    - `am_thanh.mp3`: giọng đọc trọn tập.
    - **Đẩy cuối cùng** một file rỗng `SAN_SANG_DUNG.txt`, nghĩa là đã đủ ảnh và âm thanh, Claude có thể dựng.
-5. **Claude** tự kiểm tra kho 2 lần mỗi ngày, khoảng 8h sáng và 8h tối (giờ Việt Nam). Thấy tập nào có `SAN_SANG_DUNG.txt` mà chưa có `XONG.txt` thì dựng video và đẩy vào `<TenTap>/video/`:
+5. **Claude** tự kiểm tra kho 3 lần mỗi ngày, khoảng 8h sáng, 14h chiều và 20h tối (giờ Việt Nam). Muốn đăng 20:00 cùng ngày thì đẩy đủ đồ trước 13h50. Thấy tập nào có `SAN_SANG_DUNG.txt` mà chưa có `XONG.txt` thì dựng video và đẩy vào `<TenTap>/video/`:
    - `<TenTap>.mp4`: bản ngang 1920x1080 cho YouTube và Facebook, dưới 95MB.
    - `<TenTap>_Shorts_1.mp4`, `_Shorts_2.mp4`, `_Shorts_3.mp4`: 3 clip dọc 1080x1920 cho YouTube Shorts và Facebook Reels.
    - `<TenTap>_TikTok_Doc.mp4`: bản dọc trọn tập cho TikTok, dưới 95MB.
