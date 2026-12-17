@@ -1,0 +1,102 @@
+PROMPT TẠO ẢNH – TAM QUỐC ĐẶC BIỆT: MẶT TỐI – NẠN ĐÓI THỜI TAM QUỐC
+Kênh Hồ Sơ Lịch Sử · Tổng 26 ảnh (1 thẻ nhân vật mới + 25 ảnh cảnh) · Ảnh bìa do Muse tự làm
+
+CÁCH DÙNG
+1. Mỗi ảnh = [KHỐI PHONG CÁCH] + [mô tả nhân vật nếu có] + [prompt cảnh].
+2. Thẻ nhân vật: DÙNG LẠI CHAR_TAO_THAO (tập Lưu Bị). Chỉ cần tạo mới CHAR_TRINH_DUC. Đính kèm thẻ làm ảnh tham chiếu khi tạo cảnh có nhân vật đó.
+3. 16:9, không chữ trong ảnh. Đặt tên file đúng mã (ND_01.jpg…), để trong thư mục anh/ của tập này, gửi kèm CHAR_TAO_THAO.jpg và CHAR_TRINH_DUC.jpg.
+4. Cột "CẮT" là số cảnh tôi sẽ cắt từ một ảnh, nên ảnh cần bố cục RỘNG, nhiều vùng chi tiết để phóng cận.
+5. Phần tôi tự làm đồ họa, không cần ảnh: biểu đồ sổ hộ tịch (năm 157 khoảng 56 triệu → năm 263 khoảng 7,6 triệu → năm 280 hơn 16 triệu), thẻ "sổ sách ≠ người chết", giá thóc "1 hộc = hơn 50 vạn tiền", thẻ "Thế Ngữ: 3 ngày lương", câu thơ Hao Lý Hành, thẻ câu hỏi bình luận, màn kết.
+6. QUAN TRỌNG – AN TOÀN NỘI DUNG: KHÔNG vẽ xác người, máu, thịt người, cảnh ăn thịt, trẻ em gầy trơ xương hay đau đớn. Gợi nỗi đau bằng: cánh đồng nứt nẻ, nồi rỗng, bát không, quạ đen, khói xa, làng bỏ hoang, bóng người từ xa, ánh đèn dầu. Không khí u buồn, trang nghiêm, không kinh dị.
+
+======================================================================
+A. KHỐI PHONG CÁCH (dán ở đầu MỌI prompt) – giữ giống các tập trước
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, muted somber palette (dusty ochre, ash grey, faded crimson, ink blue), subtle paper grain. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: China in the late Eastern Han and early Three Kingdoms period (around 190–220 AD), historically plausible clothing and architecture. Respectful, melancholic, never gory: no corpses, no blood, no injured or starving children. No text, no letters, no captions, no watermark.
+
+======================================================================
+B. THẺ NHÂN VẬT MỚI
+======================================================================
+CHAR_TRINH_DUC – Trình Dục
+Character sheet, full body front and side view on plain beige background: Cheng Yu, tall stern strategist in his fifties, long narrow face, thin long beard, cold sharp eyes, dark grey scholar-official robe with black trim, black official cap, hands hidden in his sleeves.
+
+(Dùng lại: CHAR_TAO_THAO – Tào Tháo. Nhân vật phụ – Đổng Trác, Lã Bố, Viên Thiệu, Táo Chi, Tào Thực, Bùi Tùng Chi – mô tả ngay trong prompt cảnh.)
+
+======================================================================
+C. ẢNH CẢNH (theo thứ tự kịch bản)
+======================================================================
+
+ND_01 | MỞ ĐẦU – CẮT 3 | Đoạn 1 (năm 194, một hộc thóc hơn 50 vạn tiền)
+Prompt: A desolate market in Yan province at dusk: one small sack of grain on a merchant's table guarded by soldiers, in front of it piles of copper coin strings and a rich man's open chest of silk and gold being refused; thin townspeople in ragged clothes watching from a distance; cracked dry earth, a single crow on a roof.
+
+ND_02 | CẮT 2 | Đoạn 1 (quân Tào cạn lương, ba ngày lương bí ẩn)
+Prompt: Night army camp: exhausted soldiers sitting around a large iron cauldron with thin steam, empty rice bowls in their hands; in the background a supply cart arriving under torchlight, its contents covered with a dark cloth; [Cheng Yu] standing beside the cart in shadow. Ominous, quiet.
+
+ND_03 | CẮT 2 | Đoạn 2 (anh hùng trong tiểu thuyết vs trang sử khô khốc)
+Prompt: A historian's desk at night: on the left a colorful illustrated novel open on a heroic battle picture; on the right an old plain bamboo-slip history record, cold and grey, lit by a single oil lamp; a hand closing the novel.
+
+ND_04 | CẮT 3 | Đoạn 3 (sổ hộ tịch năm 157 – thời thịnh)
+Prompt: Busy Han dynasty census office: clerks writing household registers on bamboo slips, long queues of families with children and elders, prosperous town with markets and fields in the background. Warm, lively, peaceful.
+
+ND_05 | CẮT 2 | Đoạn 3 (cùng nơi ấy trăm năm sau – sổ trống)
+Prompt: The same census office ruined and empty: dusty shelves with scattered bamboo slips, one old clerk alone writing in a nearly empty register, through the window an abandoned town with grass growing on the roofs.
+
+ND_06 | CẮT 3 | Đoạn 4 (dân trốn vào núi, làm tá điền cho hào tộc – mất khỏi sổ sách)
+Prompt: Wide landscape: families carrying bundles walking away into misty mountains; on the right a walled fortified manor of a rich clan with many tenant farmers working its fields; a tax official on the road looking at an empty village with a register in hand.
+
+ND_07 | CẮT 3 | Đoạn 5 (chiến tranh – nạn đói – dịch bệnh)
+Prompt: Symbolic triptych in one wide image: on the left a burning battlefield far away with banners; in the middle a cracked dry field under a swarm of locusts darkening the sky; on the right a quiet village with closed doors and white mourning cloths hanging. Grey sky connects all three.
+
+ND_08 | CẮT 3 | Đoạn 6 (Đổng Trác lùa dân, đốt Lạc Dương năm 190)
+Prompt: Luoyang burning at night in the background; an endless column of refugees driven west along a road by cavalry soldiers with whips; Dong Zhuo (huge fat tyrant in black armor and fur) watching from a carriage. People shown from a distance, no blood.
+
+ND_09 | CẮT 2 | Đoạn 6 (Từ Châu 193 – sông Tứ nghẽn dòng)
+Prompt: The Si river in Xu province under a heavy red sunset: the river crowded with floating debris, broken carts, abandoned banners and scattered belongings blocking the flow; empty villages with smoke on both banks; [Cao Cao]'s army banners disappearing on the horizon. Somber, no bodies shown.
+
+ND_10 | CẮT 2 | Đoạn 7 (ruộng bỏ hoang, thóc bị vét sạch)
+Prompt: Soldiers carrying away the last sacks of grain from a farmhouse granary while an old farmer couple watch helplessly; overgrown abandoned rice fields around; a broken plow in the foreground.
+
+ND_11 | CẮT 3 | Đoạn 7 (quân Viên Thiệu ăn dâu, quân Viên Thuật mò ốc)
+Prompt: Split wide scene: on the left, soldiers of Yuan Shao in gold-trimmed armor picking mulberries from trees in a northern orchard and eating them; on the right, soldiers of Yuan Shu wading in a muddy marsh in the south searching for snails and clams. Ironic, sad.
+
+ND_12 | CẮT 3 | Đoạn 8 (Lã Bố đánh úp Duyện Châu, giằng co ở Bộc Dương)
+Prompt: Puyang city walls: Lu Bu (tall, pheasant-feather headdress, red horse, halberd) on the walls with his troops; outside [Cao Cao]'s besieging army camped in long lines, tired; both camps with almost empty supply wagons.
+
+ND_13 | CẮT 2 | Đoạn 8 (nạn châu chấu)
+Prompt: A gigantic swarm of locusts covering the sky over golden fields, farmers waving cloths desperately, crops being stripped bare; [Cao Cao] on horseback on a hill watching in shock.
+
+ND_14 | CẮT 3 | Đoạn 9 (thư Viên Thiệu, Trình Dục can ngăn)
+Prompt: [Cao Cao]'s command tent: [Cao Cao] holding a letter with a hesitant face; a messenger of Yuan Shao kneeling; [Cheng Yu] stepping forward firmly, speaking with conviction, one hand raised. Tense decision moment.
+
+ND_15 | CẮT 2 | Đoạn 10 (Trình Dục về quê Đông A lấy lương)
+Prompt: The county town of Dong'a at dawn: [Cheng Yu] on horseback leading soldiers through the town gate; villagers hiding behind doors and shutters, watching fearfully; soldiers loading carts. Cold, threatening atmosphere.
+
+ND_16 | CẮT 2 | Đoạn 10 (Bùi Tùng Chi chép lại lời Thế Ngữ)
+Prompt: Southern dynasties scholar Pei Songzhi (elderly, white beard, simple scholar robe) writing annotations by candlelight, surrounded by stacks of old books and scrolls; on his desk an old book with a dark stain on its cover, as if holding a dark secret.
+
+ND_17 | CẮT 2 | Đoạn 11 (Thế Ngữ không đáng tin bằng chính sử – Tào Phi định phong Tam công)
+Prompt: Grand Wei palace hall: Emperor Cao Pi (young emperor in black and gold robe) on the throne holding a decree; an empty place in the row of high ministers where old [Cheng Yu] should stand, with mourning white cloth on a stand nearby.
+
+ND_18 | CẮT 2 | Đoạn 12 (ranh giới mỏng manh)
+Prompt: Close-up symbolic still life: an empty iron cauldron on cold ashes in a deserted army camp, a single wooden ladle, a broken bowl, a crow perched on the cauldron's rim; night fog.
+
+ND_19 | CẮT 3 | Đoạn 13 (đồn điền Hứa Hạ năm 196)
+Prompt: Hopeful scene at Xuchang: soldiers and returned refugees plowing fields together with oxen, new irrigation channels, granaries being built; [Cao Cao] and the official Zao Zhi (middle-aged official with a scroll) inspecting the fields; spring green colors returning.
+
+ND_20 | CẮT 2 | Đoạn 13 (kho lương đầy – ai nuôi được quân thì thắng)
+Prompt: Huge granaries full of grain sacks, carts of grain rolling toward a well-fed marching Wei army with fresh banners; [Cao Cao] standing on the granary steps looking at the army with satisfaction.
+
+ND_21 | CẮT 3 | Đoạn 14 (đại dịch năm 217)
+Prompt: A northern town under grey sky: many houses with white mourning cloths hanging on doors, a funeral procession of people in white walking slowly in the distance, a doctor with a medicine box at a doorway. Quiet, mournful, no bodies shown.
+
+ND_22 | CẮT 2 | Đoạn 14 (Tào Thực và các văn nhân Kiến An)
+Prompt: An elegant study: young poet Cao Zhi (handsome prince in light robe) writing a mourning essay by lamplight, tears in his eyes; on the wall a painting of a scholars' gathering with seven poets, four of their seats now empty with white cloths.
+
+ND_23 | CẮT 3 | Đoạn 15 (Tào Tháo viết Hao Lý Hành)
+Prompt: [Cao Cao] alone at night at the edge of his army camp, writing a poem on a scroll on a field table; in front of him a vast silent plain with abandoned villages, no light, no chickens, only wind; his armor hanging beside him. Lonely, reflective.
+
+ND_24 | CẮT 2 | Đoạn 16 (những người không có tên)
+Prompt: A long road at dawn with silhouettes of ordinary people walking far away in mist: farmers, old people, carriers, all small and nameless against a vast landscape; a fallen old register book lying open on the road, its pages blowing in the wind.
+
+ND_25 | CẮT 2 | Đoạn 17 (câu hỏi bình luận – kết)
+Prompt: Split image: on the left [Cao Cao] in armor pointing a sword at a battle map; on the right the same [Cao Cao] holding a handful of grain over a full granary. Dim historian's lamp light.
