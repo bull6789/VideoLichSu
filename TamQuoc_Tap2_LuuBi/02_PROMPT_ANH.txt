@@ -1,0 +1,111 @@
+PROMPT TẠO ẢNH – TAM QUỐC TẬP 2: LƯU BỊ CHỈ BIẾT KHÓC HAY LÀ KIÊU HÙNG?
+Kênh Hồ Sơ Lịch Sử · Tổng 29 ảnh (2 thẻ nhân vật mới + 27 ảnh cảnh) · Ảnh bìa do Muse tự làm
+
+CÁCH DÙNG
+1. Mỗi ảnh = [KHỐI PHONG CÁCH] + [mô tả nhân vật nếu có] + [prompt cảnh].
+2. Thẻ nhân vật: DÙNG LẠI CHAR_LUU_BI (tập 1) và CHAR_QUAN_VU (tập Quan Vũ – Đức Thánh Trần) để giữ mặt nhân vật giống các tập trước. Chỉ cần tạo mới 2 thẻ: CHAR_TAO_THAO, CHAR_TRUONG_PHI. Đính kèm thẻ làm ảnh tham chiếu khi tạo cảnh có nhân vật đó.
+3. 16:9, không chữ trong ảnh. Đặt tên file đúng mã (LB_01.jpg…), để trong thư mục anh/ của tập này. Gửi kèm CHAR_LUU_BI.jpg, CHAR_QUAN_VU.jpg, CHAR_TAO_THAO.jpg, CHAR_TRUONG_PHI.jpg.
+4. Cột "CẮT" là số cảnh tôi sẽ cắt từ một ảnh, nên ảnh cần bố cục RỘNG, nhân vật đặt ở các vùng khác nhau, đủ chi tiết để phóng cận.
+5. Phần tôi tự làm đồ họa, không cần ảnh: thẻ "Tam Quốc Chí vs Diễn Nghĩa", bản đồ đường chạy của Lưu Bị (Từ Châu → Tào Tháo → Viên Thiệu → Kinh Châu → Ích Châu), dòng thời gian tuổi (47 – 58 – 60 – 62), lời bình của Trần Thọ, thẻ câu hỏi bình luận, màn kết.
+6. Không vẽ máu me; cảnh thua trận chỉ gợi bằng khói, lửa, cờ rách.
+
+======================================================================
+A. KHỐI PHONG CÁCH (dán ở đầu MỌI prompt) – giữ giống các tập trước
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, warm muted palette (ochre, crimson, jade green, ink blue), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: China in the late Eastern Han and Three Kingdoms period (around 190–223 AD), historically plausible Han dynasty clothing, armor and architecture. No text, no letters, no captions, no watermark.
+
+======================================================================
+B. THẺ NHÂN VẬT MỚI
+======================================================================
+CHAR_TAO_THAO – Tào Tháo
+Character sheet, full body front and side view on plain beige background: Cao Cao, short but commanding warlord in his forties, sharp narrow eyes, thin mustache and small pointed beard, confident half-smile, dark purple and black robe with gold trim over light armor, black official cap.
+
+CHAR_TRUONG_PHI – Trương Phi
+Character sheet, full body front and side view on plain beige background: Zhang Fei, big burly general, round fierce eyes, thick bristling black beard, dark skin, black armor with tiger-skin details, holding a long snake spear.
+
+(Dùng lại: CHAR_LUU_BI – Lưu Bị; CHAR_QUAN_VU – Quan Vũ. Nhân vật phụ – Chu Du, Tôn Quyền, Lư Thực, Lữ Bố, Viên Thiệu, Lưu Biểu, Lưu Chương, Hoàng Trung, Hạ Hầu Uyên, Lục Tốn, Trần Thọ – mô tả ngay trong prompt cảnh.)
+
+======================================================================
+C. ẢNH CẢNH (theo thứ tự kịch bản)
+======================================================================
+
+LB_01 | MỞ ĐẦU – CẮT 3 | Đoạn 1 (Tào Tháo: anh hùng thiên hạ chỉ có sứ quân và Tháo)
+Prompt: Plum-wine banquet in a garden pavilion of Xuchang, cloudy sky with a flash of lightning far away: [Cao Cao] leaning back calmly with a wine cup, pointing at [Liu Bei] with a knowing smile; [Liu Bei] across the low table, chopsticks and spoon falling from his hand, eyes wide but face quickly turning calm; green plums on a plate, servants at the edge. Tense, subtle.
+
+LB_02 | CẮT 2 | Đoạn 1 (đổ cho tiếng sấm)
+Prompt: Close, dramatic version of the same pavilion: lightning cracks across the dark sky, [Liu Bei] bending down to pick up his chopsticks while looking up at the sky as if frightened of the thunder; [Cao Cao] in the background watching him closely with narrowed eyes.
+
+LB_03 | CẮT 2 | Đoạn 1 (hình ảnh hậu thế: ông vua hay khóc)
+Prompt: Theatre-like scene: [Liu Bei] in emperor's robe weeping with a handkerchief, kneeling and holding the hand of a calm [Zhuge Liang]-like scholar with a feather fan; dramatic stage lights, a crowd of townspeople in the foreground watching like an opera audience. Slightly ironic mood.
+
+LB_04 | CẮT 3 | Đoạn 2 (Chu Du khuyên Tôn Quyền)
+Prompt: Wu palace hall by the river: Zhou Yu (handsome young commander in red and silver armor, sharp eyes) bowing and speaking earnestly to Sun Quan (young ruler with a purplish beard and green eyes, golden-brown robe) on his throne; through a window in the background, a distant faint vision of [Liu Bei] standing with [Guan Yu] and [Zhang Fei] like a tiger and a bear behind him.
+
+LB_05 | CẮT 2 | Đoạn 3 (hồ sơ hôm nay: hai cuốn sách)
+Prompt: A historian's desk lit by an oil lamp: two old books open side by side, one plain and old (a history record), one colorful with woodblock illustrations of heroes (a novel); between them a small portrait scroll of [Liu Bei] half in light, half in shadow.
+
+LB_06 | CẮT 3 | Đoạn 4 (vườn đào – Diễn Nghĩa)
+Prompt: Peach garden in full pink bloom: [Liu Bei], [Guan Yu] and [Zhang Fei] kneeling before an altar with incense, raising wine bowls in an oath; petals falling; dreamy, idealized, storybook lighting.
+
+LB_07 | CẮT 2 | Đoạn 4 (sử thật: ngủ chung giường, tình như anh em)
+Prompt: Simple army tent at night: [Liu Bei], [Guan Yu] and [Zhang Fei] sitting close together on one wide sleeping mat sharing a small meal and laughing, weapons leaning on the tent wall, a single oil lamp. Warm, brotherly, realistic and humble.
+
+LB_08 | CẮT 3 | Đoạn 4 (giữ đội ngũ qua bao năm thua chạy)
+Prompt: Long retreat through a muddy mountain road in the rain: [Liu Bei] on horseback in front, [Guan Yu] and [Zhang Fei] riding close beside him, a small tired army following with torn banners; determined faces, wide landscape.
+
+LB_09 | CẮT 3 | Đoạn 5 (xuất thân: dệt chiếu, bán giày cỏ)
+Prompt: Poor village market of Zhuo county: young [Liu Bei] (about 15, same face shape and long earlobes) sitting on the ground selling straw sandals and woven mats next to his mother weaving; a big mulberry tree behind their small house. Humble, sunny.
+
+LB_10 | CẮT 2 | Đoạn 5 (học Lư Thực nhưng thích chó ngựa, âm nhạc, áo đẹp)
+Prompt: A scholar's courtyard: old teacher Lu Zhi lecturing with a scroll to bored students; young [Liu Bei] in a fine colorful robe not reading, instead petting a hunting dog and looking at a fine horse outside the gate, a zither nearby.
+
+LB_11 | CẮT 2 | Đoạn 5 (ít nói, vui giận không lộ ra mặt)
+Prompt: Portrait-style scene: adult [Liu Bei] sitting calmly at a table, face unreadable, while around him officers argue loudly and gesture; candlelight casting half his face in shadow. Mysterious.
+
+LB_12 | CẮT 3 | Đoạn 6 (Từ Châu bị Lữ Bố cướp)
+Prompt: City of Xuzhou at night: the fearsome warrior Lu Bu (tall, pheasant-feather headdress, red horse, halberd) storming through the gate with cavalry; in the foreground [Liu Bei] escaping on horseback, looking back at the burning city.
+
+LB_13 | CẮT 3 | Đoạn 6 (nương nhờ Tào Tháo, Viên Thiệu, Lưu Biểu)
+Prompt: Three-part wide image in one scene, like a journey: on the left [Liu Bei] bowing in [Cao Cao]'s palace; in the middle [Liu Bei] bowing before Yuan Shao (proud noble warlord in gold armor); on the right [Liu Bei] being welcomed by old Liu Biao in Jing province with a lake behind. A winding road connects all three.
+
+LB_14 | CẮT 2 | Đoạn 6 (trấn giữ Tân Dã, chờ đợi nhiều năm)
+Prompt: Small border town of Xinye at sunset: [Liu Bei] standing alone on a modest wooden watchtower looking north, his hand touching his thigh, a few soldiers training below; autumn leaves. Melancholic.
+
+LB_15 | CẮT 3 | Đoạn 6–7 (Trường Bản – hơn mười vạn dân theo)
+Prompt: Huge exodus on a dusty road: hundreds of thousands of refugees with ox-carts, baskets, children and old people following [Liu Bei]'s small army; [Liu Bei] on horseback turning back to look at the people with compassion; [Guan Yu] or an officer pointing urgently south. Epic wide shot.
+
+LB_16 | CẮT 2 | Đoạn 7 (kỵ binh Tào Tháo đuổi kịp)
+Prompt: Changban slope: Cao Cao's elite black cavalry thundering down a hill toward the slow column of refugees and carts; dust clouds, panic; [Liu Bei] in the distance forced to flee with a few riders. No blood.
+
+LB_17 | CẮT 2 | Đoạn 6 (bỏ lại vợ con mà chạy)
+Prompt: Aftermath at dusk: an overturned carriage with silk curtains on the road, an empty child's cloth shoe, scattered belongings; far away on a ridge [Liu Bei] on horseback looking back with grief.
+
+LB_18 | CẮT 3 | Đoạn 8 (Lưu Chương mời vào Ích Châu)
+Prompt: Grand welcome at the pass of Yi province: Liu Zhang (plump, gentle ruler in rich blue robe) greeting [Liu Bei] with open arms, banquet tables and musicians, mountains of Shu in the background; [Liu Bei] smiling politely while his officers behind exchange meaningful glances.
+
+LB_19 | CẮT 2 | Đoạn 8 (quay lại đánh người đã mời mình, chiếm Thành Đô 214)
+Prompt: Siege of Chengdu: [Liu Bei]'s army surrounding the city walls with banners; city gate opening as officials walk out to surrender; [Liu Bei] on horseback watching coldly. Strong, unsettling contrast with the earlier welcome.
+
+LB_20 | CẮT 3 | Đoạn 9 (Hán Trung – Hoàng Trung chém Hạ Hầu Uyên ở núi Định Quân)
+Prompt: Mount Dingjun battle: old general Huang Zhong (white beard, golden armor, big saber) charging down the mountain slope with drums beating; Xiahou Yuan (Wei general in dark armor) caught on the lower ground; [Liu Bei] commanding from a hilltop with a war flag. Epic.
+
+LB_21 | CẮT 2 | Đoạn 9 (Tào Tháo rút khỏi Hán Trung)
+Prompt: [Cao Cao] at night in his tent, frowning over a map of Hanzhong on the table, a messenger kneeling with bad news; outside, his army packing and marching away along a mountain road.
+
+LB_22 | CẮT 2 | Đoạn 9 (xưng Hán Trung Vương, 58 tuổi)
+Prompt: Coronation ceremony on an altar in Hanzhong: [Liu Bei], now older with grey in his beard, in king's robes and crown, officials and generals kneeling, red banners; golden light.
+
+LB_23 | CẮT 3 | Đoạn 10 (mất Quan Vũ, Trương Phi bị ám sát, xưng đế)
+Prompt: Dark palace hall: [Liu Bei] in emperor's robe sitting alone on the throne, holding a green headscarf and a broken spear tip, grief and anger on his face; behind him two empty places where [Guan Yu] and [Zhang Fei] used to stand, marked by their weapons leaning on the pillars.
+
+LB_24 | CẮT 3 | Đoạn 10 (Di Lăng – Lục Tốn hỏa công)
+Prompt: Yiling, summer night: a long line of Shu army camps in a forest along the river set on fire; Wu soldiers with fire arrows; young strategist Lu Xun (calm scholar-general in white and blue) watching from a boat; [Liu Bei] fleeing on horseback through flames. Dramatic.
+
+LB_25 | CẮT 2 | Đoạn 10 (về Bạch Đế, qua đời 223)
+Prompt: Baidi City on a cliff above the Yangtze river gorge at dusk; inside a dim room, old [Liu Bei] lying ill, holding the hand of a kneeling scholar with a feather fan; a young prince standing nearby. Quiet, tragic.
+
+LB_26 | CẮT 3 | Đoạn 11–13 (Trần Thọ đánh giá; Diễn Nghĩa đối trọng Tào Tháo)
+Prompt: Split symbolic image: on the left, historian Chen Shou (Jin dynasty scholar) writing by lamplight; in the center, a large balance scale with [Cao Cao] (cunning, in dark robe, shadows) on one side and [Liu Bei] (kind, in bright light, holding a tear-stained handkerchief) on the other; on the right, novelist Luo Guanzhong (Ming scholar) painting the scene on a scroll.
+
+LB_27 | CẮT 2 | Đoạn 14 (sự thật đáng sợ hơn – kết)
+Prompt: [Liu Bei] in emperor's robe standing on a high cliff over the land of Shu at sunrise, calm unreadable face; his long shadow on the ground behind him is shaped like a crouching tiger. Powerful, mysterious.
