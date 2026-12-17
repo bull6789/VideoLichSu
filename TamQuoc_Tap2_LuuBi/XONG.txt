@@ -1,0 +1,19 @@
+DA DUNG XONG - TamQuoc_Tap2_LuuBi (Luu Bi chi biet khoc hay la kieu hung?)
+Ngay dung: 17/12/2026. Can cau: 89 cau, 0 cau lech, giong doc 480,7 giay.
+
+File trong video/:
+- TamQuoc_Tap2_LuuBi.mp4            ban ngang 1920x1080, 8:03, 85,4 MB (YouTube, Facebook)
+- TamQuoc_Tap2_LuuBi_Shorts_1.mp4   doc 1080x1920, 0:45, 11,4 MB
+    Tieu de: "LƯU BỊ CHỈ BIẾT KHÓC? / SAO TÀO THÁO PHẢI SỢ?"
+    Doan 0:00,9 - 0:44,6: Tao Thao noi anh hung thien ha chi co su quan va Thao, Luu Bi danh roi thia dua, do cho tieng sam.
+- TamQuoc_Tap2_LuuBi_Shorts_2.mp4   doc 1080x1920, 0:42, 10,7 MB
+    Tieu de: "LƯU BỊ ĐÁNH CHÍNH / NGƯỜI ĐÃ MỜI MÌNH?"
+    Doan 3:56,6 - 4:37,3: Luu Chuong moi vao Ich Chau, Luu Bi quay lai danh, chiem tron Ich Chau nam 214.
+- TamQuoc_Tap2_LuuBi_Shorts_3.mp4   doc 1080x1920, 0:44, 11,1 MB
+    Tieu de: "KẾT NGHĨA VƯỜN ĐÀO / LÀ HƯ CẤU?"
+    Doan 1:23,0 - 2:05,6: vuon dao la hu cau, su that ngu chung mot giuong, giu duoc Quan Vu - Truong Phi qua bao nam thua chay.
+- TamQuoc_Tap2_LuuBi_TikTok_Doc.mp4 doc 1080x1920 tron tap, 8:03, 79,7 MB
+    Tieu de: "LƯU BỊ CHỈ BIẾT KHÓC? / HAY LÀ KIÊU HÙNG?"
+
+Hook man ngang: "LƯU BỊ CHỈ BIẾT KHÓC? / VẬY SAO TÀO THÁO PHẢI SỢ?"
+Ke hoach dung: plan.py (cung thu muc).
