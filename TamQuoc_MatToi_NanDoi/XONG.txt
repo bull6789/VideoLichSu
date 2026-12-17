@@ -1,0 +1,20 @@
+DA DUNG XONG - TamQuoc_MatToi_NanDoi (Mat toi thoi Tam Quoc: nan doi)
+Ngay dung: 18/12/2026. Can cau: 86 cau, 1 cau lech nho (cau ngan "Tào Tháo." - khong anh huong), giong doc 404,5 giay.
+
+File trong video/:
+- TamQuoc_MatToi_NanDoi.mp4            ban ngang 1920x1080, 6:47, 86,0 MB (YouTube, Facebook)
+- TamQuoc_MatToi_NanDoi_Shorts_1.mp4   doc 1080x1920, 0:40, 10,0 MB
+    Tieu de: "BA NGÀY LƯƠNG BÍ ẨN / CỦA QUÂN TÀO THÁO"
+    Doan 0:00,8 - 0:39,6: nam 194 mot hoc thoc hon 50 van tien, quan Tao can luong, ba ngay luong lan thit nguoi; ho so mo mat toi ma tieu thuyet khong ke.
+- TamQuoc_MatToi_NanDoi_Shorts_2.mp4   doc 1080x1920, 0:51, 12,6 MB
+    Tieu de: "MƯU SĨ TÀO THÁO / VÀ TRANG SỬ ĐEN TỐI"
+    Doan 3:29,8 - 4:19,4: The Ngu (Bui Tung Chi trich) chep Trinh Duc lay luong o Dong A, mat danh vong; sach khong noi gi them, do tin cay kem chinh su.
+- TamQuoc_MatToi_NanDoi_Shorts_3.mp4   doc 1080x1920, 0:52, 13,5 MB
+    Tieu de: "TAM QUỐC GIẾT / 9/10 DÂN SỐ?"
+    Doan 0:39,6 - 1:30,3: so ho tich 56 trieu -> 7,6 trieu -> hon 16 trieu; so sach chi ghi nguoi nop thue, dan bien mat khoi so chu khong phai ai cung chet.
+- TamQuoc_MatToi_NanDoi_TikTok_Doc.mp4 doc 1080x1920 tron tap, 6:47, 81,7 MB
+    Tieu de: "MẶT TỐI THỜI TAM QUỐC / NẠN ĐÓI MÀ TIỂU THUYẾT KHÔNG KỂ"
+
+Hook man ngang: "NĂM 194 · QUÂN TÀO THÁO CẠN LƯƠNG / BA NGÀY LƯƠNG BÍ ẨN?"
+Man ket: "Hồ sơ tiếp theo" de chung la DANG KY KENH (chua biet ten tap sau).
+Ke hoach dung: plan.py (cung thu muc).
