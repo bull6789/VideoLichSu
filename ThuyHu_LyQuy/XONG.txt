@@ -1,0 +1,21 @@
+DA DUNG XONG - ThuyHu_LyQuy (Ly Quy - Hac Toan Phong co thuc su la anh hung?) - khuon ngoi thu hai, vai "ban" = Ly Quy
+Ngay dung: 20/12/2026 (Claude, tu dong). Can cau: 82 cau, 0 cau lech, giong doc 292,5 giay (+17,7 giay ngat nghi theo ghi chu).
+
+File trong video/ (dung 3 file):
+- ThuyHu_LyQuy.mp4               ban ngang 1920x1080, 5:13, 87,8 MB (YouTube, Facebook) - dang 20:00
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Là Hắc Toàn Phong Lý Quỳ? Anh Hùng Hay Con Dao Của Tống Giang"
+- ThuyHu_LyQuy_Shorts_1.mp4      doc 1080x1920, 0:38, 10,1 MB (Shorts, Reels) - dang 11:30
+    Doan 0:00,6 - 0:37,8 (cau 0-7): "Nguoi doi goi ban la Hac Toan Phong... ban co thuc su la anh hung?"
+    -> Ly Quy da den, hai cay bua, danh chet nguoi, bo tron den Giang Chau -> ten "con gio loc den".
+    Chu tren clip: "HẮC TOÀN PHONG LÝ QUỲ / CÓ THẬT LÀ ANH HÙNG?"
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Là Hắc Toàn Phong – Kẻ Ai Cũng Tránh? #Shorts"
+- ThuyHu_LyQuy_TikTok_Doc.mp4    doc 1080x1920 tron tap, 5:12, 81,8 MB (TikTok)
+    Chu tren clip: "NGƯỜI ĐỜI GỌI BẠN LÀ / HẮC TOÀN PHONG"
+
+Hook man ngang: "NGƯỜI ĐỜI GỌI BẠN LÀ HẮC TOÀN PHONG / NHƯNG BẠN CÓ PHẢI ANH HÙNG?"
+Nhan tren hinh: TIEU THUYET · THUY HU (cac doan ve ban/Ly Quy), SU THAT (Tong Giang co that, 36 nguoi, dau hang trieu dinh).
+Do hoa: Nguoi that - nguoi khong co that (Tong Giang vs Ly Quy), Ho so Hac Toan Phong, Phan quyet ANH HUNG hay CON DAO, man ket.
+Am thanh: nen u am, trong tran, bua chem, gio rit, tim dap theo ghi chu; them whoosh (cu lat), impact ("ruou ay co doc"), chuong.
+Hinh: khong co mau/xac; doan Chu Dong chi dung anh Chu Dong cam den long, khong co dua tre.
+LUU Y KHI DANG: Vai "ban" la Ly Quy - nhan vat TIEU THUYET Thuy Hu, chinh su khong ghi chep. Can ghi ro trong mo ta khi dang.
+Ke hoach dung: plan.py (cung thu muc).
