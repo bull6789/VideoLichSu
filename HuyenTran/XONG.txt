@@ -1,0 +1,20 @@
+DA DUNG XONG - HuyenTran (Se ra sao neu ban la thi nu cua cong chua Huyen Tran?) - khuon ngoi thu hai
+Ngay dung: 19/12/2026. Can cau: 80 cau, 0 cau lech, giong doc 317,6 giay.
+
+File trong video/ (dung 3 file):
+- HuyenTran.mp4               ban ngang 1920x1080, 5:20, 86,4 MB (YouTube, Facebook) - dang 20:00
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Là Thị Nữ Của Công Chúa Huyền Trân?"
+- HuyenTran_Shorts_1.mp4      doc 1080x1920, 0:41, 9,9 MB (Shorts, Reels) - dang 11:30
+    Doan 2:12,1 - 2:52,2: "Su Viet chep theo tuc Chiem, vua mat thi vuong hau phai len gian hoa thieu..."
+    -> nguoi thi nu dem coc go -> lich su tranh cai -> ket o cau hoi "vi sao trieu Tran voi dua nang ve?"
+    Chu tren clip: "CÔNG CHÚA HUYỀN TRÂN / SẮP LÊN GIÀN THIÊU?"
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Phải Nhìn Công Chúa Huyền Trân Chờ Lên Giàn Thiêu? #Shorts"
+- HuyenTran_TikTok_Doc.mp4    doc 1080x1920 tron tap, 5:20, 81,2 MB (TikTok)
+    Chu tren clip: "SẼ RA SAO NẾU BẠN LÀ / THỊ NỮ CỦA HUYỀN TRÂN?"
+
+Hook man ngang: "SẼ RA SAO NẾU BẠN LÀ THỊ NỮ CỦA HUYỀN TRÂN / VÀ NÀNG SẮP LÊN GIÀN THIÊU?"
+Nhan tren hinh: HU CAU (vai ban), SU THAT (Su chep, Toan thu), TRUYEN THUYET (cua bien Tu Dung - Tu Hien),
+  chu "Da su · than tich" cho doan Trau Son / Ho Son.
+Do hoa: sinh le chau O - chau Ly, lich su tranh cai, binh luan ANH HUNG hay NAN NHAN, man ket.
+LUU Y KHI DANG: Vai "ban" la hu cau - can ghi ro trong mo ta khi dang.
+Ke hoach dung: plan.py (cung thu muc).
