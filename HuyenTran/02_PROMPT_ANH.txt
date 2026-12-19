@@ -1,0 +1,76 @@
+PROMPT TẠO ẢNH – SẼ RA SAO NẾU BẠN LÀ THỊ NỮ CỦA CÔNG CHÚA HUYỀN TRÂN?
+Kênh Hồ Sơ Lịch Sử · Khuôn ngôi thứ hai · Tổng 17 ảnh (3 thẻ nhân vật + 14 ảnh cảnh) · Ảnh bìa do Muse tự làm
+
+CÁCH DÙNG
+1. Mỗi ảnh = [KHỐI PHONG CÁCH] + [mô tả nhân vật nếu có] + [prompt cảnh].
+2. Tạo 3 thẻ nhân vật trước, đính kèm làm ảnh tham chiếu khi tạo cảnh có nhân vật đó. Nhân vật "bạn" (thị nữ) phải giữ đúng một khuôn mặt và trang phục trong cả tập.
+3. 16:9, nên 1920x1080, không chữ trong ảnh. Đặt tên file đúng mã (HT_01.jpg…), để trong thư mục anh/ của tập này, gửi kèm 3 file CHAR_*.jpg.
+4. Cột "CẮT" là số khung tôi sẽ cắt từ một ảnh, nên ảnh cần bố cục RỘNG, nhiều chi tiết (mặt người, tay, dải lụa, đồ vật) để phóng cận.
+5. Phần tôi tự làm đồ họa, không cần ảnh: bản đồ châu Ô – châu Lý (Thuận Châu – Hóa Châu), dòng thời gian 1301 → 1306 → 1307 → 1308, thẻ "SỬ THẬT / TRUYỀN THUYẾT / DÃ SỬ", thẻ câu hỏi chọn phe (ANH HÙNG hay NẠN NHÂN?), màn kết.
+6. TRANG PHỤC: người Đại Việt thời Trần (thế kỷ 13–14): áo giao lĩnh cổ chéo, váy dài, tóc búi cài trâm, khăn vấn; quan lại áo bào cổ tròn, mũ thấp kiểu Việt; cung điện gỗ mái cong kiểu Việt. Người Chiêm Thành (Champa): sà rông/váy quấn, áo ngắn, nhiều trang sức vàng, mũ miện nhọn cho vua và hoàng hậu; cung điện và tháp Chăm gạch đỏ chạm khắc, tượng thần Ấn Độ giáo, hàng dừa và biển. KHÔNG dùng kiểu cổ trang phim Trung Quốc cho người Việt.
+7. Không vẽ người bị thiêu, không vẽ lửa cháy trên người. Giàn hỏa chỉ là giàn gỗ, củi chưa đốt.
+
+======================================================================
+A. KHỐI PHONG CÁCH (dán ở đầu MỌI prompt) – giữ giống các tập trước
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, warm muted palette (ochre, crimson, jade green, ink blue, Champa red brick), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: Đại Việt under the Trần dynasty and the Champa kingdom, early 14th century. Vietnamese wear cross-collar "giao lĩnh" robes, long skirts, hair in buns with hairpins; Cham people wear wrap skirts, short tops, gold jewelry, pointed crowns for royalty; Cham red-brick towers and palm trees. NOT Chinese costume for Vietnamese characters. No one burning, no blood. No text, no letters, no captions, no watermark.
+
+======================================================================
+B. THẺ NHÂN VẬT
+======================================================================
+CHAR_BAN – Thị nữ ("bạn")
+Character sheet, full body front and side view on plain beige background: a young Vietnamese palace maid of the Trần dynasty, about 20, kind loyal face with worried eyes, hair in a simple low bun with a wooden pin, plain light brown cross-collar áo giao lĩnh over a dark long skirt, a thin white silk ribbon tied around her wrist.
+
+CHAR_HUYEN_TRAN – Công chúa Huyền Trân
+Character sheet, full body front and side view on plain beige background: Princess Huyền Trân of the Trần dynasty, about 19, beautiful gentle face with sad dignified eyes, long black hair in an elegant bun with a long white silk ribbon and gold hairpins, ivory and pale pink layered cross-collar silk robe with fine embroidery. Also a second outfit on the side: Cham queen dress with gold jewelry and a small pointed golden crown.
+
+CHAR_TRAN_KHAC_CHUNG – Trần Khắc Chung
+Character sheet, full body front and side view on plain beige background: Trần Khắc Chung, Vietnamese envoy-official in his forties, clever calm face, thin mustache and small beard, watchful eyes, dark green round-collar official robe with a belt, low black Vietnamese official hat, holding a mourning scroll.
+
+(Nhân vật phụ mô tả ngay trong prompt cảnh: Thượng hoàng Trần Nhân Tông, vua Trần Anh Tông, vua Chiêm Chế Mân, quan Chiêm, lính Chiêm.)
+
+======================================================================
+C. ẢNH CẢNH (theo thứ tự kịch bản)
+======================================================================
+
+HT_01 | KHUNG MỞ ĐẦU / BÌA – CẮT 3 | Đoạn 1 (hook)
+Prompt: [the maid "bạn"] in the foreground, large on the left third of the frame, clutching a white silk ribbon to her chest, face pale and terrified; behind her in a Champa palace courtyard at dusk, a tall wooden pyre platform with stacked firewood (not burning) being built by workers, red-brick Cham towers and palm trees; [Princess Huyền Trân] in Cham queen dress seen far away at a window. Leave clear sky space at the top right for big title text.
+
+HT_02 | CẮT 3 | Đoạn 2 (tiễn nàng lên thuyền – triều đình bàn sau rèm)
+Prompt: Trần dynasty throne hall: young emperor Trần Anh Tông on the throne, officials arguing over a large map spread on the floor; behind a bamboo curtain at the side, [the maid "bạn"] and [Princess Huyền Trân] listening silently, the princess's face half hidden.
+
+HT_03 | CẮT 2 | Đoạn 2 (Thượng hoàng thăm Chiêm năm 1301, lời hẹn gả)
+Prompt: Champa royal hall with red-brick carved walls: retired emperor Trần Nhân Tông (elderly, in simple monk-like brown robe) seated as an honored guest, Cham king Chế Mân (strong man in his forties, gold crown, bare chest with gold jewelry) bowing respectfully and offering gifts; dancers and musicians in the background.
+
+HT_04 | CẮT 3 | Đoạn 3 (sính lễ hai châu Ô, Lý)
+Prompt: Cham envoys kneeling before the Trần court, presenting a scroll and a model of land with rivers and mountains on a tray; officials in Vietnamese robes accepting; outside the window a coastline and green hills.
+
+HT_05 | CẮT 3 | Đoạn 3 (đêm trước khi đi – dải lụa trắng)
+Prompt: Night in the princess's chamber lit by a single oil lamp: [Princess Huyền Trân] untying the white silk ribbon from her hair and placing it into the hands of [the maid "bạn"] who kneels in tears; packed wedding chests around them.
+
+HT_06 | CẮT 3 | Đoạn 4 (thuyền rời bến – cửa biển)
+Prompt: Dawn at a river mouth by the sea: a decorated wedding fleet with red sails leaving the shore; [Princess Huyền Trân] standing at the bow in bridal robes, [the maid "bạn"] behind her; on the shore, Vietnamese officials and soldiers watching; misty, melancholic.
+
+HT_07 | CẮT 3 | Đoạn 4 (cung Chiêm – vương hậu Paramecvari – bị dò xét)
+Prompt: Champa palace interior with carved red-brick walls and Hindu statues: [Princess Huyền Trân] in Cham queen dress and golden crown sitting among Cham court ladies who whisper behind fans; [the maid "bạn"] standing behind her, carefully watching the faces of the courtiers.
+
+HT_08 | CẮT 3 | Đoạn 5 (Chế Mân mất – trống tang – giàn gỗ dựng lên)
+Prompt: Champa palace courtyard under grey sky: funeral drums, monks and mourners in white; workers raising a tall wooden pyre platform with logs and stacked firewood (not burning); [the maid "bạn"] at a window counting the wooden posts with her fingers, terrified.
+
+HT_09 | CẮT 2 | Đoạn 6 (tranh cãi lịch sử)
+Prompt: A modern historian's desk: an old Vietnamese history book and an old Champa stone inscription rubbing side by side, a magnifying glass, a question-mark-shaped shadow cast by the lamp; through the window a red-brick Cham tower.
+
+HT_10 | CẮT 3 | Đoạn 7 (Trần Khắc Chung sang viếng tang)
+Prompt: Champa funeral hall: [Trần Khắc Chung] in mourning attire bowing formally before the late king's altar, Cham officials watching him suspiciously; [Princess Huyền Trân] in white mourning clothes sitting still; [the maid "bạn"] behind her, gripping the white silk ribbon so hard her knuckles turn white.
+
+HT_11 | CẮT 2 | Đoạn 7 (đêm chờ – giàn gỗ ngoài sân)
+Prompt: Night: from inside the princess's room, the dark silhouette of the wooden pyre platform in the courtyard under moonlight; [Princess Huyền Trân] sitting motionless on the bed; [the maid "bạn"] sitting on the floor beside her, both awake.
+
+HT_12 | CẮT 3 | Đoạn 8 (bãi biển chiêu hồn – dải lụa bay – nhảy lên thuyền)
+Prompt: Dramatic beach at dawn: an altar for summoning the king's soul on the sand; Cham guards standing a short distance away; a small light boat at the water's edge with Vietnamese rowers; [Princess Huyền Trân] stepping into the boat without looking back; [the maid "bạn"] running through the waves after her; a white silk ribbon flying in the wind toward the boat.
+
+HT_13 | CẮT 3 | Đoạn 9 (một năm lênh đênh – mũi thuyền nhìn về bắc)
+Prompt: Open sea at sunset: a small boat sailing alone; [Princess Huyền Trân] standing at the bow looking north; [the maid "bạn"] sitting nearby; [Trần Khắc Chung] at the stern looking back for pursuing ships on the horizon.
+
+HT_14 | CẮT 3 | Đoạn 10–11 (về nước – chùa Hổ Sơn – câu hỏi)
+Prompt: A quiet mountain temple in northern Vietnam among pine trees at dawn: [Princess Huyền Trân] as a Buddhist nun in a simple brown robe, head covered, ringing a temple bell; an old map of Đại Việt with the two new provinces painted on a wall scroll in the side hall; [the maid "bạn"], older now, sweeping the temple yard, a faded white ribbon tied to a branch beside her.
