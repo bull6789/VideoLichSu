@@ -20,6 +20,14 @@ Kho này chỉ dùng cho kênh **Hồ Sơ Lịch Sử**. Video truyện ma (Tạ
    - Cuối cùng đẩy `XONG.txt` (có ghi nội dung từng clip).
 6. **Muse** lấy video trong `video/` về, tự viết tiêu đề, nội dung đăng, hashtag, bình luận ghim và đăng lên các nền tảng. Đăng xong thì **Muse tự xóa video** khỏi kho. Claude không xóa gì trong kho.
 
+## Khuôn ngôi thứ hai (từ các tập viết sau 19/12/2026)
+- Tập chính dài khoảng 4–5 phút (khoảng 800–1.000 từ), mở đầu "Sẽ ra sao nếu bạn là…". Vai "bạn" là **hư cấu**, phải ghi rõ trong mô tả khi đăng; chi tiết sử thật được đánh dấu "Sử chép…", và trên hình có nhãn SỬ THẬT / HƯ CẤU / TRUYỀN THUYẾT.
+- Mỗi tập khoảng **15–18 ảnh**. Ảnh số 01 luôn là nhân vật "bạn" ở tiền cảnh, vẻ mặt lo lắng, bối cảnh sự kiện phía sau, để làm khung mở đầu và bìa.
+- Giọng đọc vẫn giọng 3, tốc độ 95, đọc nguyên văn `01_BAN_DOC.txt`.
+- Bìa do Muse làm: phong cách ảnh thật/điện ảnh, thêm 2 chữ mệnh lệnh/cảnh báo thật lớn (kiểu "ĐỪNG NUỐT!").
+- Clip Shorts/Reels mỗi clip 30–45 giây. `XONG.txt` có tiêu đề gợi ý dạng "Sẽ ra sao nếu bạn…?".
+- Các tập viết trước ngày này giữ nguyên khuôn cũ.
+
 ## Lưu ý
 - Mọi thứ nằm trên nhánh `main`, mỗi tập một thư mục.
 - Không bao giờ đưa mật khẩu, mã truy cập hay file riêng tư lên kho.

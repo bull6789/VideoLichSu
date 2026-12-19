@@ -43,3 +43,16 @@ Viết `<TenTap>/XONG.txt`, ghi danh sách file, thời lượng, dung lượng,
 - Bản ngang: 1920x1080, H.264, 30 fps, nén 2 lượt, cỡ file khoảng 85–90MB, tối đa 95MB. AAC 128k.
 - Clip dọc Shorts/Reels: 1080x1920, 2 Mbps. Bản TikTok trọn tập: 1080x1920, bitrate tự tính để dưới khoảng 85MB.
 - Có hình mờ "HỒ SƠ LỊCH SỬ" chạy trên màn hình, phụ đề to, câu hook hiện trong 4 giây đầu (imgpack tự làm).
+
+## KHUÔN NGÔI THỨ HAI (Thưởng chốt 19/12/2026, áp dụng cho các tập viết từ sau ngày này)
+Nhận biết: bài đọc mở đầu bằng "Sẽ ra sao nếu bạn…", giọng đọc khoảng 4–5 phút, khoảng 15–18 ảnh. Các tập viết trước đó (khuôn cũ 6–8 phút) vẫn dựng theo hướng dẫn ở trên, không dựng lại tập đã xong.
+
+Khi dựng tập khuôn mới:
+- `HOOK`: chính câu nghịch lý mở bài, rút gọn còn 2 dòng (dòng vàng nhỏ + DÒNG TRẮNG TO), ví dụ ("SẼ RA SAO NẾU BẠN LÀ…", "CÂU HỎI GÂY SỐC?"). Shot đầu tiên dùng ảnh số 01 (nhân vật "bạn" ở tiền cảnh), để nguyên khung, không đặt `cap`.
+- Nhịp nhanh: tổng khoảng 60–75 shot cho 4–5 phút. Mỗi ảnh cắt 3–4 khung khác nhau (cận mặt, cận đồ vật, toàn cảnh) để không ảnh nào đứng yên lâu. Mỗi cú lật trong bài (khoảng 30–45 giây một lần) đổi sang ảnh mới hoặc một bảng đồ họa.
+- Nhãn trên hình: `lab="HC"` (HƯ CẤU · VAI CỦA BẠN) cho các đoạn kể về "bạn"; `lab="ST"` (SỬ THẬT) cho các câu "Sử chép…", "Hồ sơ ghi…", có thể kèm `src=` tên sách; `lab="TT"` (TRUYỀN THUYẾT) cho chuyện tương truyền; `lab="DN"` cho chi tiết tiểu thuyết. Phải tách bạch, không gắn nhãn SỬ THẬT cho đoạn hư cấu.
+- Đồ họa: 3–4 bảng là đủ (một mốc thời gian hoặc số liệu, một trích dẫn sử, thẻ câu hỏi chọn phe, màn kết hẹn tập sau nếu bài có hẹn).
+- `KEYS`: thêm các từ khóa nguy cơ/bí mật của tập để phụ đề tô vàng.
+- 3 clip Shorts, mỗi clip **30–45 giây**: câu đầu clip phải là nghịch lý hoặc nguy cơ, có một bằng chứng lạ, kết ở một câu hỏi chưa giải; `head` 2 dòng IN HOA ngắn. Clip 1 thường là phần mở đầu "Sẽ ra sao nếu bạn…". Clip 9 (TikTok trọn tập) giữ như cũ.
+- Bitrate bản ngang do dung.sh tự tính (tập 4–5 phút ra khoảng 2,2–2,5 Mbps, file dưới 95MB). Clip dọc 2 Mbps.
+- `XONG.txt`: thêm tiêu đề gợi ý dạng "Sẽ ra sao nếu bạn…? + tên sự kiện/nhân vật" cho bản đầy đủ và cho từng clip, và ghi nhắc: "Vai 'bạn' là hư cấu – cần ghi rõ trong mô tả khi đăng."

@@ -198,7 +198,8 @@ def big_text(d, text, y, fs=96, col=(255, 255, 255), maxw=W - 160, cx=W / 2):
         d.text((cx, y + k * fs * 1.18), ln, font=f, fill=col, stroke_width=max(4, fs // 11), stroke_fill=(0, 0, 0), anchor="mm")
 
 
-LAB = {"DN": ("TIỂU THUYẾT · DIỄN NGHĨA", (150, 70, 170)), "ST": ("SỬ THẬT", (40, 110, 190))}
+LAB = {"DN": ("TIỂU THUYẾT · DIỄN NGHĨA", (150, 70, 170)), "ST": ("SỬ THẬT", (40, 110, 190)),
+       "HC": ("HƯ CẤU · VAI CỦA BẠN", (190, 120, 30)), "TT": ("TRUYỀN THUYẾT", (120, 120, 120))}
 
 
 def shot_ov(sh):
