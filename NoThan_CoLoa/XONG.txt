@@ -1,0 +1,17 @@
+DA DUNG XONG - NoThan_CoLoa (Se ra sao neu ban la nguoi linh giu no than?) - khuon ngoi thu hai
+Ngay dung: 19/12/2026 (dung gap de dang toi nay 20:00). Can cau: 75 cau, 0 cau lech, giong doc 293 giay.
+
+File trong video/ (dung 3 file):
+- NoThan_CoLoa.mp4               ban ngang 1920x1080, 4:56, 86,6 MB (YouTube, Facebook) - dang 20:00
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Là Người Lính Giữ Nỏ Thần Cổ Loa?"
+- NoThan_CoLoa_Shorts_1.mp4      doc 1080x1920, 0:34, 8,7 MB (Shorts, Reels) - dang 11:30
+    Doan 0:00,9 - 0:33,4: cau hook "Se ra sao neu ban..." + Trieu Da sai Trong Thuy sang do bi mat no than.
+    Chu tren clip: "NỎ THẦN CỔ LOA / BỖNG HẾT THIÊNG?"
+    Tieu de goi y: "Sẽ Ra Sao Nếu Nỏ Thần Bỗng Hết Thiêng? #Shorts"
+- NoThan_CoLoa_TikTok_Doc.mp4    doc 1080x1920 tron tap, 4:56, 74,1 MB (TikTok)
+    Chu tren clip: "SẼ RA SAO NẾU BẠN / GIỮ NỎ THẦN?"
+
+Hook man ngang: "SẼ RA SAO NẾU BẠN GIỮ NỎ THẦN / VÀ NÓ BỖNG HẾT THIÊNG?"
+Nhan tren hinh: HU CAU (vai ban), SU THAT (Su chep, kho mui ten dong Cau Vuc 1959), TRUYEN THUYET (Kim Quy, ket).
+LUU Y KHI DANG: Vai "ban" - nguoi linh giu no - la nhan vat HU CAU, can ghi ro trong mo ta.
+Ke hoach dung: plan.py (cung thu muc).
