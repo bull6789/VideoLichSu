@@ -74,3 +74,9 @@ dung.sh tự chạy `ngat_nghi.py` rồi `tron_am.py` trước khi dựng hình.
 - `SFX = [(chỉ_số_câu, lệch_giây, "tên", dB)]`: 5–8 điểm nhấn cho cả tập, đặt đúng khoảnh khắc trong lời đọc. Có sẵn: whoosh (chuyển cảnh, lật), impact (cú sốc), trong / trong_tran (trống trận), tim (hồi hộp), sam (sấm, giông bão), kim_loai (binh khí chạm nhau), chuong (chuông chùa, kết buồn). Âm lượng -14 đến -20 dB (nhỏ, dưới giọng đọc). Tự động có thêm một "impact" -12 dB ở giây 0 cho hook (`SFX_HOOK = False` để tắt).
 - Chỉ số câu dùng theo danh sách mà chuan_bi.sh in ra (số thứ tự KHÔNG đổi sau khi ngắt nghỉ).
 - Nếu cần dựng lại, các bước đều tính từ bản gốc `sents_goc.json` / `audio_goc.mp3`, không bị cộng dồn khoảng lặng.
+
+## GHI CHÚ NGOẶC VUÔNG TRONG BÀI ĐỌC (cùng quy ước kênh truyện ma, từ 19/12/2026)
+- Bài đọc có thể chứa ghi chú như `[Im lặng 1 giây]`, `[Tiếng trống trận]`, `[Tiếng tim đập]`. Muse KHÔNG đọc các ghi chú này.
+- chuan_bi.sh tự chạy `tach_ghi_chu.py`: bỏ ghi chú khỏi script.txt (để căn phụ đề đúng) và ghi `ghi_chu.json` (ghi chú gắn với câu đứng ngay sau nó).
+- ngat_nghi.py tự lấy `[Im lặng N giây]` làm khoảng lặng trước câu đó; tron_am.py tự đặt tiếng động ([Tiếng trống…], [Tiếng sấm…], [Tiếng tim…], [Tiếng búa/đao/kiếm…], [Tiếng chuông…], [Tiếng gió…], [Tiếng ầm/đổ…]) ở đầu câu đó, nhỏ dưới giọng đọc. Có ghi chú rồi thì không cần đặt thêm PAUSE/SFX trong plan.py, chỉ chọn `NEN`.
+- Nếu `tach_ghi_chu.py` báo có ghi chú "không nhận ra", xem `ghi_chu.json` và tự thêm vào `SFX` trong plan.py cho đúng.

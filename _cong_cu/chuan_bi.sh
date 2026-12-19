@@ -5,7 +5,7 @@ set -e
 SRC=$(realpath "$1"); W="$2"; T=$(dirname "$(realpath "$0")")
 mkdir -p "$W/img"
 cp "$SRC"/anh/*.jpg "$SRC"/anh/*.png "$W/img/" 2>/dev/null || true
-cp "$SRC/01_BAN_DOC.txt" "$W/script.txt"
+python3 "$T/tach_ghi_chu.py" "$SRC/01_BAN_DOC.txt" "$W/script.txt" "$W/ghi_chu.json"
 cp "$(ls "$SRC"/*.mp3 | head -1)" "$W/audio.mp3"
 python3 "$T/align_v.py" "$W/script.txt" "$W/audio.mp3" "$W/sents.json"
 python3 - "$W" <<'PY'

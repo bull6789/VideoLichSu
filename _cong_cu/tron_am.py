@@ -31,6 +31,12 @@ if nen:
     f = int(2 * SR); bed[:f] *= np.linspace(0, 1, f); bed[-f:] *= np.linspace(1, 0, f)
     mix += bed * duck
 ev = list(getattr(P, "SFX", []))
+if os.path.exists(f"{W}/ghi_chu.json") and getattr(P, "DUNG_GHI_CHU", True):  # [Tiếng ...] trong ban doc
+    for e in json.load(open(f"{W}/ghi_chu.json")):
+        if e.get("sfx"):
+            g = -14 if e["sfx"] in ("trong_tran", "impact") else -17
+            if e["sent"] < len(S): ev.append((e["sent"], -0.15, e["sfx"], g))
+            else: ev.append((len(S) - 1, S[-1]["end"] - S[-1]["start"] + 0.2, e["sfx"], g))
 if getattr(P, "SFX_HOOK", True): ev.append((None, 0.0, "impact", -12))
 for idx, off, name, g in ev:
     t = (S[idx]["start"] if idx is not None else 0.0) + off

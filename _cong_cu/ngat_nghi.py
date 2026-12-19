@@ -14,6 +14,11 @@ if not os.path.exists(f"{W}/sents_goc.json"):
     shutil.copy(f"{W}/sents.json", f"{W}/sents_goc.json"); shutil.copy(f"{W}/audio.mp3", f"{W}/audio_goc.mp3")
 d = json.load(open(f"{W}/sents_goc.json")); S = d["sents"]
 para = getattr(P, "PAUSE_PARA", 0.9); extra = getattr(P, "PAUSE", {})
+extra = dict(extra)
+if os.path.exists(f"{W}/ghi_chu.json"):  # [Im lặng N giây] trong ban doc
+    for e in json.load(open(f"{W}/ghi_chu.json")):
+        if "pause" in e and 0 < e["sent"] < len(json.load(open(f"{W}/sents_goc.json"))["sents"]):
+            extra[e["sent"]] = max(extra.get(e["sent"], 0), e["pause"])
 raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", f"{W}/audio_goc.mp3", "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
                      capture_output=True, check=True).stdout
 a = np.frombuffer(raw, np.int16)

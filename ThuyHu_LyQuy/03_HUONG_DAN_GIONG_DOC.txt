@@ -1,0 +1,21 @@
+HƯỚNG DẪN GIỌNG ĐỌC CHO MUSE – TẬP LÝ QUỲ (03_HUONG_DAN_GIONG_DOC.txt)
+Kênh Hồ Sơ Lịch Sử · đọc file 01_BAN_DOC.txt · cùng quy ước với kênh Tạp Hóa Âm Phủ
+
+1. CÀI ĐẶT
+- Giọng 3, tốc độ 95.
+- Đọc NGUYÊN VĂN 01_BAN_DOC.txt, không thêm, bớt, đảo câu (máy căn phụ đề theo đúng từng câu).
+- Xuất một file duy nhất am_thanh.mp3.
+
+2. GHI CHÚ TRONG NGOẶC VUÔNG – KHÔNG ĐỌC
+- Mọi chữ trong ngoặc vuông, ví dụ [Im lặng 1 giây], [Tiếng trống trận], [Tiếng tim đập], là ghi chú dựng video. Muse BỎ QUA, không đọc, không cần tự tạo khoảng lặng hay tiếng động.
+- Khoảng lặng và hiệu ứng âm thanh Claude sẽ tự chèn đúng chỗ khi dựng video.
+
+3. NGẮT NGHỈ KHI ĐỌC
+- Dòng trống giữa hai đoạn văn = chuyển đoạn: nghỉ tự nhiên khoảng 1 giây.
+- Trong đoạn: đọc tự nhiên, không ngắt thêm.
+
+4. GIỌNG CHUNG
+- Câu mở đầu (hook) đọc chậm, rõ, có lực, như hỏi thẳng người nghe.
+- Đoạn cướp pháp trường: nhịp nhanh, căng.
+- Đoạn cõng mẹ và đoạn chén rượu độc: chậm, buồn.
+- Câu hỏi cuối bài: chậm, rõ, để người nghe muốn trả lời.
