@@ -19,7 +19,7 @@ Lấy `_cong_cu/mau_plan_QuanVu.py` làm mẫu (đầy đủ đồ họa, CLIPS,
 - `KEYS`: tên người, địa danh, tên sách, từ khóa quan trọng, để phụ đề tô vàng.
 - `GFX`: 5–7 bảng đồ họa tự vẽ bằng PIL cho các đoạn so sánh, dòng thời gian, số liệu, trích dẫn sử, câu hỏi bình luận và màn kết (`end`: nguồn tham khảo và tập tiếp theo). Nền bảng là ảnh của tập làm mờ và tối đi.
 - `PLAN = [(chỉ_số_câu, [shot...])]`: shot là `S("XX_05", cx, cy, zoom, cap=..., lab="DN"|"ST", src=...)` hoặc `G("ten")`. Mỗi câu hoặc cụm câu một hai shot, mỗi ảnh cắt 2–3 khung khác nhau theo cột CẮT trong prompt; toàn tập khoảng 90–100 shot. Dùng nhãn `DN` (tiểu thuyết) hoặc `ST` (sử thật) cho các đoạn đối chiếu. Shot cuối là `G("end", end=True)`.
-- `CLIPS`: 1, 2, 3 là ba clip dọc 25–60 giây, cắt đúng ranh giới câu, chọn đoạn gây tò mò nhất; clip 1 thường là phần mở đầu. `head` là 2 dòng chữ IN HOA ngắn. Clip 9 là bản TikTok trọn tập: `dict(a=0.0, b=T+2.3, head=..., cta=False, vb="auto", suffix="TikTok_Doc")`, với T lấy trong sents.json.
+- `CLIPS`: chỉ cần **clip 1** (từ 19/12/2026 không dựng clip 2, 3): một clip dọc 30–45 giây, cắt đúng ranh giới câu, là đoạn hook mạnh nhất, câu đầu là nghịch lý/câu hỏi; thường là phần mở đầu. `head` là 2 dòng chữ IN HOA ngắn. Clip 9 là bản TikTok trọn tập: `dict(a=0.0, b=T+2.3, head=..., cta=False, vb="auto", suffix="TikTok_Doc")`, với T lấy trong sents.json.
 - `FOCUS`: với mỗi ảnh, khoảng cx (trái, phải) mà khung dọc lia qua, sao cho nhân vật chính luôn nằm trong khung.
 - Giữ hình tượng trang nghiêm cho nhân vật được thờ cúng. Không viết thêm nội dung lịch sử ngoài bài đọc vào chữ trên hình, trừ tên, năm và nguồn đã có trong bài.
 
@@ -53,6 +53,12 @@ Khi dựng tập khuôn mới:
 - Nhãn trên hình: `lab="HC"` (HƯ CẤU · VAI CỦA BẠN) cho các đoạn kể về "bạn"; `lab="ST"` (SỬ THẬT) cho các câu "Sử chép…", "Hồ sơ ghi…", có thể kèm `src=` tên sách; `lab="TT"` (TRUYỀN THUYẾT) cho chuyện tương truyền; `lab="DN"` cho chi tiết tiểu thuyết. Phải tách bạch, không gắn nhãn SỬ THẬT cho đoạn hư cấu.
 - Đồ họa: 3–4 bảng là đủ (một mốc thời gian hoặc số liệu, một trích dẫn sử, thẻ câu hỏi chọn phe, màn kết hẹn tập sau nếu bài có hẹn).
 - `KEYS`: thêm các từ khóa nguy cơ/bí mật của tập để phụ đề tô vàng.
-- 3 clip Shorts, mỗi clip **30–45 giây**: câu đầu clip phải là nghịch lý hoặc nguy cơ, có một bằng chứng lạ, kết ở một câu hỏi chưa giải; `head` 2 dòng IN HOA ngắn. Clip 1 thường là phần mở đầu "Sẽ ra sao nếu bạn…". Clip 9 (TikTok trọn tập) giữ như cũ.
+- 1 clip Shorts duy nhất (clip 1), **30–45 giây**: câu đầu là nghịch lý hoặc nguy cơ, có một bằng chứng lạ, kết ở một câu hỏi chưa giải; `head` 2 dòng IN HOA ngắn; thường là phần mở đầu "Sẽ ra sao nếu bạn…". Clip 9 (TikTok trọn tập) giữ như cũ.
 - Bitrate bản ngang do dung.sh tự tính (tập 4–5 phút ra khoảng 2,2–2,5 Mbps, file dưới 95MB). Clip dọc 2 Mbps.
-- `XONG.txt`: thêm tiêu đề gợi ý dạng "Sẽ ra sao nếu bạn…? + tên sự kiện/nhân vật" cho bản đầy đủ và cho từng clip, và ghi nhắc: "Vai 'bạn' là hư cấu – cần ghi rõ trong mô tả khi đăng."
+- `XONG.txt`: thêm tiêu đề gợi ý dạng "Sẽ ra sao nếu bạn…? + tên sự kiện/nhân vật" cho bản đầy đủ và cho clip Shorts_1, và ghi nhắc: "Vai 'bạn' là hư cấu – cần ghi rõ trong mô tả khi đăng."
+
+## CHUẨN TỪ 19/12/2026 (áp dụng mọi tập, kể cả khuôn cũ)
+- Thư mục `video/` gồm **đúng 3 file**: `<TenTap>.mp4` (ngang), `<TenTap>_TikTok_Doc.mp4` (dọc trọn tập), `<TenTap>_Shorts_1.mp4` (1 clip hook 30–45 giây). dung.sh đã chỉ dựng clip 1 và 9.
+- Chuyển động chậm rãi, không lia nhanh gây chóng mặt: imgpack đã giảm zoom/pan (bản ngang zoom 5%/shot, pan 4%; bản dọc mỗi shot chỉ trôi tối đa 5% bề ngang quanh vị trí chủ thể trong FOCUS). Không đặt mode pan cho các shot ngắn dưới 2 giây.
+- Phụ đề chữ lớn, viền đen, từ khóa tô vàng (KEYS) như cũ.
+- Lịch đăng: mỗi ngày 1 video dài 20:00 và Shorts_1 lúc 11:30.

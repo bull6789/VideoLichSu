@@ -167,12 +167,12 @@ def load(name):
     a = np.asarray(im.convert("RGB")).copy(); _img[name] = a; return a
 
 
-def view(a, c, mode, u, ow=W, oh=H, amt=0.07):
+def view(a, c, mode, u, ow=W, oh=H, amt=0.05):
     cx, cy, z0 = c
     z = z0 * (1 + amt * (u if mode in ("in", "pan_r", "pan_l", "pan_d") else 1 - u))
-    if mode == "pan_r": cx += (u - 0.5) * 0.06
-    if mode == "pan_l": cx -= (u - 0.5) * 0.06
-    if mode == "pan_d": cy += (u - 0.5) * 0.05
+    if mode == "pan_r": cx += (u - 0.5) * 0.04
+    if mode == "pan_l": cx -= (u - 0.5) * 0.04
+    if mode == "pan_d": cy += (u - 0.5) * 0.035
     s = max(ow / W, oh / H) * z
     hw, hh = ow / s / W / 2, oh / s / H / 2
     cx = min(max(cx, hw), 1 - hw); cy = min(max(cy, hh), 1 - hh)
@@ -309,11 +309,12 @@ def make_vert(cid, shots):
         k = next(i for i, s in enumerate(shots) if s["t0"] <= tq < s["t1"]); sh = shots[k]
         u = (tq - sh["t0"]) / (sh["t1"] - sh["t0"])
         cc = list(sh["c"]); f0 = P.FOCUS.get(sh["img"])
-        if f0: cc[0] = f0[0] + (f0[1] - f0[0]) * u
+        if f0:  # lia cham: giu chu the trong khoang FOCUS, moi shot chi troi toi da 5% be ngang
+            base = min(max(sh["c"][0], f0[0]), f0[1]); cc[0] = base + (u - 0.5) * 0.05
         fr = vview(sh["img"], (cc[0], cc[1], 1.0), "in", u)
         if k + 1 < len(shots) and tq > sh["t1"] - XF and tg < b0 - 0.3:
             nx = shots[k + 1]; w = (tq - (sh["t1"] - XF)) / XF; f1 = P.FOCUS.get(nx["img"])
-            fr = cv2.addWeighted(fr, 1 - w, vview(nx["img"], ((f1[0] if f1 else nx["c"][0]), nx["c"][1], 1.0), "in", 0), w, 0)
+            fr = cv2.addWeighted(fr, 1 - w, vview(nx["img"], (((min(max(nx["c"][0], f1[0]), f1[1]) - 0.025) if f1 else nx["c"][0]), nx["c"][1], 1.0), "in", 0), w, 0)
         fr[:520] = (fr[:520].astype(np.float32) * (1 - topg)).astype(np.uint8)
         fr[VH - 700:] = (fr[VH - 700:].astype(np.float32) * (1 - botg)).astype(np.uint8)
         comp(fr, HEAD)

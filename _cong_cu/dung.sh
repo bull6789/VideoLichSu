@@ -16,11 +16,11 @@ D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 v.mp4)
 VB=$(python3 -c "d=$D; print(min(2500, int(88e6*8/d/1000 - 128 - 20)))")
 ffmpeg -y -loglevel error -i v.mp4 -c:v libx264 -preset medium -b:v ${VB}k -pass 1 -passlogfile p2 -r 30 -pix_fmt yuv420p -an -f mp4 /dev/null
 ffmpeg -y -loglevel error -i v.mp4 -i a.m4a -map 0:v -map 1:a -c:v libx264 -preset medium -b:v ${VB}k -maxrate $((VB*2))k -bufsize $((VB*3))k -pass 2 -passlogfile p2 -r 30 -pix_fmt yuv420p -c:a copy -shortest -movflags +faststart FULL.mp4
-python3 $E "$W" vert 1,2,3,9 > lv.txt 2>&1
+python3 $E "$W" vert 1,9 > lv.txt 2>&1
 NAME=$(python3 -c "import importlib.util as u;s=u.spec_from_file_location('p','$W/plan.py');m=u.module_from_spec(s);s.loader.exec_module(m);print(m.NAME)")
 mkdir -p "$SRC/video"
 cp FULL.mp4 "$SRC/video/$N.mp4"
-for i in 1 2 3; do cp "${NAME}_doc_$i.mp4" "$SRC/video/${N}_Shorts_$i.mp4"; done
+cp "${NAME}_doc_1.mp4" "$SRC/video/${N}_Shorts_1.mp4"
 cp "${NAME}_TikTok_Doc.mp4" "$SRC/video/${N}_TikTok_Doc.mp4"
 cp plan.py "$SRC/plan.py"
 ls -la "$SRC/video"
