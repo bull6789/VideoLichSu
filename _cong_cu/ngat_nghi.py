@@ -1,8 +1,10 @@
 """Chen khoang lang (ngat nghi) vao giong doc theo doan van va theo PAUSE trong plan.py.
 Dung: python3 ngat_nghi.py <thu_muc_lam_viec>
 - Lan dau: luu ban goc thanh sents_goc.json + audio_goc.mp3; cac lan sau luon tinh tu ban goc.
-- plan.py (tuy chon): PAUSE_PARA (giay, mac dinh 0.7) = nghi giua 2 doan van;
-  PAUSE = {chi_so_cau: giay} = nghi them TRUOC cau do (cu lat, cau gay soc). 0 de bo.
+- Muse da tu ngung theo 03_HUONG_DAN_GIONG_DOC.txt, nen cong cu chi BU cho du (khong cong don):
+  khoang lang thuc te truoc cau = max(khoang lang san co, muc tieu).
+- plan.py (tuy chon): PAUSE_PARA (giay, mac dinh 0.9) = muc tieu khoang lang khi chuyen doan;
+  PAUSE = {chi_so_cau: giay} = muc tieu khoang lang TRUOC cau do, chi cho 2-3 cho gay can nhat neu Muse ngung chua du.
 """
 import json, os, shutil, subprocess, sys, importlib.util
 import numpy as np
@@ -11,7 +13,7 @@ spec = importlib.util.spec_from_file_location("p", f"{W}/plan.py"); P = importli
 if not os.path.exists(f"{W}/sents_goc.json"):
     shutil.copy(f"{W}/sents.json", f"{W}/sents_goc.json"); shutil.copy(f"{W}/audio.mp3", f"{W}/audio_goc.mp3")
 d = json.load(open(f"{W}/sents_goc.json")); S = d["sents"]
-para = getattr(P, "PAUSE_PARA", 0.7); extra = getattr(P, "PAUSE", {})
+para = getattr(P, "PAUSE_PARA", 0.9); extra = getattr(P, "PAUSE", {})
 raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", f"{W}/audio_goc.mp3", "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
                      capture_output=True, check=True).stdout
 a = np.frombuffer(raw, np.int16)
@@ -19,9 +21,12 @@ parts, shift, last, total = [], 0.0, 0, 0.0
 for i, s in enumerate(S):
     pz = 0.0
     if i > 0:
-        if s["p"] != S[i - 1]["p"]: pz = para
-        if i in extra: pz = extra[i] if s["p"] == S[i - 1]["p"] else max(extra[i], para)
-    if pz > 0:
+        target = 0.0
+        if s["p"] != S[i - 1]["p"]: target = para
+        if i in extra: target = max(target, extra[i])
+        gap = max(0.0, s["start"] - S[i - 1]["end"])
+        pz = max(0.0, target - gap)
+    if pz > 0.05:
         cut = (S[i - 1]["end"] + s["start"]) / 2 if s["start"] > S[i - 1]["end"] else s["start"] - 0.03
         ci = int(cut * SR); parts.append(a[last:ci]); parts.append(np.zeros(int(pz * SR), np.int16)); last = ci
         shift += pz; total += pz

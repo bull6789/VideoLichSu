@@ -9,6 +9,7 @@ Kho này chỉ dùng cho kênh **Hồ Sơ Lịch Sử**. Video truyện ma (Tạ
 3. **Claude** tạo thư mục tập `<TenTap>/` và đẩy lên:
    - `01_BAN_DOC.txt`: bài đọc đã duyệt. Muse đọc thành âm thanh theo đúng bài này, không thêm bớt câu.
    - `02_PROMPT_ANH.txt`: thẻ nhân vật và prompt ảnh cảnh. Ảnh bìa do Muse tự làm.
+   - `03_HUONG_DAN_GIONG_DOC.txt` (nếu có): cách ngắt nghỉ khi đọc. Dòng trống giữa hai đoạn = nghỉ khoảng 1 giây; dấu "…" = ngừng gay cấn 0,6–0,8 giây. Không đọc ký hiệu "…".
 4. **Muse** tạo ảnh và âm thanh, rồi đẩy vào **cùng thư mục tập**:
    - `anh/`: mọi ảnh, đặt tên đúng mã trong prompt (ví dụ `LB_01.jpg` … `LB_27.jpg`, `CHAR_*.jpg`). Khung 16:9, nên dùng cỡ 1920x1080, không có chữ.
    - `am_thanh.mp3`: giọng đọc trọn tập.

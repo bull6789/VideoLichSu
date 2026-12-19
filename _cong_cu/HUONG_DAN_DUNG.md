@@ -67,8 +67,9 @@ Khi dựng tập khuôn mới:
 
 ## NGẮT NGHỈ VÀ HIỆU ỨNG ÂM THANH (Thưởng yêu cầu 19/12/2026, áp dụng mọi tập từ nay)
 dung.sh tự chạy `ngat_nghi.py` rồi `tron_am.py` trước khi dựng hình. Khi viết plan.py, thêm:
-- `PAUSE_PARA = 0.7`: nghỉ giữa hai đoạn văn (mặc định 0,7 giây).
-- `PAUSE = {chỉ_số_câu: giây}`: nghỉ thêm TRƯỚC câu đó, dùng cho 4–6 chỗ đắt nhất: ngay trước cú lật, trước câu gây sốc, trước câu "Sử chép" quan trọng, trước câu hỏi cuối bài. Thường 0,8–1,3 giây. Không lạm dụng.
+- Ít khoảng nghỉ thôi (Thưởng chốt 19/12): chỉ nghỉ ở **chỗ chuyển đoạn** và **vài chỗ gay cấn**. Muse đã tự ngừng theo `03_HUONG_DAN_GIONG_DOC.txt` (dòng trống = chuyển đoạn, dấu "…" = ngừng gay cấn). Công cụ chỉ **bù cho đủ**, không cộng dồn: khoảng lặng thực tế = max(khoảng lặng sẵn có, mục tiêu).
+- `PAUSE_PARA = 0.9`: mục tiêu khoảng lặng khi chuyển đoạn (mặc định 0,9 giây).
+- `PAUSE = {chỉ_số_câu: giây}`: chỉ dùng cho **tối đa 2–3 chỗ** gay cấn nhất nếu nghe thấy Muse ngừng chưa đủ, mục tiêu 1,0–1,2 giây. Thường để trống.
 - `NEN`: nền âm thanh rất nhỏ chạy suốt bài, tự hạ thêm khi đang đọc. Chọn theo bối cảnh: "nen_toi" (u ám, mặc định), "gio" (núi, đồng hoang), "chien" (chiến trường), "song" (biển, sông). `NEN_DB = -27` (đừng to hơn -24).
 - `SFX = [(chỉ_số_câu, lệch_giây, "tên", dB)]`: 5–8 điểm nhấn cho cả tập, đặt đúng khoảnh khắc trong lời đọc. Có sẵn: whoosh (chuyển cảnh, lật), impact (cú sốc), trong / trong_tran (trống trận), tim (hồi hộp), sam (sấm, giông bão), kim_loai (binh khí chạm nhau), chuong (chuông chùa, kết buồn). Âm lượng -14 đến -20 dB (nhỏ, dưới giọng đọc). Tự động có thêm một "impact" -12 dB ở giây 0 cho hook (`SFX_HOOK = False` để tắt).
 - Chỉ số câu dùng theo danh sách mà chuan_bi.sh in ra (số thứ tự KHÔNG đổi sau khi ngắt nghỉ).
