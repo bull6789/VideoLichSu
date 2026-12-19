@@ -5,6 +5,9 @@ set -e
 SRC=$(realpath "$1"); W=$(realpath "$2"); N="$3"; T=$(dirname "$(realpath "$0")")
 export HSLS_FONT="$T/font/Montserrat.ttf"; E="$T/imgpack.py"
 cd "$W"
+# ngat nghi + hieu ung am thanh (giu ban goc trong sents_goc.json / audio_goc.mp3)
+python3 "$T/ngat_nghi.py" "$W"
+python3 "$T/tron_am.py" "$W"
 python3 $E "$W" part 0/2 > l0.txt 2>&1 &
 python3 $E "$W" part 1/2 > l1.txt 2>&1 &
 wait

@@ -64,3 +64,12 @@ Khi dựng tập khuôn mới:
 - Lịch đăng: mỗi ngày 1 video dài 20:00 và Shorts_1 lúc 11:30.
 
 - Nhãn `lab="TH"` (TIỂU THUYẾT · THỦY HỬ) dùng cho các tập Thủy Hử: đoạn lấy từ tiểu thuyết gắn TH, đoạn "Sử chép" gắn ST. Tập Lý Quỳ: vai "bạn" là chính Lý Quỳ (nhân vật tiểu thuyết) theo ý Thưởng, nên các đoạn kể về bạn gắn TH thay cho HC.
+
+## NGẮT NGHỈ VÀ HIỆU ỨNG ÂM THANH (Thưởng yêu cầu 19/12/2026, áp dụng mọi tập từ nay)
+dung.sh tự chạy `ngat_nghi.py` rồi `tron_am.py` trước khi dựng hình. Khi viết plan.py, thêm:
+- `PAUSE_PARA = 0.7`: nghỉ giữa hai đoạn văn (mặc định 0,7 giây).
+- `PAUSE = {chỉ_số_câu: giây}`: nghỉ thêm TRƯỚC câu đó, dùng cho 4–6 chỗ đắt nhất: ngay trước cú lật, trước câu gây sốc, trước câu "Sử chép" quan trọng, trước câu hỏi cuối bài. Thường 0,8–1,3 giây. Không lạm dụng.
+- `NEN`: nền âm thanh rất nhỏ chạy suốt bài, tự hạ thêm khi đang đọc. Chọn theo bối cảnh: "nen_toi" (u ám, mặc định), "gio" (núi, đồng hoang), "chien" (chiến trường), "song" (biển, sông). `NEN_DB = -27` (đừng to hơn -24).
+- `SFX = [(chỉ_số_câu, lệch_giây, "tên", dB)]`: 5–8 điểm nhấn cho cả tập, đặt đúng khoảnh khắc trong lời đọc. Có sẵn: whoosh (chuyển cảnh, lật), impact (cú sốc), trong / trong_tran (trống trận), tim (hồi hộp), sam (sấm, giông bão), kim_loai (binh khí chạm nhau), chuong (chuông chùa, kết buồn). Âm lượng -14 đến -20 dB (nhỏ, dưới giọng đọc). Tự động có thêm một "impact" -12 dB ở giây 0 cho hook (`SFX_HOOK = False` để tắt).
+- Chỉ số câu dùng theo danh sách mà chuan_bi.sh in ra (số thứ tự KHÔNG đổi sau khi ngắt nghỉ).
+- Nếu cần dựng lại, các bước đều tính từ bản gốc `sents_goc.json` / `audio_goc.mp3`, không bị cộng dồn khoảng lặng.
