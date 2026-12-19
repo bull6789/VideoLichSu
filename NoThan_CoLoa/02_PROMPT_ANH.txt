@@ -1,0 +1,77 @@
+PROMPT TẠO ẢNH – SẼ RA SAO NẾU BẠN LÀ NGƯỜI LÍNH GIỮ NỎ THẦN CỔ LOA?
+Kênh Hồ Sơ Lịch Sử · Khuôn ngôi thứ hai · Tổng 18 ảnh (4 thẻ nhân vật + 14 ảnh cảnh) · Ảnh bìa do Muse tự làm
+
+CÁCH DÙNG
+1. Mỗi ảnh = [KHỐI PHONG CÁCH] + [mô tả nhân vật nếu có] + [prompt cảnh].
+2. Tạo 4 thẻ nhân vật trước, đính kèm làm ảnh tham chiếu khi tạo cảnh có nhân vật đó. Nhân vật "bạn" (người lính giữ nỏ) phải giữ đúng một khuôn mặt và trang phục trong cả tập.
+3. 16:9, nên 1920x1080, không chữ trong ảnh. Đặt tên file đúng mã (NT_01.jpg…), để trong thư mục anh/ của tập này, gửi kèm 4 file CHAR_*.jpg.
+4. Cột "CẮT" là số khung tôi sẽ cắt từ một ảnh, nên ảnh cần bố cục RỘNG, nhiều chi tiết (mặt người, tay, đồ vật) để phóng cận.
+5. Phần tôi tự làm đồ họa, không cần ảnh: thẻ "SỬ THẬT / TRUYỀN THUYẾT", thẻ khảo cổ "1959 · Cầu Vực · hàng vạn mũi tên đồng", thẻ câu hỏi chọn phe (HÔ LÊN hay IM LẶNG?), màn kết.
+6. TRANG PHỤC ÂU LẠC (khoảng thế kỷ 3 trước Công nguyên), lấy cảm hứng từ hoa văn trống đồng Đông Sơn: người Việt cổ để tóc búi hoặc cắt ngang vai, quấn khăn, mặc áo xẻ ngực/áo ngắn không tay, khố hoặc váy quấn, đeo vòng đồng; quan lại và vua có mũ lông chim, áo choàng dài thêu hoa văn trống đồng; vũ khí giáo, rìu, nỏ bằng gỗ và đồng. Thành Cổ Loa là thành đất nhiều vòng, có hào nước và lũy tre, tường thành đắp đất, không xây gạch kiểu Trung Hoa. Quân Triệu Đà mặc giáp kiểu Tần – Hán (áo giáp vảy, mũ chụp), cờ đen đỏ. Không vẽ người Việt mặc đồ cổ trang Trung Hoa.
+7. Không vẽ máu, không vẽ cảnh chém Mỵ Châu. Cảnh nhảy biển, nhảy giếng không vẽ.
+
+======================================================================
+A. KHỐI PHONG CÁCH (dán ở đầu MỌI prompt) – giữ giống các tập trước
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, warm muted palette (ochre, earth brown, bronze, jade green, misty blue), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: ancient Âu Lạc kingdom (Vietnam), Cổ Loa citadel, around 200 BC; Đông Sơn bronze-drum culture: earthen spiral ramparts with moats and bamboo, thatched stilt houses, bronze drum patterns on clothing. Ancient Vietnamese wear short sleeveless tunics or wrap skirts, loincloths, hair in buns or shoulder-length, bronze bracelets; nobles wear feather headdresses and long bronze-drum patterned cloaks. NOT Chinese imperial costume for the Vietnamese characters. No blood. No text, no letters, no captions, no watermark.
+
+======================================================================
+B. THẺ NHÂN VẬT
+======================================================================
+CHAR_BAN – Người lính giữ nỏ ("bạn")
+Character sheet, full body front and side view on plain beige background: a young ancient Vietnamese soldier of Âu Lạc, about 25, lean and strong, honest worried face, short hair tied with a dark cloth headband, short brown sleeveless tunic with bronze-drum pattern border, wrap skirt, bronze bracelet on one wrist, rope burn marks on his palms from pulling the crossbow string.
+
+CHAR_AN_DUONG_VUONG – An Dương Vương
+Character sheet, full body front and side view on plain beige background: King An Dương Vương of Âu Lạc, about 60, proud weathered face, grey beard, tall feather headdress with a bronze band, long dark red cloak with bronze-drum sun pattern, bronze sword at his waist.
+
+CHAR_MY_CHAU – Công chúa Mỵ Châu
+Character sheet, full body front and side view on plain beige background: Princess Mỵ Châu of Âu Lạc, about 18, gentle innocent face, long black hair half tied up with bronze hairpins, ivory wrap dress with red bronze-drum pattern hem, a cloak lined with white goose feathers.
+
+CHAR_TRONG_THUY – Trọng Thủy
+Character sheet, full body front and side view on plain beige background: Trọng Thủy, son of Zhao Tuo, about 22, handsome charming face with a friendly smile but watchful eyes, hair in a topknot with a small cap, elegant dark blue Qin-Han style robe with wide sleeves, jade pendant at his belt.
+
+======================================================================
+C. ẢNH CẢNH (theo thứ tự kịch bản)
+======================================================================
+
+NT_01 | KHUNG MỞ ĐẦU / BÌA – CẮT 3 | Đoạn 1 (hook)
+Prompt: [the soldier "bạn"] in the foreground, close and large on the left third of the frame, gripping a huge wooden-and-bronze crossbow on the Cổ Loa rampart, his face pale and anxious, sweat on his brow, eyes staring at the crossbow trigger; behind him in the misty dawn, a vast dark enemy army of Zhao Tuo below the earthen walls with black banners. Leave clear sky space at the top right for big title text.
+
+NT_02 | CẮT 3 | Đoạn 2 (mặt thành Cổ Loa, quân Triệu Đà đen đặc)
+Prompt: Wide view of the spiral earthen ramparts of Cổ Loa at foggy dawn, moats and bamboo walls; Âu Lạc soldiers on top; far below, Zhao Tuo's army of Qin-Han soldiers in scale armor packed like ants, not daring to advance; [the soldier "bạn"] small on the wall beside the giant crossbow.
+
+NT_03 | CẮT 3 | Đoạn 2 (Triệu Đà xin hòa, Trọng Thủy sang ở rể)
+Prompt: Âu Lạc royal hall with wooden pillars and bronze drums: [King An Dương Vương] on a carved wooden seat welcoming [Trọng Thủy] who bows with gifts; [Princess Mỵ Châu] peeking shyly from behind a screen; a Zhao Tuo envoy smiling falsely in the background.
+
+NT_04 | CẮT 3 | Đoạn 3 (truyền thuyết Kim Quy trao móng)
+Prompt: Legendary scene by a misty river: a giant golden turtle (Kim Quy) rising from the water, offering one glowing claw to [King An Dương Vương] who kneels on the bank; mythical light, soft and dreamlike, like an old folk painting.
+
+NT_05 | CẮT 4 | Đoạn 3 (nỏ là cỗ máy – hộp tên – cơn mưa tên)
+Prompt: Detailed close view of the giant crossbow on the rampart: thick wooden stock like a tree trunk, a big bronze trigger mechanism, a large box magazine loaded with hundreds of bronze arrowheads; three soldiers pulling the thick string together, [the soldier "bạn"] at the trigger; in the background a dark rain of arrows flying toward the enemy.
+
+NT_06 | CẮT 2 | Đoạn 3 (khảo cổ 1959 – kho mũi tên đồng ở Cầu Vực)
+Prompt: Archaeology scene in 1959 in a Vietnamese field: Vietnamese archaeologists in white shirts and straw hats kneeling beside a dig pit full of thousands of green bronze arrowheads; the earthen rampart of Cổ Loa visible in the background under a modern sky.
+
+NT_07 | CẮT 3 | Đoạn 4 (tướng Cao Lỗ và chiếc lẫy)
+Prompt: A smoky bronze workshop at night: general-craftsman Cao Lỗ (stocky man in his fifties, bald head, thick arms, leather apron) holding up a small glowing bronze trigger piece with tongs, smiling mysteriously; [the soldier "bạn"] standing in the doorway, curious; molds, furnace fire, tools on the walls.
+
+NT_08 | CẮT 3 | Đoạn 5 (Trọng Thủy đi khắp thành dò hỏi)
+Prompt: Sunny street inside Cổ Loa with stilt houses: [Trọng Thủy] on horseback smiling and chatting with guards like a friend; at the foot of the rampart he looks up toward the crossbow; on the wall above, [the soldier "bạn"] gripping the trigger tightly, suspicious.
+
+NT_09 | CẮT 2 | Đoạn 5 (phò mã, chồng của Mỵ Châu)
+Prompt: Palace garden at evening: [Trọng Thủy] and [Princess Mỵ Châu] walking hand in hand, she looks at him with complete trust; in the background her goose-feather cloak glows white in the lamplight.
+
+NT_10 | CẮT 3 | Đoạn 6 (đêm – sợi chỉ đứt – lẫy bị tráo)
+Prompt: Dark crossbow storehouse at night lit by one small oil lamp: [the soldier "bạn"] kneeling beside the giant crossbow, holding the bronze trigger in his palm with a shocked face; at the doorway a thin broken thread hanging; footprints in the dust on the floor.
+
+NT_11 | CẮT 2 | Đoạn 7 (đứng chết lặng – chọn im lặng)
+Prompt: The same dark storehouse: [the soldier "bạn"] standing frozen in the shadows, back against the wall, hand over his mouth, torn between shouting and silence; through a crack in the wall, enemy campfires glow on the distant plain.
+
+NT_12 | CẮT 3 | Đoạn 8 (phát bắn yếu ớt – giặc reo hò)
+Prompt: Morning battle at Cổ Loa: the giant crossbow fires but only a few dozen weak arrows fall limply at the foot of the wall; [the soldier "bạn"] staring in horror; Âu Lạc soldiers frozen; below, Zhao Tuo's soldiers looking up, then cheering and charging with ladders.
+
+NT_13 | CẮT 3 | Đoạn 9 (vua ôm công chúa chạy – lông ngỗng trên đường)
+Prompt: [King An Dương Vương] galloping away on horseback with [Princess Mỵ Châu] riding behind him, toward a distant sea; on the dirt road behind them a trail of white goose feathers falling one by one; on the rampart in the foreground [the soldier "bạn"] looking down at the feathers, realizing the truth.
+
+NT_14 | CẮT 3 | Đoạn 10–11 (bờ biển – giếng – câu hỏi)
+Prompt: Twilight seashore with a giant golden turtle shape faintly visible in the waves, a lone sword stuck in the sand and a feather cloak on the beach (no bodies); on the right side, an old stone well under a tree in Cổ Loa; in the far foreground [the soldier "bạn"], older now, sitting alone on the old rampart looking at the sunset.
