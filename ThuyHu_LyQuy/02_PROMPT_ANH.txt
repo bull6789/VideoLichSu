@@ -1,0 +1,74 @@
+PROMPT TẠO ẢNH – LÝ QUỲ: HẮC TOÀN PHONG CÓ THỰC SỰ LÀ ANH HÙNG?
+Kênh Hồ Sơ Lịch Sử · Khuôn ngôi thứ hai (vai "bạn" = Lý Quỳ) · Tổng 17 ảnh (2 thẻ nhân vật + 15 ảnh cảnh) · Ảnh bìa do Muse tự làm
+
+CÁCH DÙNG
+1. Mỗi ảnh = [KHỐI PHONG CÁCH] + [mô tả nhân vật nếu có] + [prompt cảnh].
+2. Tạo 2 thẻ nhân vật trước, đính kèm làm ảnh tham chiếu khi tạo cảnh có nhân vật đó. Lý Quỳ phải giữ đúng một khuôn mặt, dáng người và đôi búa trong cả tập.
+3. 16:9, nên 1920x1080, không chữ trong ảnh. Đặt tên file đúng mã (LQ_01.jpg…), để trong thư mục anh/ của tập này, gửi kèm 2 file CHAR_*.jpg.
+4. Cột "CẮT" là số khung tôi sẽ cắt từ một ảnh, nên ảnh cần bố cục RỘNG, nhiều chi tiết để phóng cận.
+5. Phần tôi tự làm đồ họa, không cần ảnh: thẻ "TIỂU THUYẾT · THỦY HỬ" và "SỬ THẬT: Tống Giang · 36 người · đầu hàng triều đình", thẻ "bản án" liệt kê các việc làm, thẻ câu hỏi chọn phe (ANH HÙNG hay CON DAO?), màn kết.
+6. Bối cảnh Bắc Tống (thế kỷ 12) theo tiểu thuyết Thủy Hử: hảo hán Lương Sơn áo vải, khăn chít đầu, quan binh nhà Tống giáp đỏ, mũ trụ; phố xá, lầu trà, đầm lau sậy Lương Sơn.
+7. AN TOÀN NỘI DUNG – BẮT BUỘC: không vẽ máu, không vẽ xác người, không vẽ cảnh chém người trúng đích, không vẽ cảnh ăn thịt người. TUYỆT ĐỐI không vẽ đứa trẻ trong đoạn Chu Đồng (chỉ vẽ Chu Đồng đứng một mình với chiếc đèn lồng). Cảnh hổ không vẽ người mẹ bị hại, chỉ vẽ tảng đá trống và cửa hang.
+
+======================================================================
+A. KHỐI PHONG CÁCH (dán ở đầu MỌI prompt) – giữ giống các tập trước
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, warm muted palette (ochre, crimson, jade green, ink blue, charcoal), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: Northern Song dynasty China as told in the novel Water Margin: outlaws in cloth clothes and head wraps, Song government soldiers in red armor, wooden teahouses, reed marshes of Liangshan. Dramatic but not gory: no blood, no corpses, no wounds shown. No text, no letters, no captions, no watermark.
+
+======================================================================
+B. THẺ NHÂN VẬT
+======================================================================
+CHAR_LY_QUY – Lý Quỳ, Hắc Toàn Phong ("bạn")
+Character sheet, full body front and side view on plain beige background: Li Kui "Black Whirlwind", huge burly man in his thirties, very dark skin, wild bristling black beard like bamboo roots, round fierce eyes, thick eyebrows, messy hair tied with a dark cloth, bare muscular chest with a black sleeveless vest, loose dark trousers, carrying two big broad axes. Also show one calm close-up with sad eyes.
+
+CHAR_TONG_GIANG – Tống Giang
+Character sheet, full body front and side view on plain beige background: Song Jiang, short stocky man in his forties, dark-skinned round face, small eyes, neat short beard, calm warm smile, plain dark green scholar-official robe with a black soft cap; looks humble and kind but with a calculating look in a second close-up.
+
+======================================================================
+C. ẢNH CẢNH (theo thứ tự kịch bản)
+======================================================================
+
+LQ_01 | KHUNG MỞ ĐẦU / BÌA – CẮT 3 | Đoạn 1 (hook)
+Prompt: [Li Kui] in the foreground, large on the left third of the frame, holding his two axes, face dark and conflicted, looking straight at the viewer; behind him a dramatic stormy sky over a crowded execution ground with banners and a gallows platform, dust and wind swirling like a black whirlwind. Leave clear stormy sky space at the top right for big title text.
+
+LQ_02 | CẮT 3 | Đoạn 2 (ngục tốt Giang Châu – cờ bạc, say rượu)
+Prompt: A rowdy gambling den in Jiangzhou city: [Li Kui] in a jailer's simple uniform slamming his fist on a table, scattering dice and coins, other gamblers fleeing; a wine jar tipped over; people in the street outside stepping away from the door.
+
+LQ_03 | CẮT 3 | Đoạn 3 (gặp Tống Giang – mười lạng bạc)
+Prompt: A riverside tavern in Jiangzhou: [Song Jiang] in exile clothes smiling kindly and handing a small bag of silver to [Li Kui], who kneels on one knee in surprise and gratitude; Dai Zong (thin courier in grey) watching beside them; river and boats outside the window.
+
+LQ_04 | CẮT 2 | Đoạn 4 (sử thật: Tống Giang có thật – tiểu thuyết vs sử)
+Prompt: A historian's desk at night: on the left an old plain history book open to a short dry page; on the right a thick colorful illustrated novel open on a dramatic picture of a black-faced axe warrior; an oil lamp between them.
+
+LQ_05 | CẮT 3 | Đoạn 5 (Tầm Dương lâu – thơ phản – bị bắt)
+Prompt: Xunyang Tower at night: a drunken [Song Jiang] writing a poem with a big brush on a white wall; next scene in the same image on the right, government soldiers arresting him in the morning, officials pointing at the poem.
+
+LQ_06 | CẮT 4 | Đoạn 5–6 (cướp pháp trường Giang Châu)
+Prompt: Jiangzhou execution ground at noon: a crowd of townspeople watching, an executioner raising a big blade over the kneeling [Song Jiang]; above, [Li Kui] bare-chested leaping down from the roof of a teahouse with two axes raised, mid-air like a thunderbolt; panic beginning in the crowd. No blood, no one being struck.
+
+LQ_07 | CẮT 3 | Đoạn 6 (hỗn loạn – dân thường bỏ chạy)
+Prompt: Chaos at the execution ground: townspeople, women and old men fleeing in all directions, overturned baskets and stalls, dust; Liangshan outlaws in the background shouting with raised hands for [Li Kui] to stop; [Li Kui] seen from behind as a dark silhouette swinging axes in the dust. No blood, no bodies.
+
+LQ_08 | CẮT 3 | Đoạn 7 (về quê – tên cướp mạo danh)
+Prompt: A forest road in the mountains: a skinny fake bandit (Li Gui) with charcoal-painted face and two cheap axes kneeling and begging; [Li Kui] standing over him, axe lowered, about to show mercy and offering a small bag of silver.
+
+LQ_09 | CẮT 2 | Đoạn 8 (phát hiện bị lừa – tàn nhẫn)
+Prompt: Dusk at a lonely hut in the forest: [Li Kui] crouching outside the window overhearing the fake bandit and his wife whispering a plot inside; his face turning from shock to cold fury; a fire glowing ominously. Do not show any killing or eating.
+
+LQ_10 | CẮT 3 | Đoạn 9 (cõng mẹ qua núi – mẹ khát – hổ)
+Prompt: Yiling mountain pass at sunset: [Li Kui] carrying his blind old mother on his back along a cliff path, both smiling; on the right side of the same image, later: an empty flat rock beside the path, a dropped walking stick, and the dark mouth of a tiger cave with yellow eyes glowing inside. Do not show the mother being hurt.
+
+LQ_11 | CẮT 2 | Đoạn 9 (giết bốn con hổ)
+Prompt: Inside the tiger cave: [Li Kui] roaring with grief, fighting a huge tiger with his axes, two tiger cubs fleeing; dramatic light from the cave entrance. No blood.
+
+LQ_12 | CẮT 2 | Đoạn 10 (Chu Đồng – không vẽ đứa trẻ)
+Prompt: A misty lotus pond at night with floating lanterns: General Zhu Tong (tall man with a long beautiful beard, green robe) standing alone, holding a small empty child's lantern, his face full of horror and despair; in the far background, the dark silhouette of [Li Kui] walking away into the fog. Absolutely no child shown.
+
+LQ_13 | CẮT 3 | Đoạn 11–12 (con dao trong tay ca ca – chiêu an)
+Prompt: The Liangshan grand hall with the "Loyalty Hall" banner (no readable text): an imperial envoy unrolling an amnesty edict, the outlaw chiefs kneeling; [Li Kui] standing up and kicking over a banquet table, shouting; [Song Jiang] raising his hand to stop him with a stern face.
+
+LQ_14 | CẮT 3 | Đoạn 13–14 (chén rượu độc – cái chết)
+Prompt: A quiet room at night lit by one candle: an aged [Song Jiang] pouring wine for [Li Kui]; Li Kui drinking with trust; then, in the same image, Li Kui kneeling with tears, holding Song Jiang's hand, both understanding the cup was poisoned. Tragic, quiet, no death shown.
+
+LQ_15 | CẮT 3 | Đoạn 15 (phán quyết – câu hỏi)
+Prompt: Twilight over the reed marshes of Liangshan: two simple graves side by side on a hill, with a pair of rusty axes leaning against one stone; a black whirlwind of leaves spinning above them; a lone boat in the reeds.
