@@ -62,3 +62,5 @@ Khi dựng tập khuôn mới:
 - Chuyển động chậm rãi, không lia nhanh gây chóng mặt: imgpack đã giảm zoom/pan (bản ngang zoom 5%/shot, pan 4%; bản dọc mỗi shot chỉ trôi tối đa 5% bề ngang quanh vị trí chủ thể trong FOCUS). Không đặt mode pan cho các shot ngắn dưới 2 giây.
 - Phụ đề chữ lớn, viền đen, từ khóa tô vàng (KEYS) như cũ.
 - Lịch đăng: mỗi ngày 1 video dài 20:00 và Shorts_1 lúc 11:30.
+
+- Nhãn `lab="TH"` (TIỂU THUYẾT · THỦY HỬ) dùng cho các tập Thủy Hử: đoạn lấy từ tiểu thuyết gắn TH, đoạn "Sử chép" gắn ST. Tập Lý Quỳ: vai "bạn" là chính Lý Quỳ (nhân vật tiểu thuyết) theo ý Thưởng, nên các đoạn kể về bạn gắn TH thay cho HC.
