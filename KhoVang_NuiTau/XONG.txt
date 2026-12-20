@@ -1,0 +1,22 @@
+DA DUNG XONG - KhoVang_NuiTau (Se ra sao neu ban dao kho vang 4.000 tan o nui Tau?) - khuon ngoi thu hai
+Ngay dung: 21/12/2026 (Claude, tu dong). Can cau: 60 cau, 0 cau lech, giong doc 276,0 giay (+12,1 giay ngat nghi theo ghi chu).
+
+File trong video/ (dung 3 file):
+- KhoVang_NuiTau.mp4               ban ngang 1920x1080, 4:51, 88,0 MB (YouTube, Facebook) - dang 20:00
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Đào Kho Vàng 4.000 Tấn Ở Núi Tàu – Và Có Người Đã Đào Trước?"
+- KhoVang_NuiTau_Shorts_1.mp4      doc 1080x1920, 0:44, 10,6 MB (Shorts, Reels) - dang 11:30
+    Doan 0:00,7 - 0:42,9 (cau 0-7): "Se ra sao neu ban dao kho vang bon nghin tan..." -> loi ke ham doi 84 tau,
+    4.000 tan vang giau trong nui Tau -> "khong co ho so quan su Nhat hay Dong minh nao kiem chung".
+    Chu tren clip: "4.000 TẤN VÀNG NHẬT / GIẤU TRONG NÚI TÀU?"
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Đào Kho Vàng Yamashita Ở Núi Tàu? #Shorts"
+- KhoVang_NuiTau_TikTok_Doc.mp4    doc 1080x1920 tron tap, 4:50, 74,7 MB (TikTok)
+    Chu tren clip: "SẼ RA SAO NẾU BẠN / ĐÀO KHO VÀNG 4.000 TẤN?"
+
+Hook man ngang: "SẼ RA SAO NẾU BẠN ĐÀO KHO VÀNG 4.000 TẤN / VÀ CÓ NGƯỜI ĐÃ ĐÀO TRƯỚC?"
+Nhan tren hinh: HU CAU (vai ban - tho dao thue), TRUYEN THUYET (ham doi Yamashita, loi don Philippines),
+  SU THAT (vu kien 1971, cuoc tham do 1993-2003-2010-2015, gieng vuong).
+Do hoa: Loi ke hay Ho so, dong thoi gian 1993-2015, binh luan BI LAY MAT hay CHUA TUNG CO, man ket hen tap Ham Nghi.
+Am thanh: nen gio; gio rit, no min, tim dap theo ghi chu; them whoosh (1993, 2010), impact ("cua ham khong bao gio mo"), chuong (cu Tiep qua doi).
+Hinh: anh KV_05 co co do va quoc huy Viet Nam trong phong xu (vu kien thuc te o nuoc ngoai) - da cat bo, khong hien tren video.
+LUU Y KHI DANG: Vai "ban" la hu cau - can ghi ro trong mo ta khi dang.
+Ke hoach dung: plan.py (cung thu muc).
