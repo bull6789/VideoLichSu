@@ -1,0 +1,22 @@
+DA DUNG XONG - LaBo_NguyenHuuChinh (Lã Bố và "Lã Bố của Việt Nam" Nguyễn Hữu Chỉnh) - ke kieu tai lieu so sanh, khong dung vai "ban"
+Ngay dung: 22/12/2026 (Claude, tu dong). Can cau: 70 cau, 0 cau lech. Giong doc 255,4 giay goc (+15,7 giay ngat nghi theo ghi chu va chuyen doan).
+
+File trong video/ (dung 3 file):
+- LaBo_NguyenHuuChinh.mp4               ban ngang 1920x1080, 4:34, 87,9 MB (YouTube, Facebook) - dang 20:00
+    Tieu de goi y: "Lã Bố Của Việt Nam? Nguyễn Hữu Chỉnh – Phục Vụ Ba Phe, Mỗi Lần Đổi Chủ Một Triều Đại Sụp Đổ"
+- LaBo_NguyenHuuChinh_Shorts_1.mp4      doc 1080x1920, 0:44, 11,3 MB (Shorts, Reels) - dang 11:30
+    Doan 0:00,7 - 0:44,0 (cau 0-13): "Trung Quoc co La Bo, gia no ba ho..." -> "Nguoi ay ten Nguyen Huu Chinh" -> ba phe:
+    chua Trinh, Tay Son, vua Le -> ket o cau hoi "Ba phe, hai lan quay lung. Nghe quen khong?"
+    Chu tren clip: "LÃ BỐ CỦA VIỆT NAM / PHỤC VỤ BA PHE?"
+    Tieu de goi y: "Lã Bố Ba Họ – Việt Nam Có Người Ba Phe? #Shorts"
+- LaBo_NguyenHuuChinh_TikTok_Doc.mp4    doc 1080x1920 tron tap, 4:33, 71,2 MB (TikTok)
+    Chu tren clip: "LÃ BỐ BA HỌ / NGUYỄN HỮU CHỈNH BA PHE"
+
+Hook man ngang: "TRUNG QUỐC CÓ LÃ BỐ BA HỌ / VIỆT NAM CÓ AI BA PHE?"
+Nhan tren hinh: TIEU THUYET · DIEN NGHIA (La Bo ba ho, Xich Tho lam qua), SU THAT (chinh su chep La Bo giet Dinh Nguyen,
+Dong Trac nem kich; Nguyen Huu Chinh 1782, 1786, Dai tu do, Vu Van Nham, cuoi 1787 - dau 1788).
+Do hoa: bang "Ba ho - ba phe", diem giong nhau #1, #2, moc 1782 -> 1786 -> 1787/1788, "phan bang cay kich - phan bang bo oc",
+binh luan chon phe, man ket (nguon tham khao + DANG KY KENH, bai khong hen tap sau).
+Am thanh: nen u am; tieng binh khi, trong tran va khoang lang theo ghi chu; them whoosh, impact, chuong nhe.
+LUU Y KHI DANG: so sanh La Bo dua ca tren tieu thuyet Tam Quoc Dien Nghia lan chinh su - bai da tach ro, nen ghi trong mo ta.
+Ke hoach dung: plan.py (cung thu muc).
