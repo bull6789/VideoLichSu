@@ -1,0 +1,22 @@
+DA DUNG XONG - YetKieu (Yet Kieu - nguoi duc thuyen khong co trong su) - ke kieu tai lieu, khong dung vai "ban"
+Ngay dung: 22/12/2026 (Claude, tu dong). Can cau: 58 cau, 1 cau lech nho (cau ngan "đục thuyền." - khong anh huong), giong doc 272,0 giay (+10,2 giay ngat nghi theo ghi chu va chuyen doan).
+
+File trong video/ (dung 3 file):
+- YetKieu.mp4               ban ngang 1920x1080, 4:45, 87,9 MB (YouTube, Facebook) - dang 20:00
+    Tieu de goi y: "Sẽ Ra Sao Nếu Người Đục Chìm 30 Thuyền Giặc Không Hề Có Trong Sử? Sự Thật Về Yết Kiêu"
+- YetKieu_Shorts_1.mp4      doc 1080x1920, 0:42, 11,3 MB (Shorts, Reels) - dang 11:30
+    Doan 2:15,4 - 2:56,6 (cau 28-36): "Dan gian ke, dem dem Yet Kieu lan ra ham doi Nguyen..." -> duc lo, nhet gie, giat day,
+    thuyen chim -> bi bat, loi dap "toi chi la hang kem", lan mat -> ket o cau hoi "chien thuat ay co kha thi khong?"
+    Chu tren clip: "MỘT NGƯỜI ĐỤC CHÌM / 30 THUYỀN MỘT ĐÊM?"
+    Tieu de goi y: "Sẽ Ra Sao Nếu Một Người Đục Chìm 30 Thuyền Giặc Trong Một Đêm? #Shorts"
+- YetKieu_TikTok_Doc.mp4    doc 1080x1920 tron tap, 4:44, 74,1 MB (TikTok)
+    Chu tren clip: "YẾT KIÊU ĐỤC 30 THUYỀN / SỬ KHÔNG GHI MỘT CHỮ?"
+
+Hook man ngang: "ĐỤC CHÌM 30 THUYỀN GIẶC TRONG MỘT ĐÊM / SỬ KHÔNG GHI MỘT CHỮ?"
+Nhan tren hinh: SU THAT (Bai Tan 1285, theo Dai Viet su ky toan thu), TRUYEN THUYET (Ha Bi, trau trang, duc thuyen).
+Do hoa: cau "chim hong hoc - sau tru canh", 1 nguoi hay 1 doi linh lan, bang doi chieu su that - truyen thuyet, binh luan chon phe, man ket.
+Am thanh: nen song nuoc; trong tran, gio rit, tim dap, am thuyen chim theo ghi chu; them whoosh, chuong, impact nhe.
+LUU Y KHI DANG: viec duc thuyen va long trau than la TRUYEN THUYET, khong co trong chinh su - can ghi ro trong mo ta khi dang.
+LUU Y ANH: YK_09 ve trau mau den trong khi bai ke la trau trang (hien vai giay luc 2:00); YK_14 co them mot nguoi giong Yet Kieu quy truoc ban tho.
+Man ket de chung la DANG KY KENH (bai khong hen tap sau).
+Ke hoach dung: plan.py (cung thu muc).
