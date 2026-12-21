@@ -1,0 +1,78 @@
+PROMPT TẠO ẢNH – LÃ BỐ VÀ "LÃ BỐ CỦA VIỆT NAM" NGUYỄN HỮU CHỈNH
+Kênh Hồ Sơ Lịch Sử · Kể kiểu tài liệu so sánh · Tổng 16 ảnh mới (2 thẻ nhân vật mới + 14 ảnh cảnh) · Ảnh bìa do Muse tự làm
+
+CÁCH DÙNG
+1. Mỗi ảnh = [KHỐI PHONG CÁCH phù hợp] + [mô tả nhân vật nếu có] + [prompt cảnh].
+2. Thẻ nhân vật: DÙNG LẠI CHAR_TAO_THAO và CHAR_LUU_BI (các tập Tam Quốc trước). Tạo mới CHAR_LA_BO và CHAR_NGUYEN_HUU_CHINH.
+3. 16:9, nên 1920x1080, không chữ trong ảnh. Đặt tên file đúng mã (NHC_01.jpg…), để trong thư mục anh/ của tập này, gửi kèm 4 file CHAR_*.jpg.
+4. Cột "CẮT" là số khung tôi sẽ cắt từ một ảnh, nên ảnh cần bố cục RỘNG, nhiều chi tiết để phóng cận.
+5. Phần tôi tự làm đồ họa, không cần ảnh: bảng so sánh "LÃ BỐ – 3 HỌ / NGUYỄN HỮU CHỈNH – 3 PHE" (Đinh Nguyên – Đổng Trác – Lưu Bị / chúa Trịnh – Tây Sơn – vua Lê), dòng thời gian 1782 → 1786 → 1787/1788, câu "phản bằng cây kích – phản bằng bộ óc", thẻ "TIỂU THUYẾT / SỬ THẬT", thẻ câu hỏi chọn phe (LÃ BỐ BA HỌ hay NGUYỄN HỮU CHỈNH BA PHE?), màn kết.
+6. Có HAI bối cảnh, dùng đúng khối phong cách cho từng ảnh: A1 cho cảnh Tam Quốc (Trung Hoa thời Đông Hán), A2 cho cảnh Việt Nam thế kỷ 18 (Lê – Trịnh – Tây Sơn). Người Việt thế kỷ 18 mặc áo tấc/áo giao lĩnh, khăn vấn, quan lại đội mũ cánh chuồn kiểu Lê trung hưng, quân Tây Sơn quấn khăn đỏ, áo vải nâu; KHÔNG dùng trang phục nhà Thanh, không bím tóc.
+7. Không vẽ máu, không vẽ cảnh hành hình (Nguyễn Hữu Chỉnh bị xử tử chỉ gợi bằng bóng tối, xiềng xích, cổng thành).
+
+======================================================================
+A1. KHỐI PHONG CÁCH TAM QUỐC
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, warm muted palette (ochre, crimson, jade green, ink blue), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: China in the late Eastern Han and Three Kingdoms period (around 189–199 AD). No blood, no execution shown. No text, no letters, no captions, no watermark.
+
+======================================================================
+A2. KHỐI PHONG CÁCH VIỆT NAM THẾ KỶ 18
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, warm muted palette (ochre, crimson, jade green, ink blue), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: Đại Việt in the late 18th century (Lê–Trịnh court in Thăng Long and the Tây Sơn army): Vietnamese officials in long "áo tấc" robes and Lê-style winged hats, soldiers in brown tunics, Tây Sơn troops with red head wraps; Vietnamese architecture with curved roofs, war boats on rivers. NOT Qing Chinese costume, no queues. No blood, no execution shown. No text, no letters, no captions, no watermark.
+
+======================================================================
+B. THẺ NHÂN VẬT MỚI
+======================================================================
+CHAR_LA_BO – Lã Bố (dùng A1)
+Character sheet, full body front and side view on plain beige background: Lü Bu, tall imposing warrior in his thirties, handsome proud face, headdress with two long pheasant tail feathers, red and gold armor with a red cape, long crescent halberd; next to him the huge red horse Red Hare.
+
+CHAR_NGUYEN_HUU_CHINH – Nguyễn Hữu Chỉnh (dùng A2)
+Character sheet, full body front and side view on plain beige background: Nguyễn Hữu Chỉnh, Vietnamese 18th-century statesman-general in his forties, sharp intelligent face, thin mustache and goatee, confident sly smile, eloquent hand gesture; wearing a dark blue long áo tấc robe with a red belt and a Lê-dynasty official hat; also a version in light armor standing on a war boat.
+
+(Dùng lại: CHAR_TAO_THAO, CHAR_LUU_BI. Nhân vật phụ mô tả ngay trong prompt cảnh: Đổng Trác, Đinh Nguyên, chúa Trịnh, Hoàng Đình Bảo, Nguyễn Nhạc, Nguyễn Huệ, vua Lê Chiêu Thống, Vũ Văn Nhậm. Nguyễn Huệ vẽ trang nghiêm, uy nghi.)
+
+======================================================================
+C. ẢNH CẢNH (theo thứ tự kịch bản)
+======================================================================
+
+NHC_01 | KHUNG MỞ ĐẦU / BÌA – CẮT 3 | Đoạn 1–2 (hook) – A2 bên phải, A1 bên trái
+Prompt: Split-screen composition: on the left, [Lü Bu] in red armor with his halberd against a Han dynasty battlefield; on the right, [Nguyễn Hữu Chỉnh] in his áo tấc robe holding a folded strategy letter against the curved roofs of Thăng Long in the 18th century; the two figures turned toward each other like mirror images, a crack of light between them. Leave space at the top center for big title text.
+
+NHC_02 | CẮT 2 | Đoạn 3 (Lã Bố ba họ – tiểu thuyết) – A1
+Prompt: Three ancestral name tablets standing in a row on an altar with a halberd lying in front of them; in the background an old illustrated novel open on a woodblock picture of Zhang Fei shouting; candle light.
+
+NHC_03 | CẮT 3 | Đoạn 4 (Nguyễn Hữu Chỉnh – ba phe) – A2
+Prompt: Three banners side by side in one wide image: the Trịnh lord's palace with yellow banners on the left, the Tây Sơn camp with red banners in the middle, the Lê emperor's palace in Thăng Long on the right; [Nguyễn Hữu Chỉnh] walking from one to the next, small figure on a long road.
+
+NHC_04 | CẮT 3 | Đoạn 6 (tài tới mức ai cũng muốn – Lã Bố) – A1
+Prompt: [Lü Bu] on the Red Hare charging through a battlefield, several warlords watching from different hills with envy and fear.
+
+NHC_05 | CẮT 3 | Đoạn 6 (Nguyễn Hữu Chỉnh – đỗ Hương cống, thủy chiến, thuyết phục Nguyễn Nhạc) – A2
+Prompt: Two-part scene: on the left, a 16-year-old [Nguyễn Hữu Chỉnh] at a provincial examination hall holding his brush proudly; on the right, the adult Chỉnh standing confidently before Nguyễn Nhạc (Tây Sơn leader, broad stern man in a red robe) in a Quy Nhơn war tent, gesturing eloquently.
+
+NHC_06 | CẮT 3 | Đoạn 8 (Lã Bố: giết Đinh Nguyên – kích bay – tì nữ) – A1
+Prompt: Two moments in one wide image: on the left, [Lü Bu] in a night tent hesitating over sleeping Ding Yuan (do not show the killing); on the right, a furious Dong Zhuo (huge fat tyrant in purple) throwing a short halberd that flies past Lü Bu's head, a frightened young maid peeking from behind a screen.
+
+NHC_07 | CẮT 3 | Đoạn 9 (1782 – kiêu binh giết Hoàng Đình Bảo, Chỉnh chạy vào Nam) – A2
+Prompt: Thăng Long at night in 1782: rioting palace soldiers with torches and spears storming a mansion; in the foreground at a river dock, [Nguyễn Hữu Chỉnh] hurrying his family onto a boat, looking back at the burning city.
+
+NHC_08 | CẮT 2 | Đoạn 11 (Lã Bố cướp Từ Châu) – A1
+Prompt: Night at Xu province city gate: a traitor officer opening the gate, [Lü Bu] riding in with cavalry; far on the horizon, [Liu Bei]'s army fighting another battle, unaware.
+
+NHC_09 | CẮT 3 | Đoạn 12 (1786 – hiến kế phù Lê diệt Trịnh) – A2
+Prompt: Tây Sơn war council: [Nguyễn Hữu Chỉnh] pointing at a map of Đại Việt with an arrow going north; Nguyễn Huệ (commanding young general with a fierce dignified face, red headscarf and armor) listening intently; Tây Sơn war boats on the river outside.
+
+NHC_10 | CẮT 3 | Đoạn 12 (Tây Sơn rút về – bỏ Chỉnh lại – bám theo) – A2
+Prompt: Dawn on the coast: the Tây Sơn fleet sailing away south; on a small fishing boat, [Nguyễn Hữu Chỉnh] chasing after them, waving desperately; a Thăng Long silhouette behind him.
+
+NHC_11 | CẮT 3 | Đoạn 12 (Đại tư đồ – một chúa Trịnh mới) – A2
+Prompt: Thăng Long palace hall: young emperor Lê Chiêu Thống (pale, nervous young man in yellow robe) on the throne, but [Nguyễn Hữu Chỉnh] standing tall beside the throne receiving bowing officials, clearly holding the real power.
+
+NHC_12 | CẮT 3 | Đoạn 13 (quay lại chống Tây Sơn – Vũ Văn Nhậm – thua chạy) – A2
+Prompt: A river battle in the north: Tây Sơn troops in red head wraps led by general Vũ Văn Nhậm (stern general in black armor) crushing Chỉnh's forces; [Nguyễn Hữu Chỉnh] retreating on horseback beside the fleeing young emperor toward the mountains.
+
+NHC_13 | CẮT 3 | Đoạn 15–16 (kết cục – Lã Bố trước Tào Tháo / Chỉnh bị giải về) – A1 trái, A2 phải
+Prompt: Split-screen mirror image: on the left, [Lü Bu] bound and kneeling before [Cao Cao] while [Liu Bei] speaks; on the right, [Nguyễn Hữu Chỉnh] in chains being led through the gate of Thăng Long by Tây Sơn soldiers at dusk. No execution shown.
+
+NHC_14 | CẮT 3 | Đoạn 17–19 (cây kích và bộ óc – câu hỏi) – A1/A2 kết hợp
+Prompt: Symbolic image: a long halberd and a rolled strategy scroll crossed on an old table, half lit by a Han-style lamp and half by a Vietnamese oil lamp; behind them on the wall, two faded portraits (a red-armored warrior and a Vietnamese mandarin) facing each other.

@@ -1,0 +1,26 @@
+HƯỚNG DẪN GIỌNG ĐỌC CHO MUSE – TẬP LÃ BỐ VÀ NGUYỄN HỮU CHỈNH (03_HUONG_DAN_GIONG_DOC.txt)
+Kênh Hồ Sơ Lịch Sử · đọc file 01_BAN_DOC.txt · cùng quy ước với kênh Tạp Hóa Âm Phủ
+
+1. CÀI ĐẶT
+- Giọng 3, tốc độ 95.
+- Đọc NGUYÊN VĂN 01_BAN_DOC.txt, không thêm, bớt, đảo câu (máy căn phụ đề theo đúng từng câu).
+- Xuất một file duy nhất am_thanh.mp3.
+
+2. GHI CHÚ TRONG NGOẶC VUÔNG – KHÔNG ĐỌC
+- Mọi chữ trong ngoặc vuông, ví dụ [Im lặng 1 giây], [Tiếng binh khí], [Tiếng trống trận], là ghi chú dựng video. Muse BỎ QUA, không đọc, không cần tự tạo khoảng lặng hay tiếng động.
+- Khoảng lặng và hiệu ứng âm thanh Claude sẽ tự chèn đúng chỗ khi dựng video.
+
+3. NGẮT NGHỈ KHI ĐỌC
+- Dòng trống giữa hai đoạn văn = chuyển đoạn: nghỉ tự nhiên khoảng 1 giây.
+- Trong đoạn: đọc tự nhiên, không ngắt thêm.
+
+4. CÁCH ĐỌC SỐ VÀ TÊN
+- "1782", "1786", "1787", "1788" đọc là năm: một nghìn bảy trăm tám mươi hai…
+- "Nguyễn Hữu Chỉnh", "Hoàng Đình Bảo", "Nguyễn Nhạc", "Nguyễn Huệ", "Lê Chiêu Thống", "Vũ Văn Nhậm", "Đinh Nguyên", "Đổng Trác" đọc rõ từng chữ.
+
+5. GIỌNG CHUNG
+- Câu mở đầu (hook) đọc chậm, nặng, nhấn vào "gia nô ba họ" và "một triều đại sụp đổ".
+- Câu "Người ấy tên Nguyễn Hữu Chỉnh." đọc tách riêng, rõ, như mở một hồ sơ.
+- Các câu "Điểm giống nhau thứ…": rõ ràng, như đánh dấu chương.
+- Câu "Lã Bố phản bằng cây kích. Nguyễn Hữu Chỉnh phản bằng bộ óc." đọc chậm, nhấn từng vế.
+- Câu hỏi cuối bài: chậm, rõ, để người nghe muốn trả lời.
