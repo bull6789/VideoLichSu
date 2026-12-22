@@ -1,0 +1,28 @@
+HƯỚNG DẪN GIỌNG ĐỌC CHO MUSE – TẬP VƯỜN KHÔNG NHÀ TRỐNG 1285 (03_HUONG_DAN_GIONG_DOC.txt)
+Kênh Hồ Sơ Lịch Sử · đọc file 01_BAN_DOC.txt · cùng quy ước với kênh Tạp Hóa Âm Phủ
+
+1. CÀI ĐẶT
+- Giọng 3, tốc độ 95.
+- Đọc NGUYÊN VĂN 01_BAN_DOC.txt, không thêm, bớt, đảo câu (máy căn phụ đề theo đúng từng câu).
+- Xuất một file duy nhất am_thanh.mp3.
+
+2. GHI CHÚ TRONG NGOẶC VUÔNG – KHÔNG ĐỌC
+- Mọi chữ trong ngoặc vuông, ví dụ [Im lặng 1 giây], [Tiếng gió rít], [Tiếng tim đập], [Tiếng trống trận], là ghi chú dựng video. Muse BỎ QUA, không đọc, không cần tự tạo khoảng lặng hay tiếng động.
+- Khoảng lặng và hiệu ứng âm thanh Claude sẽ tự chèn đúng chỗ khi dựng video.
+
+3. NGẮT NGHỈ KHI ĐỌC
+- Dòng trống giữa hai đoạn văn = chuyển đoạn: nghỉ tự nhiên khoảng 1 giây.
+- Trong đoạn: đọc tự nhiên, không ngắt thêm.
+
+4. CÁCH ĐỌC SỐ VÀ TÊN
+- "1285" đọc là năm: một nghìn hai trăm tám mươi lăm.
+- "Nguyên Mông", "Diên Hồng", "Trần Quốc Tuấn", "Hịch tướng sĩ", "Thoát Hoan", "Hàm Tử", "Chương Dương", "Tây Kết", "thanh dã" đọc rõ từng chữ.
+
+5. GIỌNG CHUNG
+- Câu mở đầu (hook) đọc chậm, nặng, nhấn vào "chiếm được Thăng Long" và "chính là điều bạn mong muốn".
+- Đoạn lửa bén mái tranh: giọng trầm, tiếc nuối. Câu "Tay bạn cầm đuốc, nhưng quyết định ấy không phải của bạn." đọc chậm.
+- Câu "muốn giữ nước, trước hết phải bỏ kinh đô" nhấn từng vế.
+- Đoạn đêm cuối nhìn sang nhà hàng xóm: hạ giọng, như kể bí mật. Câu "Đó là bí mật bạn mang theo vào rừng." đọc chậm, dứt khoát.
+- Đoạn phản công (Hàm Tử, Chương Dương, Tây Kết): nhịp nhanh hơn một chút, mạnh mẽ.
+- Câu "Bạn chỉ biết mình đã im lặng." đọc chậm, nhẹ, để lắng.
+- Hai câu hỏi cuối bài: chậm, rõ, để người nghe muốn trả lời.

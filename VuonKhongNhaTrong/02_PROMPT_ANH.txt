@@ -1,0 +1,79 @@
+PROMPT TẠO ẢNH – VƯỜN KHÔNG NHÀ TRỐNG 1285: BỎ THĂNG LONG ĐỂ GIỮ THĂNG LONG
+Kênh Hồ Sơ Lịch Sử · Khuôn ngôi thứ hai (vai "bạn" – người dân Thăng Long) · Tổng 18 ảnh (2 thẻ nhân vật mới + 16 ảnh cảnh) · Ảnh bìa do Muse tự làm
+
+CÁCH DÙNG
+1. Mỗi ảnh = [KHỐI PHONG CÁCH] + [mô tả nhân vật nếu có] + [prompt cảnh].
+2. Thẻ nhân vật: DÙNG LẠI CHAR_TRAN_HUNG_DAO (tập Quan Vũ – Đức Thánh Trần, Yết Kiêu). Tạo mới CHAR_BAN (người dân – vai "bạn") và CHAR_HANG_XOM (người hàng xóm). Đính kèm thẻ làm ảnh tham chiếu khi tạo cảnh có nhân vật đó, để "bạn" giống nhau suốt tập.
+3. 16:9, nên 1920x1080, không chữ trong ảnh. Đặt tên file đúng mã (VK_01.jpg…), để trong thư mục anh/ của tập này, gửi kèm 3 file CHAR_*.jpg.
+4. Cột "CẮT" là số khung tôi sẽ cắt từ một ảnh, nên ảnh cần bố cục RỘNG, nhiều chi tiết để phóng cận.
+5. Phần tôi tự làm đồ họa, không cần ảnh: bản đồ Thăng Long bị bỏ trống và mũi tên dân rút, dòng thời gian 1285 (quân Nguyên vào Thăng Long → tháng 4–6 âm lịch: Hàm Tử – Chương Dương – Tây Kết → giải phóng Thăng Long), thẻ "SỬ THẬT / HƯ CẤU · VAI CỦA BẠN", câu "Muốn giữ nước, trước hết phải bỏ kinh đô", thẻ câu hỏi chọn phe (QUYẾT SÁCH ANH HÙNG hay CÁI GIÁ QUÁ TÀN NHẪN? – BÁO hay IM LẶNG?), màn kết.
+6. TRANG PHỤC ĐẠI VIỆT THỜI TRẦN (thế kỷ 13): dân thường áo ngắn nâu/chàm, quần lửng, khăn quấn đầu, phụ nữ yếm, váy đen, khăn mỏ quạ, nón lá; nhà tranh vách đất, cây cau, giếng làng, lũy tre; lính Trần quấn khăn, áo ngắn, giáp nhẹ, có người xăm mình; tướng áo giao lĩnh. Quân Nguyên Mông: kỵ binh mũ lông, giáp da, cung ngựa, cờ Nguyên. KHÔNG dùng cổ trang phim Trung Quốc cho người Việt.
+7. Không vẽ máu, không vẽ xác người. Cảnh lửa chỉ là nhà cháy, không có người trong lửa.
+
+======================================================================
+A. KHỐI PHONG CÁCH (dán ở đầu MỌI prompt) – giữ giống các tập trước
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, warm muted palette (ochre, ember orange, smoke grey, rice-field green, night indigo, crimson), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: Đại Việt under the Trần dynasty in 1285, Thăng Long and the surrounding villages of the Red River delta during the second Mongol-Yuan invasion. Vietnamese commoners in short brown or indigo tunics, head wraps, conical hats, women in black skirts and yếm; thatched houses with mud walls, areca palms, village wells, bamboo hedges. Yuan cavalry in fur hats and leather armor. NOT Chinese costume for Vietnamese characters. No blood, no dead bodies. No text, no letters, no captions, no watermark.
+
+======================================================================
+B. THẺ NHÂN VẬT
+======================================================================
+CHAR_BAN – "Bạn", người dân Thăng Long (vai chính)
+Character sheet, full body front and side view on plain beige background: a Vietnamese commoner man of the Trần dynasty, about 30, lean farmer's body, sun-tanned skin, honest tired face with determined eyes, short beard stubble, dark cloth head wrap, short brown tunic with a cloth belt, rolled-up trousers, bare feet; also a version carrying a shoulder pole with two baskets, and a version holding a burning torch.
+
+CHAR_HANG_XOM – Người hàng xóm
+Character sheet, full body front and side view on plain beige background: a Vietnamese commoner man of the Trần dynasty, about 45, stocky, round kind face with a nervous, guilty look, thin mustache, indigo short tunic, black head wrap, holding a hoe; also a version holding a baby gently in his arms (friendly neighbor).
+
+(Dùng lại: CHAR_TRAN_HUNG_DAO – Hưng Đạo Vương Trần Quốc Tuấn. Nhân vật phụ mô tả ngay trong prompt cảnh: vợ, đứa con nhỏ, mẹ già của "bạn"; bô lão Diên Hồng; Thoát Hoan – hoàng tử Nguyên, mặt kiêu ngạo, áo choàng lông, giáp vàng.)
+
+======================================================================
+C. ẢNH CẢNH (theo thứ tự kịch bản)
+======================================================================
+
+VK_01 | KHUNG MỞ ĐẦU / BÌA – CẮT 3 | Đoạn 1 (hook) – "bạn" ở tiền cảnh
+Prompt: [Bạn] in the foreground, close and large, holding a burning torch, face lit orange, looking back over his shoulder; behind him the walls and curved roofs of Thăng Long under a smoky dusk sky, and on the far horizon a dark line of Mongol cavalry with banners approaching. Leave sky space at the top for big title text.
+
+VK_02 | CẮT 3 | Đoạn 2 (lửa bén mái tranh – lệnh truyền về làng)
+Prompt: Village at dusk: [Bạn] has just set fire to his own thatched house, flames climbing the roof; his wife holding a small child and his old mother standing beside him watching silently; a village crier with a gong and a rolled order scroll walking past other houses where neighbors also hold torches. No one inside the fire.
+
+VK_03 | CẮT 3 | Đoạn 2 (gian bếp, cột nhà, góc sân – kỷ niệm)
+Prompt: Inside the thatched house just before the fire reaches it: the kitchen corner with clay pots and a hearth, a wooden pillar with carved marks, a small yard where a toddler's tiny footprints are in the dust; warm firelight creeping in from the roof edge, smoke drifting.
+
+VK_04 | CẮT 3 | Đoạn 3 (1285 – hội nghị Diên Hồng, Hưng Đạo Vương)
+Prompt: Grand Trần-dynasty hall: rows of white-haired elders in simple robes raising their fists and shouting together; at the side, [Trần Hưng Đạo] in armor standing with soldiers, a proclamation scroll in hand; banners of Đại Việt.
+
+VK_05 | CẮT 2 | Đoạn 3 (quân Nguyên mạnh, đông, quen đánh nhanh)
+Prompt: A massive Mongol-Yuan cavalry army crossing the northern border hills, thousands of horsemen with bows and fur hats, banners and dust clouds; a Vietnamese scout hiding in the grass in the foreground watching.
+
+VK_06 | CẮT 3 | Đoạn 4 (kế thanh dã – dòng người rời kinh thành)
+Prompt: Wide view of the gate of Thăng Long with a long river of people leaving: families carrying shoulder poles, baskets of rice, old people on carts, children on backs; Trần soldiers guiding them; the city behind already emptying, smoke rising from a few places.
+
+VK_07 | CẮT 3 | Đoạn 4 (thóc thừa nộp cho quân – phá thứ giặc dùng được)
+Prompt: A village granary yard: villagers pouring rice baskets into army carts guarded by Trần soldiers in head wraps; in the background some villagers breaking a wooden bridge and pulling down a storehouse; an official checking with a tally stick.
+
+VK_08 | CẮT 3 | Đoạn 5 (thả chum gạo xuống giếng – cây cau nghiêng)
+Prompt: Night beside a village well: [Bạn] lowering a large clay rice jar on a rope into the well, his wife holding a small oil lamp; next to the well a single leaning areca palm silhouetted against the moon; a bundle of straw ready to cover the well mouth.
+
+VK_09 | CẮT 3 | Đoạn 6 (đêm cuối – thấy nhà hàng xóm chôn kho thóc)
+Prompt: Night, seen through a bamboo fence from [Bạn]'s side: in the next house, [Hàng xóm] and his family secretly digging a deep pit under their kitchen floor and pouring sacks of rice and paddy into it by dim lamp light; [Bạn] in the foreground half hidden in shadow, eyes wide.
+
+VK_10 | CẮT 2 | Đoạn 7 (người hàng xóm từng bế con bạn – nhớ lại)
+Prompt: Warm daytime memory scene: [Hàng xóm] gently holding [Bạn]'s baby and smiling under an areca palm, while in the distance [Bạn] carries soil baskets on a river dike with other villagers; soft golden light, slightly faded like a memory.
+
+VK_11 | CẮT 3 | Đoạn 7 (đứng trong bóng tối – quay đi – bí mật)
+Prompt: [Bạn] standing alone in the dark between the two houses, one hand on the bamboo fence, face torn with doubt; behind him the faint lamp glow from the neighbor's kitchen; he is turning away toward his family waiting with their bundles on the road.
+
+VK_12 | CẮT 3 | Đoạn 8 (cái giá – dắt díu vào rừng)
+Prompt: A refugee camp in the forest hills: families sleeping on leaves under makeshift palm shelters, an old woman sharing a small handful of rice, children with tired faces; [Bạn] sitting by a tiny fire, looking toward the distant smoke over the plains where his home was.
+
+VK_13 | CẮT 3 | Đoạn 9 (kỵ binh Nguyên vào Thăng Long trống rỗng)
+Prompt: Yuan cavalry riding into an empty Thăng Long: deserted streets, empty markets, open palace doors with nothing inside, burnt houses; Thoát Hoan (arrogant Yuan prince in fur cloak and golden armor) on horseback frowning at the silence; soldiers searching empty granaries.
+
+VK_14 | CẮT 3 | Đoạn 9 (quân Nguyên đói, mệt, bệnh – quân Trần phản công)
+Prompt: Two sides in one wide image: on the left, Yuan soldiers in the hot summer sun, sick and hungry, lying under trees, horses thin; on the right, Trần war boats and soldiers with red banners advancing along the Red River at dawn, [Trần Hưng Đạo] on the lead boat. No blood.
+
+VK_15 | CẮT 3 | Đoạn 10 (trở về – nền nhà đen, giếng, cây cau, nhà hàng xóm bị đào tung)
+Prompt: After the war: [Bạn] and his family returning to their village; their house is only a blackened foundation, but the leaning areca palm and the well are still there; [Bạn] pulling the clay jar up from the well; next door, the neighbor's kitchen floor is dug wide open and empty, broken sacks scattered.
+
+VK_16 | CẮT 3 | Đoạn 11–12 (hai sự thật cùng tồn tại – câu hỏi)
+Prompt: Symbolic image at sunset: [Bạn] standing on the burnt foundation of his house, holding his child's hand, looking at Thăng Long in the distance where red Trần banners fly again over the city; half of the image shows new green rice shoots, half shows grey ash. Quiet, bittersweet. Leave space at the top for text.
