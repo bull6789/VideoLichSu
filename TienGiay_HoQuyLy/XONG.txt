@@ -1,0 +1,21 @@
+DA DUNG XONG - TienGiay_HoQuyLy (Tien giay Ho Quy Ly - Thong bao hoi sao 1396) - khuon ngoi thu hai
+Ngay dung: 22/12/2026 (Claude, tu dong). Can cau: 80 cau, 0 cau lech, giong doc 309,4 giay (+ ngat nghi theo ghi chu va chuyen doan -> 322,3 giay).
+
+File trong video/ (dung 3 file):
+- TienGiay_HoQuyLy.mp4               ban ngang 1920x1080, 5:25, 87,7 MB (YouTube, Facebook) - dang 20:00
+    Tieu de goi y: "Sẽ Ra Sao Nếu Tiền Đồng Cả Đời Bạn Bỗng Bị Cấm Tiêu? Tiền Giấy Hồ Quý Ly 1396"
+- TienGiay_HoQuyLy_Shorts_1.mp4      doc 1080x1920, 0:42, 11,0 MB (Shorts, Reels) - dang 11:30
+    Doan 0:00,7 - 0:41,3 (cau 0-10): "Se ra sao neu mot sang thuc day, tien dong ca doi ban danh dum bong bi cam tieu..."
+    -> cao thi cam tien dong, ty le 1 quan dong = 1 quan 2 tien giay -> ket o "ban dung lang" khi cam to giay.
+    Chu tren clip: "TIỀN ĐỒNG BỊ CẤM TIÊU / ĐỔI LẤY TỜ GIẤY?"
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Bị Bắt Đổi Hết Tiền Đồng Lấy Tờ Giấy? #Shorts"
+- TienGiay_HoQuyLy_TikTok_Doc.mp4    doc 1080x1920 tron tap, 5:25, 83,4 MB (TikTok)
+    Chu tren clip: "SẼ RA SAO NẾU TIỀN / CỦA BẠN BỊ CẤM TIÊU?"
+
+Hook man ngang: "SẼ RA SAO NẾU TIỀN ĐỒNG CẢ ĐỜI BẠN BỊ CẤM TIÊU / NGƯỜI NGHE LỆNH LẠI MẤT TRẮNG?"
+Nhan tren hinh: HU CAU · VAI CUA BAN (tieu thuong, hu sanh duoi gam giuong, cho mua uot), SU THAT (ty le doi, 7 menh gia, Thong bao hoi sao 1396, toi lam tien gia, cam tien dong thu ve kho, luat 1403, 1400 len ngoi, 1407 quan Minh). Doan "vi sao" ghi chu "Suy doan cua nguoi sau", khong gan SU THAT.
+Do hoa: bang ty le + 7 menh gia, doi chieu tien dong - tien giay, cau "Mot dong tien phai dung luat de ep...", dong thoi gian 1396-1400-1403-1407, binh luan chon phe (nha cai cach hay lay cua dan bang giay; nop het hay chon lai mot hu), man ket.
+Am thanh: nen toi; im lang, tim dap, trong tran theo ghi chu; them whoosh, impact, chuong nhe.
+LUU Y KHI DANG: Vai 'ban' la hu cau – can ghi ro trong mo ta khi dang.
+Man ket de chung la DANG KY KENH (bai khong hen tap sau).
+Ke hoach dung: plan.py (cung thu muc).
