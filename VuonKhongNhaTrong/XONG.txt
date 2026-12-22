@@ -1,0 +1,21 @@
+DA DUNG XONG - VuonKhongNhaTrong (Vuon khong nha trong 1285: bo Thang Long de giu Thang Long) - khuon ngoi thu hai
+Ngay dung: 22/12/2026 (Claude, tu dong). Can cau: 66 cau, 0 cau lech, giong doc 290,8 giay (+10,2 giay ngat nghi theo ghi chu va chuyen doan).
+
+File trong video/ (dung 3 file):
+- VuonKhongNhaTrong.mp4               ban ngang 1920x1080, 5:04, 87,9 MB (YouTube, Facebook) - dang 20:00
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Phải Tự Đốt Nhà Mình Để Giữ Nước? Vườn Không Nhà Trống Năm 1285"
+- VuonKhongNhaTrong_Shorts_1.mp4      doc 1080x1920, 0:38, 9,3 MB (Shorts, Reels) - dang 11:30
+    Doan 0:00,7 - 0:37,9 (cau 0-8): "Se ra sao neu nam 1285, doi quan manh nhat the gioi chiem duoc Thang Long, va do lai chinh la dieu ban mong muon?"
+    -> lua ben mai tranh, lenh "khong de lai cho giac mot hat gao, mot mai nha" -> ket o nghich ly "muon giu nuoc, truoc het phai bo kinh do."
+    Chu tren clip: "TỰ ĐỐT NHÀ MÌNH / ĐỂ GIỮ NƯỚC?"
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Phải Tự Đốt Nhà Mình Để Giữ Nước? #Shorts"
+- VuonKhongNhaTrong_TikTok_Doc.mp4    doc 1080x1920 tron tap, 5:03, 78,8 MB (TikTok)
+    Chu tren clip: "SẼ RA SAO NẾU BẠN / PHẢI TỰ ĐỐT NHÀ MÌNH?"
+
+Hook man ngang: "SẼ RA SAO NẾU NĂM 1285 GIẶC CHIẾM THĂNG LONG / VÀ ĐÓ LÀ ĐIỀU BẠN MONG MUỐN?"
+Nhan tren hinh: HU CAU · VAI CUA BAN (nguoi dan, chum gao, nha hang xom giau thoc), SU THAT (Dien Hong, Tran Quoc Tuan, tan dan bo trong Thang Long, Thoat Hoan, Ham Tu - Chuong Duong - Tay Ket).
+Do hoa: cau "Muon giu nuoc, truoc het phai bo kinh do", bang doi chieu su that - hu cau, dong thoi gian 1285, binh luan chon phe (quyet sach anh hung hay cai gia qua tan nhan; bao len hay im lang), man ket.
+Am thanh: nen toi; gio, tim dap, trong tran theo ghi chu; them whoosh, impact, chuong nhe.
+LUU Y KHI DANG: Vai 'ban' la hu cau – can ghi ro trong mo ta khi dang.
+Man ket de chung la DANG KY KENH (bai khong hen tap sau).
+Ke hoach dung: plan.py (cung thu muc).
