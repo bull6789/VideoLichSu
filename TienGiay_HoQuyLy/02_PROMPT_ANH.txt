@@ -1,0 +1,79 @@
+PROMPT TẠO ẢNH – TIỀN GIẤY HỒ QUÝ LY: NGƯỜI NGHE LỆNH LẠI MẤT TRẮNG
+Kênh Hồ Sơ Lịch Sử · Khuôn ngôi thứ hai (vai "bạn" – tiểu thương ở chợ) · Tổng 18 ảnh (2 thẻ nhân vật mới + 16 ảnh cảnh) · Ảnh bìa do Muse tự làm
+
+CÁCH DÙNG
+1. Mỗi ảnh = [KHỐI PHONG CÁCH] + [mô tả nhân vật nếu có] + [prompt cảnh].
+2. Thẻ nhân vật: tạo mới CHAR_BAN_TIEU_THUONG (vai "bạn") và CHAR_HO_QUY_LY. Đính kèm thẻ làm ảnh tham chiếu khi tạo cảnh có nhân vật đó, để "bạn" giống nhau suốt tập.
+3. 16:9, nên 1920x1080, không chữ trong ảnh. Đặt tên file đúng mã (TG_01.jpg…), để trong thư mục anh/ của tập này, gửi kèm 2 file CHAR_*.jpg.
+4. Cột "CẮT" là số khung tôi sẽ cắt từ một ảnh, nên ảnh cần bố cục RỘNG, nhiều chi tiết để phóng cận.
+5. Phần tôi tự làm đồ họa, không cần ảnh: bảng tỷ lệ đổi "1 quan tiền đồng = 1 quan 2 tiền giấy", bảng 7 mệnh giá và hình vẽ (10 đồng rau rong – 30 đồng sóng nước – 1 tiền mây – 2 tiền rùa – 3 tiền lân – 5 tiền phượng – 1 quan rồng), so sánh "TIỀN ĐỒNG: là kim loại / TIỀN GIẤY: là lời hứa", dòng thời gian 1396 → 1400 → 1403 → 1407, thẻ "SỬ THẬT / HƯ CẤU · VAI CỦA BẠN / SUY ĐOÁN NGƯỜI SAU", câu "Một đồng tiền phải dùng luật để ép người ta nhận…", thẻ câu hỏi chọn phe (NHÀ CẢI CÁCH hay LẤY CỦA DÂN BẰNG GIẤY? – NỘP HẾT hay CHÔN LẠI MỘT HŨ?), màn kết.
+6. TRANG PHỤC ĐẠI VIỆT CUỐI THỜI TRẦN (cuối thế kỷ 14): dân thường áo ngắn nâu/chàm, quần lửng, khăn quấn đầu, nón lá; phụ nữ yếm, áo cánh, váy đen, khăn mỏ quạ; quan lại áo giao lĩnh, mũ ô sa thấp kiểu Trần; lính áo ngắn, khăn, giáo. Tiền đồng tròn lỗ vuông xâu thành chuỗi bằng dây. Tiền giấy là tờ giấy dó màu vàng nhạt, chỉ vẽ HÌNH (rong, sóng, mây, rùa, lân, phượng, rồng), KHÔNG có chữ đọc được. KHÔNG dùng cổ trang phim Trung Quốc, không trang phục nhà Thanh.
+7. Không vẽ máu, không vẽ cảnh hành hình.
+
+======================================================================
+A. KHỐI PHONG CÁCH (dán ở đầu MỌI prompt) – giữ giống các tập trước
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, warm muted palette (ochre, bronze, paper beige, jade green, ink blue, crimson), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: Đại Việt at the end of the Trần dynasty, 1396–1407, a busy village market and a provincial town in the Red River delta. Vietnamese commoners in short brown or indigo tunics, head wraps, conical hats; women in yếm, black skirts and head scarves; officials in cross-collar robes and low black hats. Bronze cash coins with square holes strung on cords; pale yellow paper banknotes printed only with pictures (seaweed, waves, clouds, turtle, qilin, phoenix, dragon). NOT Chinese costume, not Qing. No blood, no execution. No text, no letters, no readable characters, no captions, no watermark.
+
+======================================================================
+B. THẺ NHÂN VẬT
+======================================================================
+CHAR_BAN_TIEU_THUONG – "Bạn", tiểu thương ở chợ (vai chính)
+Character sheet, full body front and side view on plain beige background: a Vietnamese market trader woman at the end of the Trần dynasty, about 35, sturdy and quick, sharp practical eyes, sun-tanned face, black teeth, hair wrapped in a brown head scarf, brown short blouse over a yếm, black skirt, a cloth money pouch at her waist; also a version holding heavy strings of bronze cash coins in both arms, and a version holding a pale yellow paper banknote up to the light with suspicion.
+
+CHAR_HO_QUY_LY – Hồ Quý Ly
+Character sheet, full body front and side view on plain beige background: Hồ Quý Ly, powerful Vietnamese regent of the late Trần court, about 60, lean, sharp calculating eyes, thin grey beard, stern determined face, dark purple cross-collar court robe with a jade belt and a low black official hat; one hand holding a rolled decree. Also show him later in an emperor's yellow robe.
+
+(Nhân vật phụ mô tả ngay trong prompt cảnh: quan đổi tiền, lính dán cáo thị, người mua ở chợ, chồng/con của "bạn", Hồ Hán Thương – vua trẻ áo vàng, quân Minh.)
+
+======================================================================
+C. ẢNH CẢNH (theo thứ tự kịch bản)
+======================================================================
+
+TG_01 | KHUNG MỞ ĐẦU / BÌA – CẮT 3 | Đoạn 1 (hook) – "bạn" ở tiền cảnh
+Prompt: [Bạn] in the foreground, close and large, clutching heavy strings of bronze cash coins to her chest with a shocked face; behind her, soldiers nailing a big decree board at the market gate, and an official's table piled with pale yellow paper banknotes printed with a dragon. Leave space at the top for big title text.
+
+TG_02 | CẮT 3 | Đoạn 2 (chợ buổi sáng – cáo thị cấm tiền đồng)
+Prompt: A busy late-Trần village market in the morning: stalls of rice, cloth, fish and vegetables; a crowd gathering in front of a decree board on a wooden post while a soldier beats a gong and an official reads aloud; [Bạn] standing at her stall with coins on the counter, frozen.
+
+TG_03 | CẮT 2 | Đoạn 2 (cả đời dành dụm – xâu tiền nặng trĩu)
+Prompt: Inside a modest wooden house at night: [Bạn] opening a wooden chest full of strings of bronze cash coins collected over many years, counting them by lamp light, her face proud and calm; a child sleeping on a bamboo bed behind.
+
+TG_04 | CẮT 3 | Đoạn 3 (chỗ đổi tiền – xếp hàng nộp tiền đồng)
+Prompt: A government exchange office in a town courtyard: a long queue of commoners carrying strings of bronze coins on shoulder poles; clerks weighing and counting coins into big baskets; an official at a table handing out stacks of pale yellow paper banknotes; [Bạn] at the front of the queue.
+
+TG_05 | CẮT 3 | Đoạn 3 (bảy mệnh giá – rau rong, sóng, mây, rùa, lân, phượng, rồng)
+Prompt: Close top-down view of a wooden table with seven pale yellow paper banknotes laid in a row, each printed only with a picture: seaweed, waves, clouds, a turtle, a qilin, a phoenix, and a dragon (largest); [Bạn]'s hands hovering over them; a string of bronze coins beside them for comparison. No readable text on the notes.
+
+TG_06 | CẮT 2 | Đoạn 3 (Hồ Quý Ly – quyền thần nhà Trần ban lệnh)
+Prompt: Late-Trần court hall: [Hồ Quý Ly] standing tall beside a young, weak-looking Trần emperor on the throne, holding a decree and a sample paper banknote; officials bowing; craftsmen in the side room carving woodblocks for printing money.
+
+TG_07 | CẮT 3 | Đoạn 4–5 (mai này ai nhận? – đồng là kim loại, giấy là lời hứa)
+Prompt: Split composition: on the left, a blacksmith melting bronze coins in a furnace, the metal still glowing and valuable; on the right, [Bạn] holding a paper banknote with a dragon picture, behind her a rice seller shaking his head and turning away.
+
+TG_08 | CẮT 3 | Đoạn 6 (đêm không ngủ – chôn hũ sành dưới gầm giường)
+Prompt: Night inside the house, dim oil lamp: [Bạn] kneeling under the wooden bed, digging a hole in the earth floor and lowering a small clay jar filled with strings of bronze coins; she glances nervously toward the door where a patrol's torch light passes outside.
+
+TG_09 | CẮT 3 | Đoạn 7 (thu hết tiền đồng về kho)
+Prompt: Ox carts loaded with baskets of bronze coins entering a large government storehouse guarded by soldiers; mountains of coins inside; outside the gate, commoners watching with empty hands.
+
+TG_10 | CẮT 3 | Đoạn 8 (vì sao? – đúc vũ khí, kho cạn, cải cách; Tống, Nguyên)
+Prompt: [Hồ Quý Ly] alone at night in his study before a map of Đại Việt with the northern border marked; on the table a pile of bronze coins, a bronze cannon model, and an old foreign paper banknote; through the window, a distant northern sky with dark clouds.
+
+TG_11 | CẮT 3 | Đoạn 9 (rắc rối ở chợ – nghi giả, mưa ướt, đóng cửa hàng)
+Prompt: The market on a rainy day: a buyer handing [Bạn] a wet, smudged paper banknote; another note torn in a puddle; nearby traders closing their stall shutters, two women trading rice directly for cloth and fish; suspicious faces everywhere.
+
+TG_12 | CẮT 3 | Đoạn 10 (1403 – Hồ Hán Thương, luật trị tội không tiêu tiền giấy)
+Prompt: A town square in 1403: soldiers posting a new decree beside an old faded one; an official inspecting a market stall and pointing angrily at a shuttered shop; a young emperor (Hồ Hán Thương, in a yellow robe) shown as a portrait-like figure on a banner in the background. No violence.
+
+TG_13 | CẮT 2 | Đoạn 11–12 (công bằng với Hồ Quý Ly – cải cách lớn)
+Prompt: Panoramic image of the Hồ reforms: stone walls of Tây Đô citadel being built by workers, war boats in a shipyard, land surveyors measuring rice fields, scholars writing in a school; [Hồ Quý Ly] watching from a hill; in a corner, ordinary villagers looking worried.
+
+TG_14 | CẮT 3 | Đoạn 13 (1407 – quân Minh tràn sang, nhà Hồ sụp đổ)
+Prompt: Ming army with red banners and armor crossing a river and storming a citadel; Đại Ngu soldiers retreating; smoke over the town; in the foreground, paper banknotes blowing across the ground in the wind. No blood.
+
+TG_15 | CẮT 3 | Đoạn 14 (xấp tiền giấy chỉ còn là giấy – hũ sành còn giá trị)
+Prompt: After the war, inside the house: [Bạn] kneeling, the clay jar dug up and open with bronze coins shining by lamp light; beside her, an open chest of yellow paper banknotes faded, crumpled and worthless; her face mixed with relief and bitterness.
+
+TG_16 | CẮT 3 | Đoạn 15 (câu hỏi – nộp hết hay chôn lại một hũ)
+Prompt: Symbolic image: a balance scale on an old wooden table, on one side a single string of bronze coins weighing it down, on the other side a tall stack of dragon paper banknotes floating up; [Bạn] standing behind the scale looking straight at the viewer; warm lamp light. Leave space at the top for text.
