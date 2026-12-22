@@ -1,0 +1,30 @@
+HƯỚNG DẪN GIỌNG ĐỌC CHO MUSE – TẬP CHU NGUYÊN CHƯƠNG VÀ LÊ LỢI (03_HUONG_DAN_GIONG_DOC.txt)
+Kênh Hồ Sơ Lịch Sử · đọc file 01_BAN_DOC.txt · cùng quy ước với kênh Tạp Hóa Âm Phủ
+
+1. CÀI ĐẶT
+- Giọng 3, tốc độ 95.
+- Đọc NGUYÊN VĂN 01_BAN_DOC.txt, không thêm, bớt, đảo câu (máy căn phụ đề theo đúng từng câu).
+- Xuất một file duy nhất am_thanh.mp3.
+
+2. GHI CHÚ TRONG NGOẶC VUÔNG – KHÔNG ĐỌC
+- Mọi chữ trong ngoặc vuông, ví dụ [Im lặng 1 giây], [Tiếng trống trận], [Tiếng tim đập], là ghi chú dựng video. Muse BỎ QUA, không đọc, không cần tự tạo khoảng lặng hay tiếng động.
+- Khoảng lặng và hiệu ứng âm thanh Claude sẽ tự chèn đúng chỗ khi dựng video.
+
+3. NGẮT NGHỈ KHI ĐỌC
+- Dòng trống giữa hai đoạn văn = chuyển đoạn: nghỉ tự nhiên khoảng 1 giây.
+- Trong đoạn: đọc tự nhiên, không ngắt thêm.
+
+4. CÁCH ĐỌC SỐ VÀ TÊN
+- Năm đã viết bằng chữ trong bài, đọc đúng như chữ.
+- "ba vạn", "một vạn rưỡi" đọc rõ.
+- Đọc rõ từng chữ các tên: "Chu Nguyên Chương", "Chu Trùng Bát", "Hồ Duy Dung", "Lý Thiện Trường", "Tiêu Hà", "Chu Tiêu", "Chu Doãn Văn", "Lam Ngọc", "Kiến Văn", "Chu Đệ", "Vĩnh Lạc", "Trần Nguyên Hãn", "Phạm Văn Xảo", "Ngô Sĩ Liên", "Lệ Chi Viên".
+- Chữ "đồng đảng" trong ngoặc kép đọc bình thường, hơi nhấn.
+
+5. GIỌNG CHUNG
+- Câu mở đầu (hook): "Một người dựng nên nhà Minh. Một người đánh đuổi nhà Minh." đọc chậm, tách hai vế như hai bên đối đầu. Câu "Vậy ai tàn nhẫn hơn, Chu Nguyên Chương hay Lê Lợi?" nhấn rõ hai cái tên.
+- Đoạn xuất thân (xin đất chôn cha mẹ, đi ăn mày): giọng trầm, thương cảm.
+- Câu "Nhưng điều đáng sợ nhất của Chu Nguyên Chương lại nằm đúng ở đó." đọc chậm, hạ giọng.
+- Câu "ta nhổ hết gai cho con cầm" đọc lạnh, chậm.
+- Đoạn "Và đây là cú lật của lịch sử…": nhịp nhanh dần. Câu "cuối cùng lại rơi vào tay con trai ông" đọc chậm, nhấn.
+- Câu "sợi dây ấy là có thật" nhấn mạnh.
+- Câu hỏi cuối bài: chậm, rõ, để người nghe muốn trả lời.

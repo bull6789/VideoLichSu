@@ -1,0 +1,84 @@
+PROMPT TẠO ẢNH – CHU NGUYÊN CHƯƠNG VÀ LÊ LỢI: AI TÀN NHẪN HƠN?
+Kênh Hồ Sơ Lịch Sử · Kể kiểu tài liệu so sánh (giống tập Lã Bố – Nguyễn Hữu Chỉnh) · Tổng 18 ảnh (2 thẻ nhân vật mới + 16 ảnh cảnh) · Ảnh bìa do Muse tự làm
+
+CÁCH DÙNG
+1. Mỗi ảnh = [KHỐI PHONG CÁCH phù hợp] + [mô tả nhân vật nếu có] + [prompt cảnh].
+2. Thẻ nhân vật: DÙNG LẠI CHAR_LE_LOI, CHAR_TRAN_NGUYEN_HAN, CHAR_NGUYEN_TRAI (tập Thỏ chết chó săn bị nấu – SuViet_ThoChetChoSanBiMo). Tạo mới CHAR_CHU_NGUYEN_CHUONG và CHAR_CHU_DE. Đính kèm thẻ làm ảnh tham chiếu khi tạo cảnh có nhân vật đó.
+3. 16:9, nên 1920x1080, không chữ trong ảnh. Đặt tên file đúng mã (CL_01.jpg…), để trong thư mục anh/ của tập này, gửi kèm 5 file CHAR_*.jpg.
+4. Cột "CẮT" là số khung tôi sẽ cắt từ một ảnh, nên ảnh cần bố cục RỘNG, nhiều chi tiết để phóng cận.
+5. Phần tôi tự làm đồ họa, không cần ảnh: bảng đối đầu "DỰNG NHÀ MINH / ĐÁNH ĐUỔI NHÀ MINH", dòng thời gian 1328 → 1352 → 1368 → 1380 → 1390 → 1392 → 1393 → 1398 → 1402 → 1406 → 1418 → 1428 → 1429 → 1430 → 1433 → 1442, sơ đồ chuỗi nhân quả "Thanh trừng công thần → cháu không còn tướng → Chu Đệ cướp ngôi → Vĩnh Lạc đánh Đại Việt → Lê Lợi khởi nghĩa", bảng số "Vụ Hồ Duy Dung ~3 vạn · Vụ Lam Ngọc ~1,5 vạn", câu nhận xét của Ngô Sĩ Liên, thẻ "SỬ THẬT / CHUYỆN NGƯỜI SAU KỂ", thẻ câu hỏi chọn phe (CHU NGUYÊN CHƯƠNG hay LÊ LỢI? – GIỮ CÔNG THẦN hay DỌN HẾT GAI?), màn kết.
+6. Có HAI bối cảnh, dùng đúng khối phong cách cho từng ảnh: A1 cho cảnh nhà Minh (Trung Hoa cuối thế kỷ 14), A2 cho cảnh Đại Việt thời Lê sơ (thế kỷ 15). Người Việt mặc áo giao lĩnh/viên lĩnh, mũ ô sa thấp kiểu Lê sơ, dân thường quấn khăn; KHÔNG dùng trang phục Minh – Thanh cho người Việt, không bím tóc.
+7. Không vẽ máu, không vẽ cảnh hành hình; các vụ án chỉ gợi bằng xiềng xích, cổng ngục, đuốc, bóng tối.
+
+======================================================================
+A1. KHỐI PHONG CÁCH NHÀ MINH
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, warm muted palette (ochre, crimson, jade green, ink blue), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: China in the late 14th century, the early Ming dynasty, the Nanjing imperial palace and the countryside of Huai river; Ming officials in round-collar robes with rank badges and black winged gauze hats, Ming soldiers in red coats and iron helmets. No blood, no execution shown. No text, no letters, no captions, no watermark.
+
+======================================================================
+A2. KHỐI PHONG CÁCH ĐẠI VIỆT THỜI LÊ SƠ – giữ giống tập Thỏ chết chó săn bị nấu
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, warm muted palette (ochre, crimson, jade green, ink blue), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: Đại Việt (Vietnam) in the early Later Lê dynasty, 15th century. Vietnamese clothing only: officials in cross-collar "giao lĩnh" or round-collar "viên lĩnh" robes with low black Lê-dynasty "ô sa" hats, commoners in brown "tứ thân" dresses and head wraps; Vietnamese wooden architecture with gently curved roofs. NOT Chinese Ming or Qing costume. No blood, no execution shown. No text, no letters, no captions, no watermark.
+
+======================================================================
+B. THẺ NHÂN VẬT MỚI
+======================================================================
+CHAR_CHU_NGUYEN_CHUONG – Chu Nguyên Chương, Minh Thái Tổ (dùng A1)
+Character sheet, full body front and side view on plain beige background: Zhu Yuanzhang, founding emperor of the Ming dynasty, in his sixties, distinctive long face with a strongly protruding jaw, pockmarked skin, thin grey beard, cold suspicious eyes; yellow imperial dragon robe and black imperial winged hat. Also a version as a young skinny beggar monk about 17, shaved head, patched grey robe, holding a cracked begging bowl.
+
+CHAR_CHU_DE – Chu Đệ, Yên vương, sau là Minh Thành Tổ Vĩnh Lạc (dùng A1)
+Character sheet, full body front and side view on plain beige background: Zhu Di, Prince of Yan, about 40, tall muscular warrior prince, square face, thick black beard, fierce ambitious eyes; dark iron armor with a red cloak on horseback; also a version in a yellow imperial dragon robe as the Yongle Emperor.
+
+(Dùng lại: CHAR_LE_LOI, CHAR_TRAN_NGUYEN_HAN, CHAR_NGUYEN_TRAI. Nhân vật phụ mô tả ngay trong prompt cảnh: Hồ Duy Dung, Lý Thiện Trường – cụ già quan văn râu bạc, thái tử Chu Tiêu, hoàng tôn Chu Doãn Văn – thiếu niên thư sinh, đại tướng Lam Ngọc, Phạm Văn Xảo.)
+
+======================================================================
+C. ẢNH CẢNH (theo thứ tự kịch bản)
+======================================================================
+
+CL_01 | KHUNG MỞ ĐẦU / BÌA – CẮT 3 | Đoạn 1 (hook) – A1 bên trái, A2 bên phải
+Prompt: Split-screen face-off: on the left, [Chu Nguyên Chương] on the Ming dragon throne in Nanjing, cold eyes, chained officials kneeling in shadow below; on the right, [Lê Lợi] on a Vietnamese Lê throne with gently curved roof beams, a lone general in chains kneeling below; the two emperors facing each other across a crack of light like enemies. Leave space at the top center for big title text.
+
+CL_02 | CẮT 2 | Đoạn 2 (1368 – lên ngôi, lập nhà Minh) – A1
+Prompt: Grand coronation in Nanjing in 1368: [Chu Nguyên Chương] in yellow dragon robe ascending the throne steps, rows of generals and officials bowing, red Ming banners, Mongol Yuan banners lying torn on the ground at the side.
+
+CL_03 | CẮT 3 | Đoạn 3 (xuất thân – mất cha mẹ anh, xin đất chôn) – A1
+Prompt: A famine-struck village in 1344: a starving teenage boy (young [Chu Nguyên Chương]) kneeling beside three simple straw-wrapped bundles in a bare field (no bodies visible), an old neighbor pointing to a patch of land he gives; cracked dry earth, locusts in the grey sky.
+
+CL_04 | CẮT 3 | Đoạn 3 (chú tiểu ăn mày – nghĩa quân Khăn Đỏ) – A1
+Prompt: Two moments in one wide image: on the left, the young beggar monk [Chu Nguyên Chương] in a patched robe holding an empty bowl on a dusty road; on the right, the same young man a few years later wearing a red head scarf, joining a crowd of Red Turban rebels with spears and red banners.
+
+CL_05 | CẮT 2 | Đoạn 4 (tưởng sẽ thương người cùng gian khổ – công thần quanh ngai) – A1
+Prompt: A victory banquet in the Ming palace: [Chu Nguyên Chương] raising a cup to his founding generals and ministers who laugh and drink together; but in the shadows behind the emperor's throne, his face half-lit, his eyes watching them coldly.
+
+CL_06 | CẮT 3 | Đoạn 5 (vụ Hồ Duy Dung 1380 – bãi chức tể tướng) – A1
+Prompt: Night in the Ming palace: guards with torches dragging away the chancellor Hu Weiyong (middle-aged official in a purple robe) in chains; [Chu Nguyên Chương] tearing a seal of office in half; a long line of other officials being led out in the background.
+
+CL_07 | CẮT 3 | Đoạn 5 (1390 – Lý Thiện Trường gần 80 tuổi) – A1
+Prompt: A once-grand mansion surrounded by soldiers: the old white-bearded statesman Li Shanchang, nearly 80, standing calmly in his courtyard holding an imperial order, his family huddled behind him; autumn leaves falling, torches everywhere. No violence shown.
+
+CL_08 | CẮT 2 | Đoạn 6 (thấy hình bóng chính mình năm xưa) – A1
+Prompt: [Chu Nguyên Chương] alone in a dark hall looking at a row of armored generals; on the polished floor, their reflections appear as ragged young rebels like the beggar he once was; tense, psychological mood.
+
+CL_09 | CẮT 3 | Đoạn 7 (1392 – thái tử mất, hoàng tôn hiền lành; vụ Lam Ngọc) – A1
+Prompt: Three parts in one wide image: a funeral hall with white mourning cloth for the crown prince; a gentle teenage boy (Zhu Yunwen) reading books under a lamp; and the proud general Lan Yu in heavy armor being surrounded by palace guards with chains.
+
+CL_10 | CẮT 2 | Đoạn 7 (chuyện cành gai – "ta nhổ hết gai cho con cầm") – A1
+Prompt: An imperial garden: [Chu Nguyên Chương] throws a thorny branch on the ground before his hesitant son, the crown prince Zhu Biao (gentle man in a yellow-brown robe); the emperor's hand holds a second branch stripped clean of thorns. Soft, symbolic, slightly faded like a legend.
+
+CL_11 | CẮT 3 | Đoạn 8 (Chu Đệ khởi binh – cướp ngôi của cháu) – A1
+Prompt: [Chu Đệ] in iron armor leading a huge cavalry army toward the gates of Nanjing in flames; on the city wall, the young emperor Jianwen looking down in despair beside a few old, inexperienced officials; no famous generals around him. No blood.
+
+CL_12 | CẮT 3 | Đoạn 9 (1406 – Vĩnh Lạc sai quân sang Đại Việt) – A1 trái, A2 phải
+Prompt: Two halves: on the left, [Chu Đệ] as the Yongle Emperor on the Ming throne pointing south on a map; on the right, a vast Ming army with red banners crossing the mountain pass into Đại Việt, Vietnamese villagers in head wraps fleeing into the forest.
+
+CL_13 | CẮT 3 | Đoạn 10 (1418 – Lê Lợi khởi nghĩa ở Lam Sơn; 1428 lên ngôi) – A2
+Prompt: Lam Sơn mountains in Thanh Hóa at dawn: [Lê Lợi] in simple armor raising a sword before a small army of farmers and fighters with bamboo spears and war elephants; in the far right background, a glimpse of the later coronation in Đông Kinh with yellow banners.
+
+CL_14 | CẮT 3 | Đoạn 11 (Trần Nguyên Hãn 1429, Phạm Văn Xảo 1430 – Ngô Sĩ Liên) – A2
+Prompt: Two moments in one wide image: on the left, [Trần Nguyên Hãn] standing at the bow of a small boat on a misty river, guards with spears behind him; on the right, general Phạm Văn Xảo (stern Vietnamese general in armor) being led through the gate of the Lê palace in chains at dusk; in the corner, an old scholar-historian writing by candlelight. Do not show death.
+
+CL_15 | CẮT 3 | Đoạn 12 (khác nhau ở quy mô – Nguyễn Trãi sống qua triều Lê Lợi) – A1 trái, A2 phải
+Prompt: Comparison image: on the left, a long dark Ming prison corridor with countless empty chains on the walls stretching into the distance; on the right, a quiet Vietnamese study where [Nguyễn Trãi], older and pensive, sits alone writing poetry at a low desk, a single bamboo pot by the window.
+
+CL_16 | CẮT 3 | Đoạn 13–14 (tổng kết – câu hỏi chọn phe) – A1/A2 kết hợp
+Prompt: Symbolic image: two thrones facing each other in an empty dark hall, a Ming dragon throne on the left and a Vietnamese Lê throne on the right; on the floor between them, a thorny branch and a branch stripped of thorns lying crossed; candle light. Leave space at the top for text.
