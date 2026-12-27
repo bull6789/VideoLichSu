@@ -1,0 +1,31 @@
+HƯỚNG DẪN GIỌNG ĐỌC CHO MUSE – TẬP MỘ LÊ VĂN DUYỆT BỊ XIỀNG (03_HUONG_DAN_GIONG_DOC.txt)
+Kênh Hồ Sơ Lịch Sử · đọc file 01_BAN_DOC.txt · cùng quy ước với kênh Tạp Hóa Âm Phủ
+
+1. CÀI ĐẶT
+- Giọng 3, tốc độ 95.
+- Đọc NGUYÊN VĂN 01_BAN_DOC.txt, không thêm, bớt, đảo câu (máy căn phụ đề theo đúng từng câu).
+- Xuất một file duy nhất am_thanh.mp3.
+
+2. GHI CHÚ TRONG NGOẶC VUÔNG – KHÔNG ĐỌC
+- Mọi chữ trong ngoặc vuông, ví dụ [Im lặng 1 giây], [Tiếng gió rít], [Tiếng trống trận], [Tiếng búa], là ghi chú dựng video. Muse BỎ QUA, không đọc, không cần tự tạo khoảng lặng hay tiếng động.
+- Khoảng lặng và hiệu ứng âm thanh Claude sẽ tự chèn đúng chỗ khi dựng video.
+
+3. NGẮT NGHỈ KHI ĐỌC
+- Dòng trống giữa hai đoạn văn = chuyển đoạn: nghỉ tự nhiên khoảng 1 giây.
+- Trong đoạn: đọc tự nhiên, không ngắt thêm.
+
+4. CÁCH ĐỌC SỐ VÀ TÊN
+- "1832", "1833", "1834", "1835", "1841" đọc là năm: một nghìn tám trăm ba mươi hai…
+- Tám chữ trên bia "Quyền yêm Lê Văn Duyệt phục pháp xứ" đọc chậm, tách rõ từng chữ. Chữ cuối là "xứ" (dấu sắc), KHÔNG đọc thành "xử".
+- Chữ "yêm" trong ngoặc kép đọc rõ, hơi nhấn.
+- Đọc rõ các tên: "Lê Văn Duyệt", "Tả quân", "Đức Thượng Công", "Minh Mạng", "Bạch Xuân Nguyên", "Lê Văn Khôi", "Phiên An", "Mả Ngụy", "Thiệu Trị", "Tự Đức", "Lăng Ông Bà Chiểu", "kênh Vĩnh Tế".
+
+5. GIỌNG CHUNG
+- Câu mở đầu (hook) đọc chậm, nặng, nhấn vào "san bằng mộ" và "xiềng một tội phạm".
+- Đoạn "Bạn chần chừ…" (cha mẹ được cấp đất): giọng trầm, có tình.
+- Câu "Và đây là chỗ câu chuyện không còn trắng đen." đọc chậm, như mở sang một lớp mới.
+- Đoạn Mả Ngụy và đứa con tám tuổi: giọng thấp, nghiêm, không kịch tính hóa.
+- Câu "xiềng này không phải để khóa người chết. Nó để khóa những người còn sống đang nhớ ông." đọc chậm, nhấn hai vế.
+- Đoạn đêm canh mộ, bà cụ thắp nhang: hạ giọng, như kể bí mật. Câu "Rồi bạn quay mặt đi, giả như không thấy gì." đọc chậm.
+- Câu "Triều đình san bằng được một nấm đất, nhưng không san bằng được lòng người." đọc chậm, chắc.
+- Hai câu hỏi cuối bài: chậm, rõ, để người nghe muốn trả lời.
