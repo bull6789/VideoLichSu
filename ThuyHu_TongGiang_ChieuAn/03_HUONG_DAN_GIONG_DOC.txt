@@ -1,0 +1,31 @@
+HƯỚNG DẪN GIỌNG ĐỌC CHO MUSE – TẬP TỐNG GIANG CHIÊU AN (03_HUONG_DAN_GIONG_DOC.txt)
+Kênh Hồ Sơ Lịch Sử · đọc file 01_BAN_DOC.txt · cùng quy ước với kênh Tạp Hóa Âm Phủ
+
+1. CÀI ĐẶT
+- Giọng 3, tốc độ 95.
+- Đọc NGUYÊN VĂN 01_BAN_DOC.txt, không thêm, bớt, đảo câu (máy căn phụ đề theo đúng từng câu).
+- Xuất một file duy nhất am_thanh.mp3.
+
+2. GHI CHÚ TRONG NGOẶC VUÔNG – KHÔNG ĐỌC
+- Mọi chữ trong ngoặc vuông, ví dụ [Im lặng 1 giây], [Tiếng gió rít], [Tiếng trống], [Tiếng trống trận], [Tiếng tim đập], là ghi chú dựng video. Muse BỎ QUA, không đọc, không cần tự tạo khoảng lặng hay tiếng động.
+- Khoảng lặng và hiệu ứng âm thanh Claude sẽ tự chèn đúng chỗ khi dựng video.
+
+3. NGẮT NGHỈ KHI ĐỌC
+- Dòng trống giữa hai đoạn văn = chuyển đoạn: nghỉ tự nhiên khoảng 1 giây.
+- Trong đoạn: đọc tự nhiên, không ngắt thêm.
+
+4. CÁCH ĐỌC SỐ VÀ TÊN
+- Số và năm đã viết bằng chữ trong bài, đọc đúng như chữ.
+- Đọc rõ từng chữ các tên: "Tống Giang", "Yến Thanh", "Lương Sơn", "Thế thiên hành đạo", "Tụ Nghĩa", "Trung Nghĩa", "Lý Quỳ", "Trùng Dương", "Võ Tòng", "Điền Hổ", "Vương Khánh", "Phương Lạp", "Trương Thuận", "Hàng Châu", "Lỗ Trí Thâm", "Tiền Đường", "Lư Tuấn Nghĩa", "Lý Tuấn", "Cao Cầu", "Dương Tiễn", "Ngô Dụng", "Hoa Vinh", "Trương Thúc Dạ".
+
+5. GIỌNG CHUNG
+- Câu mở đầu (hook) đọc chậm, nặng, tách hai vế "cứu huynh đệ… hay bán huynh đệ…".
+- Lời Yến Thanh trong ngoặc kép ("Ta đi đây. Ở lại là chết…") đọc thì thầm, gấp gáp.
+- Câu "Chỉ thêm một chữ Trung, trung với vua." đọc chậm, nhấn chữ "Trung".
+- Câu "Bạn đã nhầm." đọc ngắn, dứt khoát.
+- Lời Võ Tòng ("Hôm nay cũng chiêu an, ngày mai cũng chiêu an…") đọc to hơn, giận dữ.
+- Câu "Rồi triều đình sai đi đánh Phương Lạp ở Giang Nam." đọc chậm, hạ giọng như báo điềm xấu.
+- Câu "Ngày nào bạn cũng phải học quên thêm một cái tên." đọc chậm, buồn.
+- Câu "từ một trăm linh tám đầu lĩnh chỉ còn hai mươi bảy người." đọc chậm, nhấn hai con số.
+- Câu "Người theo đại ca đến cùng thì chết. Người dám bỏ đi thì sống." đọc chậm, tách hai vế.
+- Câu hỏi cuối bài: chậm, rõ, để người nghe muốn trả lời.
