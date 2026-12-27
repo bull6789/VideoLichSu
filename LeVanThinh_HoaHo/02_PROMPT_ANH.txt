@@ -1,0 +1,82 @@
+PROMPT TẠO ẢNH – LÊ VĂN THỊNH HÓA HỔ: TẤM LƯỚI GIỮA SƯƠNG MÙ HỒ TÂY
+Kênh Hồ Sơ Lịch Sử · Khuôn ngôi thứ hai (vai "bạn" = người chài lưới Mục Thận) · Tổng 19 ảnh (3 thẻ nhân vật mới + 16 ảnh cảnh) · Ảnh bìa do Muse tự làm
+
+CÁCH DÙNG
+1. Mỗi ảnh = [KHỐI PHONG CÁCH] + [mô tả nhân vật nếu có] + [prompt cảnh].
+2. Thẻ nhân vật: tạo mới CHAR_MUC_THAN (vai "bạn"), CHAR_LE_VAN_THINH và CHAR_LY_NHAN_TONG. Đính kèm thẻ làm ảnh tham chiếu khi tạo cảnh có nhân vật đó, để "bạn" giống nhau suốt tập.
+3. 16:9, nên 1920x1080, không chữ trong ảnh. Đặt tên file đúng mã (LVT_01.jpg…), để trong thư mục anh/ của tập này, gửi kèm 3 file CHAR_*.jpg.
+4. Cột "CẮT" là số khung tôi sẽ cắt từ một ảnh, nên ảnh cần bố cục RỘNG, nhiều chi tiết để phóng cận.
+5. Phần tôi tự làm đồ họa, không cần ảnh: bản đồ hồ Dâm Đàm – Hồ Tây, dòng thời gian 1075 → 1084 → 1096, bảng "6 HUYỆN 3 ĐỘNG", bảng ba bộ sách theo thời gian (Đại Việt sử lược: KHÔNG có hổ → Việt điện u linh đời Trần: CÓ hổ → Toàn thư 1479: CÓ hổ), câu "Càng cách xa năm 1096, câu chuyện càng có thêm phép thuật", thẻ "SỬ CHÉP / HƯ CẤU · VAI CỦA BẠN / CÓ Ý KIẾN CHO RẰNG", câu "Kẻ bắt và người bị bắt, cả hai cùng thành thần", thẻ câu hỏi chọn phe (MƯU PHẢN THẬT hay DỰNG CHUYỆN? – NHẬN TÚI BẠC hay NÓI THẬT?), màn kết.
+6. TRANG PHỤC ĐẠI VIỆT THỜI LÝ (thế kỷ 11): quan lại áo giao lĩnh (cổ chéo) dài, thắt đai, đội mũ phốc đầu đen có hai cánh ngắn; vua áo vàng giao lĩnh, mũ phốc đầu kiểu vua; thị vệ áo ngắn, giáo, khiên; dân chài cởi trần hoặc áo cộc nâu, đóng khố hoặc quần lửng, tóc búi, khăn quấn; thuyền nan, thuyền gỗ nhỏ, lưới quăng; kiến trúc Lý mái cong, ngói mũi hài, rồng Lý thân uốn mềm. KHÔNG dùng trang phục nhà Thanh, không bím tóc, không cổ trang phim Trung Quốc.
+7. Không vẽ máu. Con hổ chỉ là bóng mờ trong sương, không vẽ hổ vồ người. Cảnh đày chỉ vẽ ông già đi trên đường núi, không vẽ cái chết.
+
+======================================================================
+A. KHỐI PHONG CÁCH (dán ở đầu MỌI prompt) – giữ giống các tập trước
+======================================================================
+Hand-drawn 2D cartoon illustration for a history explainer video. Bold clean black outlines, flat colors with soft cel shading, muted palette (misty grey, lake green, ink blue, ochre, crimson), subtle paper grain. Expressive characters, head about one quarter of body height. Detailed atmospheric backgrounds, wide cinematic composition with several areas of interest so it can be cropped into close-ups, 16:9. Setting: Đại Việt under the Lý dynasty, 11th century, the great lake Dâm Đàm (West Lake) beside Thăng Long: thick mist over the water, small wooden boats and fishermen's cast nets, lotus leaves; officials in long cross-collar robes and black "phốc đầu" hats with short wings, fishermen in short brown tunics or bare-chested with hair in topknots. NOT Qing Chinese costume, no queues. No blood, no violence shown. No text, no letters, no captions, no watermark.
+
+======================================================================
+B. THẺ NHÂN VẬT
+======================================================================
+CHAR_MUC_THAN – "Bạn", người chài lưới Mục Thận (vai chính)
+Character sheet, full body front and side view on plain beige background: Mục Thận, a Vietnamese fisherman of the Lý dynasty, about 35, lean wiry body, sun-darkened skin, strong forearms, honest but wary eyes, short beard stubble, hair in a topknot with a dark cloth band, short brown sleeveless tunic, rolled-up trousers, bare feet; holding a round cast net. Also a version later in a simple cotton robe of a landowner, looking uneasy.
+
+CHAR_LE_VAN_THINH – Thái sư Lê Văn Thịnh
+Character sheet, full body front and side view on plain beige background: Lê Văn Thịnh, Vietnamese grand chancellor of the Lý dynasty, about 58, thin scholarly face, long grey beard, intelligent calm eyes, upright dignified posture; dark red long cross-collar court robe with a jade belt and a black "phốc đầu" hat with short wings, holding an ivory tablet. Also a version in plain white exile clothes, tired and pale.
+
+CHAR_LY_NHAN_TONG – Vua Lý Nhân Tông
+Character sheet, full body front and side view on plain beige background: Emperor Lý Nhân Tông, about 30, round gentle face with a thin mustache, cautious eyes; yellow cross-collar imperial robe embroidered with soft curving Lý-style dragons, black imperial "phốc đầu" hat; also a version standing in a small royal boat holding a short spear.
+
+(Nhân vật phụ mô tả ngay trong prompt cảnh: thị vệ, viên quan bí mật đến nhà Mục Thận, người gia nô gốc Đại Lý, quan nhà Tống ở biên giới, sử quan, dân làng thắp hương.)
+
+======================================================================
+C. ẢNH CẢNH (theo thứ tự kịch bản)
+======================================================================
+
+LVT_01 | KHUNG MỞ ĐẦU / BÌA – CẮT 3 | Đoạn 1 (hook) – "bạn" ở tiền cảnh
+Prompt: [Mục Thận] in the foreground, close and large, standing in his small boat and throwing a round cast net that spreads wide in the air; through the thick mist ahead, the shadow of a tiger on a boat slowly turning into the shadow of an old official in a robe and winged hat; the lake grey and still. Leave misty space at the top for big title text.
+
+LVT_02 | CẮT 3 | Đoạn 2 (1096 – vua ngự thuyền xem đánh cá, ít thị vệ)
+Prompt: Bright morning on the great lake beside Thăng Long: [Lý Nhân Tông] in a small decorated royal boat with only two or three guards, watching fishermen cast nets; [Mục Thận]'s little boat nearby among lotus leaves; curved Lý-style palace roofs on the far shore.
+
+LVT_03 | CẮT 3 | Đoạn 3 (sương mù nổi lên – thuyền lạ áp sát)
+Prompt: Sudden thick fog swallowing the lake, daylight turning dim grey; only the outlines of the royal boat visible; a dark shape of another boat gliding close through the mist with the sound of oars; [Mục Thận] squinting into the fog, gripping his net.
+
+LVT_04 | CẮT 3 | Đoạn 3 (vua phóng mác – bóng hổ trên thuyền)
+Prompt: [Lý Nhân Tông] in his boat hurling a short spear into the fog in fear; as the mist thins, a huge tiger silhouette appears standing on the strange boat, eyes glowing faintly; guards shouting. Ghostly, mysterious, no attack shown.
+
+LVT_05 | CẮT 3 | Đoạn 4 (lưới trùm xuống – trong lưới là Thái sư)
+Prompt: The net pulled taut over the strange boat; inside the net, not a tiger but [Lê Văn Thịnh] in his red court robe, tangled and stunned; [Mục Thận] holding the rope, frozen in shock; the royal guards rushing over.
+
+LVT_06 | CẮT 2 | Đoạn 5 (chết lặng – cứu vua hay phạm thượng?)
+Prompt: Close emotional scene: [Mục Thận] kneeling in his boat, still holding the net rope, sweat on his face, looking up at the emperor's boat where guards point spears; the captured chancellor on the other side in the net; mist drifting between them.
+
+LVT_07 | CẮT 3 | Đoạn 6 (1075 – khoa thi đầu tiên, đỗ đầu; thầy dạy vua)
+Prompt: Two moments in one wide image: on the left, the first Confucian examination of the Lý dynasty in 1075, rows of scholars writing at low desks in a courtyard, young [Lê Văn Thịnh] receiving the top honor; on the right, him teaching a small boy emperor with a scroll in a palace room.
+
+LVT_08 | CẮT 3 | Đoạn 6 (1084 – bàn cương giới, buộc Tống trả 6 huyện 3 động)
+Prompt: A border meeting tent in the northern mountains: [Lê Văn Thịnh] arguing calmly with pointing gestures over a map, opposite Song Chinese officials in Song-style robes looking defeated; mountain valleys and villages in the background.
+
+LVT_09 | CẮT 2 | Đoạn 7 (vì sao ông lại ở trên thuyền?)
+Prompt: Symbolic mystery image: an empty small boat floating in the mist, a fallen black winged hat on its deck, a scattered ivory tablet; ripples on the water; no one visible.
+
+LVT_10 | CẮT 3 | Đoạn 8 (kết tội: gia nô Đại Lý dạy phép hóa hổ – đày Thao Giang – Mục Thận được ban đất)
+Prompt: Three parts in one wide image: an accusing court scene with officials pointing at a strange servant from the kingdom of Dali (foreign hill-people clothes) holding talismans; [Lê Văn Thịnh] in white exile clothes walking alone up a remote mountain road toward Thao Giang; and [Mục Thận] bowing as an official hands him a land deed by the lake.
+
+LVT_11 | CẮT 3 | Đoạn 9 (bí mật – viên quan đến nhà, túi bạc, "cứ nói đã thấy hổ")
+Prompt: Night inside [Mục Thận]'s small fisherman's hut lit by one oil lamp: a mysterious official in a dark robe, face half in shadow, leaning close and whispering; a heavy silk money pouch placed on the low wooden table; [Mục Thận] staring at it, slowly nodding; nets hanging on the wall.
+
+LVT_12 | CẮT 3 | Đoạn 10–11 (ba bộ sách – càng xa càng có phép thuật)
+Prompt: A historian's study across centuries: three old books open in a row on a long table, the first with only plain brush lines, the second with a small painted tiger appearing, the third with a large dramatic tiger illustration spreading across the pages (no readable text); candle light, mist curling out of the third book.
+
+LVT_13 | CẮT 3 | Đoạn 12 (thanh trừng quyền thần – nhà Phật và thế lực cũ)
+Prompt: The Lý court hall: [Lê Văn Thịnh] standing alone in the center with a scroll of new official rules, while groups of officials, powerful nobles and senior monks in saffron robes watch him from the sides with cold, hostile looks; long shadows on the floor.
+
+LVT_14 | CẮT 3 | Đoạn 13 (hai đền thờ – kẻ bắt và người bị bắt cùng thành thần)
+Prompt: Split image: on the left, a village temple in Đông Cứu, Bắc Ninh, villagers lighting incense before a shrine honoring an old scholar-official; on the right, a lakeside village temple by West Lake with villagers honoring a fisherman deity holding a net; the two temples facing each other across a misty distance.
+
+LVT_15 | CẮT 2 | Đoạn 14 (bạn vẫn cầm tấm lưới)
+Prompt: [Mục Thận] as an older man sitting alone on the lake shore at dusk, holding his old cast net in his lap, staring at the misty water; the silhouette of the boat and the tiger shadow faintly reflected in the water.
+
+LVT_16 | CẮT 3 | Đoạn 15 (câu hỏi – mưu phản thật hay dựng chuyện)
+Prompt: Symbolic image: a fisherman's net hanging between two posts on the lake shore, caught in it a striped tiger skin on one side and a red court robe with a winged hat on the other; behind it, thick fog over the lake. Leave space at the top for text.

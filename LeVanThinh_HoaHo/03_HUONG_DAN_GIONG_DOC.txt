@@ -1,0 +1,29 @@
+HƯỚNG DẪN GIỌNG ĐỌC CHO MUSE – TẬP LÊ VĂN THỊNH HÓA HỔ (03_HUONG_DAN_GIONG_DOC.txt)
+Kênh Hồ Sơ Lịch Sử · đọc file 01_BAN_DOC.txt · cùng quy ước với kênh Tạp Hóa Âm Phủ
+
+1. CÀI ĐẶT
+- Giọng 3, tốc độ 95.
+- Đọc NGUYÊN VĂN 01_BAN_DOC.txt, không thêm, bớt, đảo câu (máy căn phụ đề theo đúng từng câu).
+- Xuất một file duy nhất am_thanh.mp3.
+
+2. GHI CHÚ TRONG NGOẶC VUÔNG – KHÔNG ĐỌC
+- Mọi chữ trong ngoặc vuông, ví dụ [Im lặng 1 giây], [Tiếng sóng], [Tiếng tim đập], [Tiếng chuông], là ghi chú dựng video. Muse BỎ QUA, không đọc, không cần tự tạo khoảng lặng hay tiếng động.
+- Khoảng lặng và hiệu ứng âm thanh Claude sẽ tự chèn đúng chỗ khi dựng video.
+
+3. NGẮT NGHỈ KHI ĐỌC
+- Dòng trống giữa hai đoạn văn = chuyển đoạn: nghỉ tự nhiên khoảng 1 giây.
+- Trong đoạn: đọc tự nhiên, không ngắt thêm.
+
+4. CÁCH ĐỌC SỐ VÀ TÊN
+- "1075", "1084", "1096" đọc là năm: một nghìn không trăm bảy mươi lăm…
+- "sáu huyện, ba động" đọc rõ.
+- Đọc rõ từng chữ các tên: "Mục Thận", "Dâm Đàm", "Lý Nhân Tông", "Lê Văn Thịnh", "Đại Lý", "Thao Giang", "Đại Việt sử lược", "Việt điện u linh", "Trích Sài", "Đại Việt sử ký toàn thư", "Đông Cứu", "Gia Bình".
+
+5. GIỌNG CHUNG
+- Câu mở đầu (hook) đọc chậm, bí ẩn, nhấn vào "một con hổ" và "vị Thái sư quyền uy nhất triều đình".
+- Đoạn sương mù và tiếng mái chèo: hạ giọng, chậm, gợi hồi hộp.
+- Câu "Trong lưới là Thái sư Lê Văn Thịnh…" đọc chậm, tách rõ, như mở một hồ sơ.
+- Đoạn bí mật ("Nhưng có một điều bạn chưa nói với ai…"): giọng thì thầm, như thú nhận. Câu "Và bạn đã gật đầu." đọc chậm, nhẹ.
+- Câu "càng cách xa năm 1096, câu chuyện càng có thêm phép thuật." đọc chậm, nhấn.
+- Câu "Kẻ bắt và người bị bắt, cả hai cùng thành thần. Chỉ có sự thật là không ai thờ." đọc chậm, tách ba vế.
+- Hai câu hỏi cuối bài: chậm, rõ, để người nghe muốn trả lời.
