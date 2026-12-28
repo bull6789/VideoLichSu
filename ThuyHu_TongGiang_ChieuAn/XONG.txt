@@ -1,0 +1,24 @@
+DA DUNG XONG - ThuyHu_TongGiang_ChieuAn (Tong Giang chieu an: cuu huynh de hay ban huynh de?) - khuon ngoi thu hai, vai "ban" = mot dau linh nho Luong Son (hu cau)
+Ngay dung: 28/12/2026 (Claude, tu dong). Can cau: 87 cau, 0 cau lech, giong doc 280,8 giay (+13,8 giay ngat nghi theo ghi chu).
+
+File trong video/ (dung 3 file):
+- ThuyHu_TongGiang_ChieuAn.mp4              ban ngang 1920x1080, 4:57, 87,8 MB (YouTube, Facebook) - dang 20:00
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Là Hảo Hán Lương Sơn Đêm Chiêu An? Tống Giang Cứu Hay Bán Huynh Đệ"
+- ThuyHu_TongGiang_ChieuAn_Shorts_1.mp4     doc 1080x1920, 0:41, 10,6 MB (Shorts, Reels) - dang 11:30
+    Doan 0:00,8 - 0:41,1 (cau 0-13): "Tong Giang cuu huynh de... hay ban huynh de?" -> Yen Thanh go leu: "Ta di day. O lai la chet."
+    -> nhung cai leu da trong -> "phai quay lai ngay ban len nui" (bo ngo).
+    Chu tren clip: "Ở LẠI LÀ CHẾT / BẠN ĐI HAY Ở?"
+    Tieu de goi y: "Sẽ Ra Sao Nếu Bạn Nghe Câu: 'Ở Lại Là Chết'? Đêm Cuối Của Lương Sơn #Shorts"
+- ThuyHu_TongGiang_ChieuAn_TikTok_Doc.mp4   doc 1080x1920 tron tap, 4:57, 78,0 MB (TikTok)
+    Chu tren clip: "CỨU HUYNH ĐỆ / HAY BÁN HUYNH ĐỆ?"
+
+Hook man ngang: "TỐNG GIANG CỨU HUYNH ĐỆ… / HAY BÁN HUYNH ĐỆ?"
+Nhan tren hinh: HU CAU · VAI CUA BAN (doan ve "ban"), TIEU THUYET · THUY HU (cac chi tiet trong truyen), SU THAT (36 nguoi, nam 1121, Truong Thuc Da, dau hang).
+Do hoa: co The thien hanh dao, bien Tu Nghia -> Trung Nghia, loi Vo Tong "Hom nay cung chieu an...", bo dem 108-108-108-27,
+        "Nguoi theo dai ca den cung thi chet...", Tieu thuyet vs Su that, the cau hoi chon phe, man ket.
+Am thanh: nen u am, gio rit, trong, trong tran, tim dap theo ghi chu; them impact ("Ban da nham"), kim loai, whoosh (Phuong Lap, "Nhung khoan"), chuong (con 27 nguoi).
+Hinh: khong mau/xac; canh that co va ruou doc chi goi bang mo va chen ruou.
+Ghi chu anh: TGA_05, TGA_08, TGA_16 cua Muse bi dinh nua tren la the nhan vat (CHAR_BAN). Claude da cat rieng phan canh phia duoi
+  (TGA_05a/05b, TGA_08a/08b, TGA_16a/16b, chi trong may dung) nen video khong lo the nhan vat. Neu lam bia tu cac anh nay thi luu y.
+LUU Y KHI DANG: Vai 'ban' la hu cau – can ghi ro trong mo ta khi dang.
+Ke hoach dung: plan.py (cung thu muc).
