@@ -1,0 +1,33 @@
+XONG NhoCotMoc — "Đêm nhổ mốc, sáng cắm lại: Biên giới chạy"
+Dựng ngày 31/12/2026 (Claude, chạy định kỳ 5:54). Lịch đăng theo brief: thứ Sáu 08/01/2027 20:00.
+
+FILE TRONG video/
+- NhoCotMoc.mp4            ngang 1920x1080, 7:02 (421,8 s), 87,6 MB -> YouTube + Facebook (+ TikTok theo BRIEF)
+- NhoCotMoc_TikTok_Doc.mp4 dọc 1080x1920, 7:02 (421,6 s), 79,7 MB -> bản dọc trọn tập
+- NhoCotMoc_Shorts_1.mp4   dọc 1080x1920, 0:45 (44,8 s), 11,8 MB -> clip hook
+  Shorts_1: cắt 0:00 – 0:43,6 (câu 0 đến hết câu "...đường biên cũng lặng lẽ dời theo nó.")
+  head: "ĐÊM NHỔ MỐC, SÁNG CẮM LẠI / BIÊN GIỚI CHẠY?"
+  TikTok_Doc head: "ĐÊM NHỔ MỐC, SÁNG CẮM LẠI / GIỮ ĐẤT TỪNG TRĂM MÉT"
+
+LƯU Ý VỀ FORMAT
+- BRIEF_DUNG.md ghi "chỉ một video ngang, không Shorts, không bản dọc", còn QUY_TRINH.md và lệnh dựng
+  định kỳ yêu cầu đúng 3 file. Claude dựng đủ 3 file (như tập ChimSe1958); nếu theo BRIEF thì Muse chỉ cần
+  dùng NhoCotMoc.mp4 cho cả ba nền tảng và bỏ qua 2 file dọc.
+- Audio giữ nguyên am_thanh.mp3 một mạch (PAUSE_PARA = 0, không chèn lặng), nền gió núi rất nhỏ (-28 dB,
+  tự hạ khi đang đọc), vài hiệu ứng nhỏ -20 dB (whoosh chuyển cảnh, tim đập ở "Hàng trăm mét", chuông kết).
+  Không có tiếng súng, không hiệu ứng giật mình.
+- 17 cảnh SC01–SC17 đúng thứ tự trong 02_PROMPT_ANH.txt; 5 thẻ SC07, SC08, SC13, SC14, SC16 giữ nguyên chữ,
+  thu nhỏ đặt phía trên để phụ đề không đè chữ, zoom rất chậm. Nhãn HƯ CẤU cho đoạn "bạn", SỬ THẬT + nguồn
+  PetroTimes cho đoạn báo kể; thẻ truyền thuyết giữ nhãn đỏ.
+- Phụ đề câu 74 viết "1.449,566 km" (bài đọc ghi "ki lô mét").
+- Khung đầu là SC01 với câu hook; công cụ dựng có mờ dần vào 0,5 giây đầu (không sửa _cong_cu).
+  Từ giây 0,5 hình đã sáng rõ.
+- Căn câu: 100 câu, 1 câu lệch nhỏ (câu "Không." rất ngắn), audio 419,3 s khớp bài đọc.
+
+TIÊU ĐỀ GỢI Ý
+- Bản đầy đủ (theo BRIEF): Đêm nhổ mốc, sáng cắm lại: Biên giới chạy
+  Phương án ngôi thứ hai: Sẽ ra sao nếu bạn là lính biên phòng, sáng nào cũng thấy cột mốc bị dời trong đêm?
+- Shorts_1: Sẽ ra sao nếu sáng ra bạn thấy cột mốc biên giới đã bị dời hàng trăm mét?
+Vai "bạn" là hư cấu – cần ghi rõ trong mô tả khi đăng.
+
+Lịch chung: video dài 20:00, Shorts_1 11:30. Muse lấy video trong NhoCotMoc/video/ để đăng.
