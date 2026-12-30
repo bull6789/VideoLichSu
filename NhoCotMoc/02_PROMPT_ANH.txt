@@ -1,0 +1,101 @@
+HỒ SƠ LỊCH SỬ — NHOCOTMOC: Đêm nhổ mốc, sáng cắm lại: Biên giới chạy
+Danh sách 17 cảnh theo thứ tự bản đọc (01_BAN_DOC.txt), khớp file trong thư mục anh/.
+Audio am_thanh.mp3 dài 419 giây (~6 phút 59 giây). Chia cảnh theo câu/đoạn lời tương ứng, trung bình ~25 giây/cảnh, không cắt giữa câu.
+
+NGUỒN ẢNH (không tạo ảnh AI mới):
+- 12 ảnh cảnh SC01–SC06, SC09–SC12, SC15, SC17: crop/zoom/lật ngang/đổi tông ngày–đêm từ bìa gốc webp của tập (lính biên phòng đêm nhổ cột mốc đá trên sườn núi phía Bắc, đèn pin, sương). Ảnh cảnh KHÔNG có chữ.
+- 5 thẻ đồ họa vẽ PIL: SC07, SC08, SC13, SC14, SC16 — có chữ Việt theo thiết kế (đúng dấu), nền là ảnh bìa gốc làm mờ/tối.
+- Tất cả JPG 1920x1080, ngang 16:9.
+- Lưu ý tông sáng: ảnh gốc là cảnh đêm; các cảnh "sáng/ngày" là biến thể nâng sáng + ấm màu dần, không phải ảnh ban ngày thật. Dựng theo đúng thứ tự để cảm giác đêm → sáng rõ dần.
+
+NHÂN VẬT / YẾU TỐ XUYÊN SUỐT:
+- CHAR_LINH_BIEN_PHONG: lính biên phòng Việt Nam, quân phục rằn ri xanh, mũ mềm, tay lấm bùn, đèn pin — giữ nguyên diện mạo từ bìa gốc ở mọi cảnh.
+- CHAR_COT_MOC: cột mốc đá lớn lấm bùn trên sườn núi dốc, sương đêm, rừng núi phía Bắc.
+- CHAR_THANH_NIEN_U_NI: chỉ xuất hiện trong thẻ truyền thuyết SC16 (không vẽ mặt, chỉ kể bằng chữ trên thẻ).
+
+CHUYỂN ĐỘNG CHUNG: zoom/pan chậm, một hướng duy nhất mỗi cảnh, không rung, không chạy nhanh gây chóng mặt. Chuyển cảnh cắt thẳng hoặc mờ nhanh theo cú lật nội dung.
+
+SC01 — anh/SC01_dem_nho_moc.jpg
+Đoạn lời: "Ban đêm lính Trung Quốc nhổ mốc cắm sâu vào đất Việt, ban ngày phía ta nhổ trả về. Cuộc vật lộn im lặng ấy kéo dài nhiều năm."
+Mô tả: Toàn cảnh đêm, CHAR_LINH_BIEN_PHONG quanh CHAR_COT_MOC nghiêng trên sườn núi, sương và ánh đèn pin. Khung hình đầu tiên của video, không đen, không fade từ đen.
+Zoom/pan: zoom vào chậm từ toàn cảnh tới cột mốc.
+
+SC02 — anh/SC02_gianh_bang_xeng.jpg
+Đoạn lời: "Ở nơi khác, người ta giành đất bằng đại bác. Ở đây, người ta giành bằng cái xẻng."
+Mô tả: Cận cảnh cột mốc đá và những bàn tay lấm bùn ghì chặt chân mốc trong đêm.
+Zoom/pan: zoom vào chậm phía chân cột mốc và bàn tay.
+
+SC03 — anh/SC03_sang_kiem_tra_moc.jpg
+Đoạn lời: "Hãy hình dung bạn là một người lính biên phòng... Việc đầu tiên là kiểm tra xem tổ quốc có bị đẩy lùi thêm mấy trăm mét trong đêm không."
+Mô tả: Tông rạng sáng ấm dần, lính biên phòng cúi kiểm tra cột mốc đầu buổi sáng.
+Zoom/pan: pan chậm trái sang phải theo hàng lính tới cột mốc.
+
+SC04 — anh/SC04_dau_dao_moi.jpg
+Đoạn lời: "Sáng nay mặt đất quanh chân cột có dấu đào mới, và cột đá đã lùi sâu vào phía Việt Nam... nếu bạn làm ngơ, đường biên cũng lặng lẽ dời theo nó."
+Mô tả: Cận cảnh bùn đất mới đào quanh chân cột mốc, tông sáng sớm.
+Zoom/pan: zoom vào chậm dấu đất mới đào ở chân mốc.
+
+SC05 — anh/SC05_phao_kich_xa.jpg
+Đoạn lời: "Đừng tưởng sau năm 1979 biên giới đã yên... xung đột và pháo kích dọc biên giới phía Bắc còn kéo dài gần mười năm nữa, ác liệt nhất ở Vị Xuyên, Hà Giang, tới khoảng năm 1989."
+Mô tả: Núi rừng đêm, ánh sáng xa trong thung lũng, lính gác tiền cảnh — chiến tuyến xa vẫn nổ súng.
+Zoom/pan: pan chậm phải sang trái về phía ánh sáng xa.
+
+SC06 — anh/SC06_diem_cao_hien_trang.jpg
+Đoạn lời: "Theo báo PetroTimes kể lại, trong chiến tranh, nhiều điểm cao và vị trí dọc biên giới đã bị phía Trung Quốc chiếm giữ... họ muốn lấy hiện trạng chiếm đóng thay cho văn bản."
+Mô tả: Tông chạng vạng, cột mốc và sườn núi cao, hàng cọc xa trên đường mòn biên giới.
+Zoom/pan: zoom ra chậm, mở rộng sườn núi và điểm cao.
+
+SC07 — anh/SC07_cong_uoc_1887_1895.jpg (thẻ đồ họa PIL)
+Đoạn lời: "Ta có cơ sở pháp lý hẳn hoi: các công ước Pháp và nhà Thanh ký năm 1887 và 1895 đã hoạch định đường biên này từ hơn một thế kỷ trước."
+Mô tả: Thẻ chữ "CƠ SỞ PHÁP LÝ CỦA VIỆT NAM — 1887 • 1895 — Công ước Pháp – nhà Thanh đã hoạch định đường biên này".
+Zoom/pan: giữ tĩnh hoặc zoom vào rất chậm; chữ phải đọc rõ trọn cảnh.
+
+SC08 — anh/SC08_so_do_dem_nho_sang_cam.jpg (thẻ sơ đồ PIL)
+Đoạn lời: "Có những đêm lính Trung Quốc nhổ cột mốc chủ quyền, mang sâu sang phía Việt Nam hàng trăm mét rồi chôn lại... Trời sáng, phía Việt Nam phát hiện, nhổ cột mốc lên, cắm trả về chỗ cũ."
+Mô tả: Sơ đồ hai ô BAN ĐÊM (mũi tên đỏ: nhổ mốc, cắm sâu vào đất Việt) và BAN NGÀY (mũi tên xanh: phía ta cắm trả về chỗ cũ), ghi rõ sơ đồ minh họa, không phải bản đồ thực địa.
+Zoom/pan: giữ tĩnh trọn đoạn; không pan làm mất chữ.
+
+SC09 — anh/SC09_sang_cam_lai.jpg
+Đoạn lời: "Hai bên đụng độ, xô xát ngay bên cột đá vừa cắm lại. Ban đêm một phía dời mốc. Ban ngày phía kia trả mốc về... Ai lì hơn... người đó có thế mạnh hơn trên bàn đàm phán."
+Mô tả: Tông sáng ban ngày (biến thể lật ngang), lính biên phòng dồn sức dựng/cắm lại cột mốc.
+Zoom/pan: zoom vào chậm phía cột mốc đang được cắm lại.
+
+SC10 — anh/SC10_hang_tram_met.jpg
+Đoạn lời: "Hàng trăm mét. Nghe thì nhỏ. Nhưng ở biên giới, hàng trăm mét đủ để một con suối đổi chủ... là ruộng nương của dân bản sát biên."
+Mô tả: Thung lũng núi lúc rạng sáng, ánh đèn xa, sườn núi và đường mòn — cái giá của hàng trăm mét.
+Zoom/pan: pan chậm trái sang phải quét thung lũng.
+
+SC11 — anh/SC11_khong_duoc_cho.jpg
+Đoạn lời: "Vì vậy phía ta không được phép chờ... Để yên một năm, đó là hiện trạng. Để yên mười năm, đó là đường biên... Giữ cột mốc đúng chỗ không phải giữ một cột đá."
+Mô tả: Cận cảnh cột mốc tông sáng, lính giữ chặt thân mốc.
+Zoom/pan: zoom vào chậm, dừng ở thân cột mốc.
+
+SC12 — anh/SC12_tuan_tra_den_pin.jpg
+Đoạn lời: "Bạn đi tuần không chỉ nhìn đường mòn và dấu chân. Bạn phải nhớ từng hòn đá, từng gốc cây, từng vết đất quanh chân cột... Và lần nào phát hiện, bạn cũng cắm lại. Không cắm là mất đất."
+Mô tả: Lính biên phòng cầm đèn pin soi kiểm tra cột mốc trong đêm.
+Zoom/pan: pan chậm theo tia đèn pin tới cột mốc.
+
+SC13 — anh/SC13_dong_thoi_gian_1979_1999_2008.jpg (thẻ đồ họa PIL)
+Đoạn lời: "Muốn chấm dứt cảnh đêm nhổ, sáng cắm, hai bên buộc phải ngồi vào bàn đàm phán... tới cuối năm 1999, hai nước mới ký hiệp ước biên giới... Việc ấy kéo dài tới cuối năm 2008."
+Mô tả: Dòng thời gian 1979 (sau chiến tranh, tranh chấp cột mốc) → 1999 (ký hiệp ước biên giới trên đất liền) → 2008 (hoàn thành phân giới, cắm mốc).
+Zoom/pan: giữ tĩnh hoặc zoom vào rất chậm; đọc rõ cả ba mốc năm.
+
+SC14 — anh/SC14_the_so_1449km_2000_moc.jpg (thẻ đồ họa PIL)
+Đoạn lời: "Trên toàn tuyến biên giới đất liền dài 1.449,566 ki lô mét, với gần 2.000 cột mốc được cắm."
+Mô tả: Thẻ số lớn "1.449,566 km — GẦN 2.000 CỘT MỐC — phân giới, cắm mốc hoàn thành cuối năm 2008".
+Zoom/pan: giữ tĩnh trọn đoạn số liệu.
+
+SC15 — anh/SC15_cot_moc_dung_yen.jpg
+Đoạn lời: "Cột mốc cuối cùng cũng đứng yên trên vị trí đã thống nhất. Nhưng đừng quên vì sao nó đứng yên được... đã có những người lính không cho phép nó đứng sai chỗ dù chỉ một buổi sáng."
+Mô tả: Tông sáng nhất trong tập, lính biên phòng bên cột mốc buổi sáng yên bình.
+Zoom/pan: zoom ra chậm, mở khung sườn núi sáng.
+
+SC16 — anh/SC16_truyen_thuyet_ha_nhi.jpg (thẻ đồ họa PIL)
+Đoạn lời: "Ở Bát Xát, Lào Cai, người Hà Nhì có một truyền thuyết về cột mốc biên giới. Đây là truyền thuyết, không phải hồ sơ... thanh niên người U Ní nguyện... biến thành cột mốc mà quân thù không thể nhổ đi được nữa."
+Mô tả: Thẻ có nhãn đỏ rõ ràng "TRUYỀN THUYẾT — KHÔNG PHẢI HỒ SƠ", tóm tắt chuyện người Hà Nhì và thanh niên U Ní. Không trình bày như sự kiện lịch sử.
+Zoom/pan: giữ tĩnh; nhãn truyền thuyết phải thấy rõ từ đầu cảnh.
+
+SC17 — anh/SC17_giu_dat_tung_tram_met.jpg
+Đoạn lời: "Đất nước đôi khi được giữ không phải chỉ bằng một trận đánh lớn... Họ không chỉ giữ một cột đá. Họ giữ đất cho Tổ quốc, từng trăm mét một. Bạn nghĩ sao về những người lính biên phòng cắm lại cột mốc mỗi sáng trong những năm ấy? Để lại bình luận cho mình biết."
+Mô tả: Tông vàng rạng sáng (biến thể lật ngang), lính biên phòng cắm lại cột mốc — hình kết ca ngợi người lính giữ đất.
+Zoom/pan: zoom vào chậm rồi giữ khung cuối vài giây cho câu hỏi bình luận; không fade đen sớm.

@@ -1,0 +1,96 @@
+CHIMSE1958 — DANH SÁCH 18 CẢNH ẢNH (theo thứ tự bản đọc)
+Ảnh đã làm sẵn trong thư mục anh/, JPG 1920x1080. KHÔNG tạo thêm ảnh AI.
+Ảnh cảnh chụp (crop từ bìa gốc) KHÔNG có chữ. Chỉ thẻ đồ họa vẽ bằng PIL mới có chữ tiếng Việt, đã kiểm đúng dấu.
+Nhân vật xuyên suốt: CHAR_NONGDAN = người nông dân gõ nồi ở SC01/SC05/SC08/SC18 (cùng một người từ bìa gốc).
+Mốc thời gian dưới đây ước tính theo tỉ lệ chữ trên audio 418 giây (6:58), dựng xong chỉnh theo audio thật.
+Chuyển động chung: zoom/pan CHẬM, đổi cảnh đúng cú lật câu, không lia nhanh gây chóng mặt.
+
+SC01_hook_go_noi.jpg | ~00:00
+Lời: "Cả nước gõ nồi đuổi chim sẻ, rồi 2 triệu người chết đói. Vì sao đuổi một con chim nhỏ lại giết người?"
+Hình: CHAR_NONGDAN gõ nồi giữa ruộng lúa chín, mặt căng thẳng, đàn chim sẻ bay phía sau. Khung đầu tiên của video, không đen, không fade từ đen.
+Chuyển động: zoom chậm vào mặt + chiếc nồi; 5 giây đầu lồng tiếng gõ nồi thật dồn dập.
+
+SC02_hai_trieu.jpg | ~00:06
+Lời: "2 triệu ấy không phải toàn bộ nạn đói... số chết thêm mà một bản thảo nghiên cứu năm 2025 ước tính riêng cho mắt xích diệt chim sẻ."
+Hình: thẻ số liệu nền đen, chữ vàng lớn "2 TRIỆU", dòng phụ giải thích đây là số chết thêm do mắt xích diệt chim sẻ, nguồn NBER 2025, không phải tổng số chết của nạn đói.
+Chuyển động: zoom rất chậm, giữ đủ lâu để đọc dòng phụ.
+
+SC03_ruong_lua_chin.jpg | ~00:23
+Lời: "Bạn là một nông dân Trung Quốc. Mùa lúa đang chín... Một hạt thóc rơi xuống đất cũng phải nhặt lên."
+Hình: cận cảnh bông lúa chín vàng, làng quê phía sau. Không chữ.
+Chuyển động: pan chậm ngang mặt ruộng, hơi hạ xuống bông lúa foreground.
+
+SC04_bon_loai_gay_hai.jpg | ~00:39
+Lời: "Rồi lệnh từ trên xuống: chim sẻ là một trong bốn loài gây hại, cùng với chuột, ruồi và muỗi."
+Hình: poster tuyên truyền phong cách cũ nền giấy, 4 biểu tượng CHUỘT / RUỒI / MUỖI / CHIM SẺ, chim sẻ khoanh vòng đỏ.
+Chuyển động: zoom chậm, cuối cảnh hơi đẩy về phía ô CHIM SẺ.
+
+SC05_ca_lang_go_noi.jpg | ~00:58
+Lời: "Cả làng bạn ra đồng. Người gõ nồi. Người gõ chậu. Người phất cờ, người la hét..."
+Hình: cận chiếc nồi kim loại đang bị gõ, tay CHAR_NONGDAN, đàn chim sẻ hoảng loạn trên trời, ruộng và núi phía sau. Không chữ.
+Chuyển động: zoom chậm vào nồi, rung nhẹ theo nhịp gõ ở đầu cảnh rồi ổn định.
+
+SC06_chim_kiet_suc.jpg | ~01:12
+Lời: "Chim sẻ bay vòng vòng trên trời, tìm một cành cây... Nhiều ghi chép kể chim bay đến kiệt sức rồi rơi xuống đất, chết như mưa."
+Hình: đàn chim sẻ dày đặc trên bầu trời u ám, một con lớn foreground. Tông lạnh, tối hơn. Không chữ.
+Chuyển động: pan chậm theo hướng đàn chim, zoom out nhẹ.
+
+SC07_chi_tieu_bat_chim.jpg | ~01:24
+Lời: "Trẻ con cũng được giao chỉ tiêu bắt chim. Trường học thi đua, làng này so với làng kia, huyện này so với huyện kia."
+Hình: thẻ bảng thi đua nền giấy: CHỈ TIÊU BẮT CHIM, ba cột TRƯỜNG HỌC / LÀNG / HUYỆN với vạch đếm gạch chéo đỏ (vạch minh họa, không ghi con số cụ thể).
+Chuyển động: pan chậm từ cột trái sang cột phải.
+
+SC08_so_hai_1957.jpg | ~01:39
+Lời: "Bạn làm theo... vì mới một năm trước, trong phong trào Chống phái hữu năm 1957, ai dám nói trái đã bị chụp mũ 'phái hữu'."
+Hình: mặt CHAR_NONGDAN đen trắng, tương phản cao, gõ nồi trong tâm trạng sợ hãi. Không chữ.
+Chuyển động: zoom rất chậm vào mắt; giữ tông đen trắng suốt cảnh.
+
+SC09_chim_se_bat_sau.jpg | ~01:54
+Lời: "Nhưng phép tính từ trên xuống đã sai ngay từ đầu... chim non ăn gần như toàn côn trùng, trong đó có châu chấu và rầy nâu."
+Hình: cận đầu chim sẻ, cánh xòe, ánh sáng ấm, ám xanh nhẹ. Không chữ.
+Chuyển động: zoom chậm vào mắt chim sẻ.
+
+SC10_canh_bao_bi_phot_lo.jpg | ~02:12
+Lời: "Các nhà điểu học đã cảnh báo đúng điều đó... Họ nói đúng. Và đó chính là lý do họ bị phớt lờ."
+Hình: thẻ trích dẫn nền đen: "Chim sẻ mổ vài hạt thóc, nhưng nó bắt sâu cho cả ruộng."
+Chuyển động: tĩnh, zoom cực chậm; hạ nhạc nền ở cảnh này.
+
+SC11_khau_hieu.jpg | ~02:30
+Lời: "Cảnh báo ấy thua một khẩu hiệu. Người phải thắng thiên nhiên."
+Hình: poster đỏ chữ kem lớn "NGƯỜI PHẢI THẮNG THIÊN NHIÊN".
+Chuyển động: cắt cứng vào đúng câu khẩu hiệu, giữ tĩnh ngắn, không zoom.
+
+SC12_dong_yen_tinh.jpg | ~02:33
+Lời: "Báo cáo thời đó nói gần 2 tỷ chim sẻ bị giết chỉ riêng năm 1958... Cánh đồng bỗng yên tĩnh lạ thường, không còn tiếng chim trên mái nhà."
+Hình: làng quê và ruộng lúa tông bạc màu, vắng lặng. Không chữ.
+Chuyển động: pan rất chậm, gần như tĩnh để tạo cảm giác trống vắng.
+
+SC13_chau_chau_tran_ruong.jpg | ~02:54
+Lời: "Rồi mùa sau, sâu bọ tràn về... châu chấu nhảy dày trên mặt ruộng. Rầy nâu bám đầy thân lúa."
+Hình: ruộng lúa tối màu phủ đàn châu chấu vẽ biểu tượng xanh ô-liu tràn khắp khung. Không chữ.
+Chuyển động: zoom chậm vào giữa ruộng; đây là cú lật, hạ nhạc, có thể thêm tiếng côn trùng rất nhỏ dưới lời.
+
+SC14_nguoi_gac_ruong.jpg | ~03:20
+Lời: "Kẻ bị kết tội ăn trộm hóa ra là người gác ruộng. Khi người gác bị đuổi đi, trộm thật mới kéo đến."
+Hình: chim sẻ lớn bay trên ruộng lúa vàng, ánh sáng ấm như anh hùng. Không chữ.
+Chuyển động: zoom out chậm mở rộng cánh đồng.
+
+SC15_bieu_do_19_6.jpg | ~03:46
+Lời: "Việc diệt chim sẻ chiếm khoảng 19,6% mức sụt giảm sản lượng lương thực... gần 2 triệu người chết thêm trong nạn đói từ năm 1959 đến năm 1961."
+Hình: biểu đồ cột ngang: phần đỏ 19,6% trong tổng sụt giảm; lúa nước -5,3%, lúa mì -8,7% ở huyện nhiều chim sẻ; ghi nguồn bản thảo NBER 2025.
+Chuyển động: zoom chậm, giữ đủ lâu để đọc số.
+
+SC16_chuoi_tham_hoa.jpg | ~04:12
+Lời: "Tổng cộng, nạn đói ấy giết từ khoảng 16,5 đến 45 triệu người... Thiên tai, chính sách thu mua... tất cả cùng đẩy nạn đói lên đỉnh."
+Hình: sơ đồ chuỗi mắt xích: Thiên tai, Thu mua cứng nhắc, Báo cáo thổi phồng, Công xã nhân dân, Luyện thép kéo nhân công, Cày sâu cấy dày hỏng đất, ô đỏ DIỆT CHIM SẺ.
+Chuyển động: pan chậm hai hàng ô, kết ở ô đỏ. Giữ cảnh này qua đoạn thu mua (~04:44) và đoạn "mắt xích không ai được phép ngăn lại" (~05:00).
+
+SC17_dong_thoi_gian.jpg | ~05:22
+Lời: "Năm 1960, chính quyền lặng lẽ đưa chim sẻ ra khỏi danh sách bốn loài gây hại... Sản lượng... phải đến khoảng năm 1965 mới trở lại bình thường."
+Hình: dòng thời gian 1958 chiến dịch diệt chim sẻ, 1959-1961 nạn đói sâu bọ bùng lên, 1960 chim sẻ bị gạch khỏi danh sách gây hại, 1965 sản lượng trở lại bình thường.
+Chuyển động: pan chậm từ trái sang phải theo mốc năm.
+
+SC18_ket_canh_dong.jpg | ~06:13 đến hết 06:58
+Lời: "Bạn đứng giữa cánh đồng, tay vẫn còn nhớ cảm giác cầm chiếc nồi gõ đuổi chim... Còn bạn, nếu năm 1958 bạn là người nông dân cầm chiếc nồi ấy, bạn có dám đặt nó xuống không?"
+Hình: cánh đồng lúa ấm sáng, đàn chim trên trời, chiếc nồi ở mép khung (ảnh lật gương từ bìa gốc). Không chữ.
+Chuyển động: zoom out rất chậm đến hết câu hỏi cuối; nhạc hạ dần, không cắt cụt.

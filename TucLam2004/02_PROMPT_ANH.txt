@@ -1,0 +1,92 @@
+HỒ SƠ LỊCH SỬ — TucLam2004 "Dân Móng Cái lội sông ném đá giữ bãi Tục Lãm"
+17 cảnh, ảnh ngang 1920x1080 trong thư mục anh/, đúng thứ tự bản đọc 01_BAN_DOC.txt.
+Ảnh cảnh KHÔNG chữ (trừ 3 thẻ đồ họa SC05/SC12/SC15 chữ Việt đúng dấu).
+Ảnh chụp biến thể crop/zoom/flip/đổi tông từ bìa gốc, không tạo ảnh AI mới.
+Nhân vật: CHAR_DAN = người dân Móng Cái (nam áo ướt tiền cảnh, đám đông lội sông);
+CHAR_MAYXUC = máy xúc vàng + xe tải chở đá phía thi công.
+Chuyển động chung: zoom/pan chậm, không lia nhanh gây chóng mặt.
+
+SC01_CHAR_DAN_MAYXUC_hook.jpg
+Lời: "Dân Móng Cái lội sông Ka Long, tay không ném đá chặn máy xúc Trung Quốc ngay trên bãi bồi Tục Lãm — rồi 4 năm sau bãi ấy vẫn bị chia 3/4–1/4."
+Hình: đám đông lội sông ném đá, máy xúc phía xa. Khung đầu video, không đen.
+Chuyển động: zoom in chậm vào đám đông.
+
+SC02_may_xuc_xuong_bai.jpg
+Lời: "Cuối tháng 3 năm 2004, máy xúc Trung Quốc xuống bãi Tục Lãm. Xe tải chở đá nối nhau ra giữa sông Ka Long..."
+Hình: CHAR_MAYXUC gầu cạp bãi bồi, xe tải đá hộc, trời u ám.
+Chuyển động: pan chậm trái sang phải theo hàng xe.
+
+SC03_da_song_tay_khong.jpg
+Lời: "Không súng. Không xe bọc thép. Chỉ có đá sông và người dân."
+Hình: cận mặt nước, đá sông và chân người lội.
+Chuyển động: zoom in chậm xuống mặt nước/đá.
+
+SC04_CHAR_DAN_song_KaLong.jpg
+Lời: "Bạn là một người dân Hải Hòa, thị xã Móng Cái... Bên này là Móng Cái của Việt Nam. Bên kia là Đông Hưng của Trung Quốc."
+Hình: CHAR_DAN tiền cảnh nhìn sang bờ bên kia.
+Chuyển động: pan chậm theo hướng nhìn qua sông.
+
+SC05_the_52ha.jpg (thẻ đồ họa)
+Lời: "Giữa dòng nước là bãi bồi Tục Lãm, rộng khoảng 52 héc ta... ở biên giới, đừng ai coi thường một bãi bồi."
+Hình: thẻ số 52 héc ta.
+Chuyển động: zoom in rất chậm, giữ đủ lâu để đọc.
+
+SC06_ke_ep_dong_nuoc.jpg
+Lời: "Một bờ kè đắp đúng chỗ có thể ép dòng nước đổi hướng. Dòng nước đổi hướng, bãi bồi đổi hình..."
+Hình: bờ đá/kè đang đắp, dòng nước xiết qua bãi.
+Chuyển động: pan chậm dọc bờ kè.
+
+SC07_so_chuyen_da_roi.jpg (flip, tông tối)
+Lời: "Họ sợ máy xúc làm xong việc, rồi mọi chuyện thành chuyện đã rồi."
+Hình: đám đông trên bờ nhìn sang công trình.
+Chuyển động: zoom in chậm, tông tối căng.
+
+SC08_hang_tram_nguoi_nem_da.jpg
+Lời: "Hàng trăm người dân kéo ra bãi Tục Lãm. Người đứng trên bờ. Người lội xuống nước. Đá được nhặt ngay dưới chân... rồi ném về phía máy xúc."
+Hình: toàn cảnh hàng trăm người ném đá.
+Chuyển động: zoom out chậm mở toàn cảnh.
+
+SC09_CHAR_DAN_hon_da_lanh.jpg
+Lời: "Bạn cũng lội xuống. Hòn đá trong tay bạn lạnh và trơn... Bạn ném vì nếu tất cả đứng trên bờ nhìn, ngày mai cái kè sẽ dài thêm."
+Hình: cận CHAR_DAN cầm đá giơ tay.
+Chuyển động: zoom in chậm vào tay cầm đá/mặt.
+
+SC10_khong_tieng_sung.jpg (flip, giảm màu)
+Lời: "Đã có người bị thương vì đá ném. Nhưng không có tiếng súng... Họ xuống sông để chặn một việc đang diễn ra trước mắt."
+Hình: đám đông lội nước, không vũ khí.
+Chuyển động: pan chậm ngang đám đông.
+
+SC11_giu_hien_trang.jpg (flip)
+Lời: "Chưa đàm phán xong thì không ai được tự ý làm trước."
+Hình: người dân đứng chắn giữa sông.
+Chuyển động: zoom in chậm, giữ khung chắc.
+
+SC12_dong_thoi_gian_1999_2004_2008.jpg (thẻ đồ họa)
+Lời: "Năm 1999... ký hiệp ước biên giới đất liền... phân giới, cắm mốc... kéo dài tới cuối năm 2008 mới hoàn thành."
+Hình: dòng thời gian 1999–2004–2008.
+Chuyển động: pan chậm trái sang phải theo mốc năm.
+
+SC13_khoang_trong_nguy_hiem.jpg (tông tối)
+Lời: "Tục Lãm nằm đúng trong quãng chờ nguy hiểm đó... ai thay đổi hiện trạng trước, người đó giành lợi thế... những hòn đá năm 2004... giữ nguyên trạng."
+Hình: bãi đá thi công dở dang, người dân phía dưới.
+Chuyển động: zoom in chậm vào bãi đá.
+
+SC14_may_xuc_rut.jpg (tông sáng hơn)
+Lời: "Phía Trung Quốc dừng thi công, nạo vét trả lại dòng chảy, máy xúc rút khỏi bãi. Sông Ka Long yên lại."
+Hình: CHAR_MAYXUC phía xa, ánh sáng dịu hơn.
+Chuyển động: zoom out chậm.
+
+SC15_so_do_chia_bai.jpg (thẻ đồ họa)
+Lời: "Cuối năm 2008... Bãi Tục Lãm được chia ba phần tư thuộc Việt Nam, một phần tư thuộc Trung Quốc... bãi Dậu Gót... một phần ba thuộc Việt Nam, hai phần ba thuộc Trung Quốc."
+Hình: sơ đồ sông Ka Long, Tục Lãm 3/4–1/4, Dậu Gót 1/3–2/3.
+Chuyển động: giữ tĩnh/zoom rất chậm, đủ lâu đọc số.
+
+SC16_nem_da_de_lam_gi.jpg (flip, tông ấm)
+Lời: "Vậy lội sông ném đá để làm gì, cuối cùng vẫn bị chia mất một phần tư?... nếu năm 2004 họ đứng yên nhìn máy xúc đắp kè xong... liệu Việt Nam còn giữ được ba phần tư hay không?"
+Hình: đám đông ném đá, tông ấm.
+Chuyển động: pan chậm qua đám đông.
+
+SC17_dung_ve_phia_dan.jpg
+Lời: "Kênh này đứng về phía người dân Móng Cái đã lội xuống sông Ka Long năm 2004... Bạn nghĩ sao: nếu hôm ấy người dân Móng Cái không lội xuống sông... thì bãi Tục Lãm hôm nay còn được ba phần tư thuộc về Việt Nam không?"
+Hình: CHAR_DAN tiền cảnh giơ đá, đám đông sau lưng, tông ấm sáng.
+Chuyển động: zoom in chậm, giữ khung cuối cho câu hỏi bình luận.
