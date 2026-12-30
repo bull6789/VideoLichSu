@@ -1,0 +1,35 @@
+XONG ChimSe1958 — "Cả nước gõ nồi đuổi chim, 2 triệu người đói"
+Dựng ngày 31/12/2026 (Claude, chạy định kỳ 1:54). Lịch đăng theo brief: thứ Hai 04/01/2027 20:00.
+
+FILE TRONG video/
+- ChimSe1958.mp4            ngang 1920x1080, 7:01 (421 s), 87,8 MB  -> YouTube + Facebook (+ TikTok theo BRIEF)
+- ChimSe1958_TikTok_Doc.mp4 dọc 1080x1920, 7:01 (420,8 s), 85,0 MB -> bản dọc trọn tập
+- ChimSe1958_Shorts_1.mp4   dọc 1080x1920, 0:40 (40,4 s), 10,0 MB -> clip hook
+  Shorts_1: cắt 0:00 – 0:40 (câu 0 đến hết câu "...không khác gì một đàn trộm bay.")
+  head: "GÕ NỒI ĐUỔI CHIM SẺ / 2 TRIỆU NGƯỜI CHẾT?"
+  TikTok_Doc head: "CẢ NƯỚC GÕ NỒI ĐUỔI CHIM / 2 TRIỆU NGƯỜI ĐÓI"
+
+LƯU Ý VỀ FORMAT
+- BRIEF_DUNG.md của tập này ghi "chỉ một video ngang, không Shorts, không bản dọc", còn QUY_TRINH.md
+  và lệnh dựng định kỳ yêu cầu đúng 3 file. Claude dựng đủ 3 file; nếu theo BRIEF thì Muse chỉ cần
+  dùng ChimSe1958.mp4 cho cả ba nền tảng và bỏ qua 2 file dọc.
+- Audio giữ nguyên am_thanh.mp3 một mạch (không chèn khoảng lặng, PAUSE_PARA = 0), nền nhạc u ám rất nhỏ
+  (-28 dB, tự hạ khi đang đọc), 5 giây đầu có tiếng gõ kim loại dồn dập rồi nhỏ dần.
+- Khung đầu là SC01, câu hook hiện 4 giây đầu trên ảnh; công cụ dựng có mờ dần vào 0,5 giây đầu (không sửa _cong_cu).
+- Căn câu: 115 câu, 0 câu lệch, audio 418,5 s khớp bài đọc.
+
+TIÊU ĐỀ GỢI Ý
+- Bản đầy đủ (theo BRIEF): Cả nước gõ nồi đuổi chim, 2 triệu người đói
+  Phương án khuôn ngôi thứ hai: Sẽ ra sao nếu bạn là nông dân gõ nồi đuổi chim sẻ năm 1958?
+- Shorts_1: Sẽ ra sao nếu bạn gõ nồi đuổi chim sẻ… và 2 triệu người chết đói?
+Vai "bạn" là hư cấu – cần ghi rõ trong mô tả khi đăng (mô tả mẫu trong BRIEF đã có câu này).
+
+MỐC CHƯƠNG THEO AUDIO THẬT (thay cho mốc trong BRIEF)
+00:00 Cả nước gõ nồi đuổi chim
+00:39 Lệnh diệt bốn loài gây hại
+01:57 Phép tính sai: chim sẻ bắt sâu cho ruộng
+02:55 Sâu bọ tràn về
+03:46 Nghiên cứu 2025: 19,6% sụt sản lượng
+05:23 Năm 1960 chim sẻ được tha tội
+
+Lịch chung: video dài 20:00, Shorts_1 11:30. Muse lấy video trong ChimSe1958/video/ để đăng.
