@@ -1,0 +1,1 @@
+Sẵn sàng dựng LeVanThinh_BanMoi. Giải nén LeVanThinh_BanMoi_goi.zip trong thư mục này trước khi dựng. Một video ngang duy nhất.
