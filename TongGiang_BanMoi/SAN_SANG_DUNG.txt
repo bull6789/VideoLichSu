@@ -1,0 +1,1 @@
+Sẵn sàng dựng TongGiang_BanMoi. Giải nén TongGiang_BanMoi_goi.zip trong thư mục này trước khi dựng. Một video ngang duy nhất.
