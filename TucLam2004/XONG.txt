@@ -1,0 +1,35 @@
+XONG TucLam2004 — "Dân Móng Cái lội sông ném đá giữ bãi Tục Lãm"
+Dựng ngày 31/12/2026 (Claude, chạy định kỳ 9:54). Lịch đăng theo BRIEF: thứ Tư 06/01/2027 20:00.
+
+FILE TRONG video/
+- TucLam2004.mp4            ngang 1920x1080, 6:36 (395,7 s), 87,6 MB -> YouTube + Facebook (+ TikTok theo BRIEF)
+- TucLam2004_TikTok_Doc.mp4 dọc 1080x1920, 6:35 (395,5 s), 83,9 MB -> bản dọc trọn tập
+- TucLam2004_Shorts_1.mp4   dọc 1080x1920, 0:35 (34,7 s), 9,3 MB -> clip hook
+  Shorts_1: cắt 0:00 – hết câu "Chỉ có đá sông và người dân." (câu 0–8)
+  head: "TAY KHÔNG NÉM ĐÁ / CHẶN MÁY XÚC?"
+  TikTok_Doc head: "DÂN MÓNG CÁI NÉM ĐÁ / GIỮ BÃI TỤC LÃM"
+
+LƯU Ý VỀ FORMAT
+- BRIEF_DUNG.md ghi "MỘT video ngang duy nhất, không Shorts, không bản dọc", còn QUY_TRINH.md và lệnh dựng
+  định kỳ yêu cầu đúng 3 file. Claude dựng đủ 3 file (như ChimSe1958, NhoCotMoc); nếu theo BRIEF thì Muse chỉ
+  cần dùng TucLam2004.mp4 cho cả YouTube + Facebook + TikTok và bỏ qua 2 file dọc.
+- SAN_SANG_DUNG.txt đang chép nhầm nội dung của ChimSe1958 (ghi thứ Hai 04/01, SC01–SC18). Claude theo BRIEF:
+  17 ảnh SC01–SC17, đăng thứ Tư 06/01/2027.
+- Ảnh và âm thanh lấy từ TucLam2004_goi.zip, đã giải nén ra anh/, am_thanh.mp3, BiaNgang.jpg.
+- Audio giữ nguyên một mạch (PAUSE_PARA = 0), nền căng "nen_toi" rất nhỏ (-29 dB, tự hạ khi đang đọc),
+  không impact ở hook; vài hiệu ứng nhỏ -21 đến -23 dB (whoosh chuyển cảnh, tim đập ở "Bạn cũng lội xuống",
+  impact nhẹ ở câu chia 3/4–1/4, chuông kết). Không tiếng súng.
+- 17 cảnh đúng thứ tự trong 02_PROMPT_ANH.txt; 3 thẻ SC05, SC12, SC15 giữ nguyên chữ, thu nhỏ đặt phía trên
+  để phụ đề không đè, zoom rất chậm. Nhãn HƯ CẤU · VAI CỦA BẠN cho đoạn "bạn", SỬ THẬT + nguồn
+  "Tường thuật báo chí 2004" cho các câu "Theo tường thuật báo chí".
+- Khung đầu là SC01 với câu hook; công cụ dựng có mờ dần vào 0,5 giây đầu (không sửa _cong_cu).
+  Từ giây 0,5 hình đã sáng rõ.
+- Căn câu: 101 câu, 0 câu lệch, audio 393,2 s khớp bài đọc.
+
+TIÊU ĐỀ GỢI Ý
+- Bản đầy đủ (theo BRIEF): Dân Móng Cái lội sông ném đá giữ bãi Tục Lãm
+  Phương án ngôi thứ hai: Sẽ ra sao nếu bạn là người dân Móng Cái, thấy máy xúc đắp kè giữa sông Ka Long năm 2004?
+- Shorts_1: Sẽ ra sao nếu bạn chỉ có đá sông để chặn máy xúc giữa biên giới?
+Vai "bạn" là hư cấu – cần ghi rõ trong mô tả khi đăng.
+
+Lịch chung: video dài 20:00, Shorts_1 11:30. Muse lấy video trong TucLam2004/video/ để đăng.
