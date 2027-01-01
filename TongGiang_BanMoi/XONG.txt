@@ -1,0 +1,21 @@
+XONG – TongGiang_BanMoi (dựng 01/01/2027)
+
+Theo BRIEF_DUNG.md của tập: MỘT video ngang duy nhất, dùng chung YouTube + Facebook + TikTok.
+KHÔNG dựng Shorts/clip mồi, KHÔNG dựng bản dọc (brief ghi rõ; khác chuẩn 3 file chung).
+
+File trong video/:
+- TongGiang_BanMoi.mp4   ngang 1920x1080 · H.264 30fps · AAC 128k · 6:52 · 87,6 MB
+
+Tiêu đề (theo brief):
+- 108 người xuống núi, 27 người về: Tống Giang chiêu an
+Bìa: 03_BIA_NGANG.jpg, chữ CHIÊU AN LÀ BẪY (Muse làm).
+
+Ghi chú dựng:
+- Khung đầu sáng rõ (cổng thành, đoàn người), vào thẳng hook: chữ "108 NGƯỜI XUỐNG NÚI, 27 NGƯỜI VỀ / CHIÊU AN LÀ BẪY?" 4 giây đầu, không fade đen.
+- Âm thanh am_thanh.mp3 nguyên file một mạch (không chèn khoảng lặng), nền "chien" rất nhỏ -27 dB tự hạ khi đọc, 7 điểm nhấn nhỏ + impact hook.
+- 96 shot, 21 ảnh tái dùng + 7 bảng đồ họa (đổi cờ, hai cách hiểu chiêu an, các trận, 108/81/27, tiểu thuyết ≠ sử thật, bình luận, màn kết).
+- Nhãn: TIỂU THUYẾT · THỦY HỬ cho phần kể theo tiểu thuyết; SỬ THẬT cho đoạn 36 người, năm 1121 thua trận mới hàng.
+- Lập trường: trong tiểu thuyết chiêu an là bẫy, Tống Giang tin lầm; tách rõ sử thật.
+- Căn câu: 117 câu, tổng 409,1 giây khớp audio (1 câu ngắn "Không." lệch nhẹ, không ảnh hưởng).
+- Khai báo AI, không dành cho trẻ em khi đăng.
+- Slot thay thế dự kiến 03/01/2027 20:00.
