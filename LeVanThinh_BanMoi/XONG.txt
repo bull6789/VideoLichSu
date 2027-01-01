@@ -1,0 +1,20 @@
+XONG – LeVanThinh_BanMoi (dựng 01/01/2027)
+
+Theo BRIEF_DUNG.md của tập: MỘT video ngang duy nhất, dùng chung YouTube + Facebook + TikTok.
+KHÔNG dựng Shorts/clip mồi, KHÔNG dựng bản dọc (brief ghi rõ; khác chuẩn 3 file chung).
+
+File trong video/:
+- LeVanThinh_BanMoi.mp4   ngang 1920x1080 · H.264 30fps · AAC 128k · 7:14 · 87,7 MB
+
+Tiêu đề (theo brief):
+- 1 tấm lưới bắt Thái sư: Lê Văn Thịnh hóa hổ hay bị thanh trừng?
+Bìa: 03_BIA_NGANG.jpg, chữ HỔ LÀ THÁI SƯ (Muse làm).
+
+Ghi chú dựng:
+- Khung đầu sáng rõ, vào thẳng hook (chữ "1 TẤM LƯỚI BẮT THÁI SƯ / HÓA HỔ HAY BỊ THANH TRỪNG?" 4 giây đầu trên ảnh), không fade đen.
+- Âm thanh am_thanh.mp3 nguyên file một mạch (không chèn khoảng lặng), nền "nen_toi" rất nhỏ -27 dB tự hạ khi đọc, 8 điểm nhấn nhỏ.
+- 88 shot, 19 ảnh tái dùng + 7 bảng đồ họa (mốc thời gian, hai bộ sử, hai phiên bản, ba người, lập trường, bình luận, màn kết).
+- Nhãn: HƯ CẤU cho đoạn "bạn là Mục Thận"; SỬ THẬT cho Đại Việt sử lược / kết tội / đày Thao Giang; TRUYỀN THUYẾT cho đoạn "theo chuyện đời sau kể lại".
+- Căn câu: 116 câu, tổng 431,3 giây khớp audio.
+- Vai "bạn" (Mục Thận) có phần hư cấu – cần ghi rõ trong mô tả khi đăng. Khai báo AI, không dành cho trẻ em.
+- Slot thay thế dự kiến 02/01/2027 20:00.
