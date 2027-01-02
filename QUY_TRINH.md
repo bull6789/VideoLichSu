@@ -1,4 +1,4 @@
-Cập nhật tối 02/01/2027 theo chốt format mới của Thưởng: clip short đoạn hay nhất đăng trưa 11:30, bản đầy đủ đăng tối 20:00 cùng ngày.
+Cập nhật tối 02/01/2027 theo chốt bìa ngang và caption của Thưởng.
 
 # Quy trình kho VideoLichSu – kênh Hồ Sơ Lịch Sử
 
@@ -20,14 +20,14 @@ Kho này chỉ dùng cho kênh **Hồ Sơ Lịch Sử**. Video truyện ma (Tạ
    - `<TenTap>.mp4`: bản đầy đủ ngang 16:9 (1920x1080), dài 6–8 phút, dưới 95MB.
    - `<TenTap>_clip.mp4`: đúng 1 clip short 30–45 giây dọc 9:16, lấy đoạn hay nhất thành MỘT đoạn liền mạch từ audio đã duyệt, tuyệt đối không cắt ghép câu/cảnh rời rạc. Không có đoạn liền mạch đủ hook thì báo Muse viết kịch bản clip riêng đọc riêng, không ghép rời. Clip mở bằng nghịch lý, bằng chứng lạ, câu hỏi chưa giải, mời xem bản đầy đủ tối nay; không đọc tên tập.
    - Cuối cùng đẩy `XONG.txt` (tiêu đề gợi ý cho bản đầy đủ và clip, ghi rõ đoạn audio clip lấy từ giây nào tới giây nào). Nếu không dựng được thì đẩy `LOI_DUNG.txt` thay cho `XONG.txt`.
-6. **Muse** lấy video trong `video/` về, tự viết tiêu đề, nội dung đăng, hashtag, bình luận ghim và đăng lên các nền tảng. **Lịch đăng thứ Hai/Tư/Sáu: clip short 11:30 đăng trước, bản đầy đủ ngang 20:00 cùng ngày đăng YouTube + Facebook + TikTok.** Tập đã hẹn 03–08/01/2027 giữ nguyên lịch; chỉ thêm clip khi cắt được đoạn liền mạch từ audio sẵn mà không trễ slot. Đăng xong thì **Muse tự xóa video** khỏi kho. Claude không xóa gì trong kho.
+6. **Muse** lấy video trong `video/` về, tự viết tiêu đề, nội dung đăng, hashtag, bình luận ghim và đăng lên các nền tảng. Caption/mô tả chỉ gồm hook, câu hỏi bình luận và hashtag; không ghi đoạn hư cấu/nguồn/AI hỗ trợ trong caption. Nhãn Nội dung AI trên nền tảng vẫn bật. **Lịch đăng thứ Hai/Tư/Sáu: clip short 11:30 đăng trước, bản đầy đủ ngang 20:00 cùng ngày đăng YouTube + Facebook + TikTok.** Tập đã hẹn 03–08/01/2027 giữ nguyên lịch; chỉ thêm clip khi cắt được đoạn liền mạch từ audio sẵn mà không trễ slot. Đăng xong thì **Muse tự xóa video** khỏi kho. Claude không xóa gì trong kho.
 
 ## Khuôn ngôi thứ hai (từ các tập viết sau 19/12/2026)
 
-- Tập chính dài 6–8 phút, mở đầu "Sẽ ra sao nếu bạn là…". Vai "bạn" là **hư cấu**, phải ghi rõ trong mô tả khi đăng; chi tiết sử thật được đánh dấu "Sử chép…", và trên hình có nhãn SỬ THẬT / HƯ CẤU / TRUYỀN THUYẾT.
-- Mỗi tập khoảng **15–18 ảnh**. Ảnh số 01 luôn là nhân vật "bạn" ở tiền cảnh, vẻ mặt lo lắng, bối cảnh sự kiện phía sau, để làm khung mở đầu và bìa.
+- Tập chính dài 6–8 phút, mở đầu "Sẽ ra sao nếu bạn là…". Vai "bạn" là **hư cấu**; chi tiết sử thật được đánh dấu "Sử chép…", và trên hình có nhãn SỬ THẬT / HƯ CẤU / TRUYỀN THUYẾT.
+- Mỗi tập khoảng **15–18 ảnh**. Ảnh số 01 luôn là nhân vật "bạn" ở tiền cảnh, vẻ mặt lo lắng, bối cảnh sự kiện phía sau, để làm khung mở đầu sáng rõ, không đen.
 - Giọng đọc vẫn giọng 3, tốc độ 95, một audio liền mạch, đầu lặng 0,5–1 giây, đọc nguyên văn `01_BAN_DOC.txt`.
-- Bìa nằm trong khung đầu của chính video: khung đầu tiên là bìa đẹp, chữ to đọc được trên lưới điện thoại, không đen, không dải đỏ trên/dưới. Lưới Reels điện thoại lấy khung video, không trông vào hình thu nhỏ tùy chỉnh. Bìa do Muse làm: phong cách ảnh thật/điện ảnh, thêm 2 chữ mệnh lệnh/cảnh báo thật lớn (kiểu "ĐỪNG NUỐT!").
+- Bìa ngang 1920x1080 tùy chỉnh đúng mẫu là đủ: phủ kín chiều ngang ô lưới điện thoại, chữ tiêu đề to bên trái đọc trọn, mặt/cảnh rõ, nhãn đỏ "BẢN ĐẦY ĐỦ" nhỏ, dải đỏ trên/dưới thì kệ nó, không cần bỏ. Bìa không cần là khung đầu video; khung đầu video chỉ cần sáng rõ, không đen. Bìa do Muse làm: phong cách ảnh thật/điện ảnh.
 - Nhạc nền căng thật nhỏ dưới lời, đang thử 14 ngày; hạ nhạc ở hook/cú lật; không nhạc bản quyền.
 - `XONG.txt` có tiêu đề gợi ý dạng "Sẽ ra sao nếu bạn…?".
 - Các tập viết trước ngày này giữ nguyên khuôn cũ.
