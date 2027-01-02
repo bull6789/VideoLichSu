@@ -1,4 +1,4 @@
-Cập nhật 02/01/2027 theo chốt format duy nhất của Thưởng.
+Cập nhật tối 02/01/2027 theo chốt format mới của Thưởng: clip short đoạn hay nhất đăng trưa 11:30, bản đầy đủ đăng tối 20:00 cùng ngày.
 
 # Quy trình kho VideoLichSu – kênh Hồ Sơ Lịch Sử
 
@@ -16,10 +16,11 @@ Kho này chỉ dùng cho kênh **Hồ Sơ Lịch Sử**. Video truyện ma (Tạ
    - `anh/`: mọi ảnh, đặt tên đúng mã trong prompt (ví dụ `LB_01.jpg` … `LB_27.jpg`, `CHAR_*.jpg`). Khung 16:9, nên dùng cỡ 1920x1080, không có chữ.
    - `am_thanh.mp3`: giọng đọc trọn tập, giọng 3 tốc độ 95, một audio liền mạch, đầu lặng 0,5–1 giây.
    - **Đẩy cuối cùng** một file rỗng `SAN_SANG_DUNG.txt`, nghĩa là đã đủ ảnh và âm thanh, Claude có thể dựng.
-5. **Claude** tự kiểm tra kho 4 tiếng một lần, vào 1:54, 5:54, 9:54, 13:54, 17:54 và 21:54 (giờ Việt Nam). Muốn đăng 20:00 ngày đăng thì đẩy đủ đồ trước 17:50. Thấy tập nào có `SAN_SANG_DUNG.txt` mà chưa có `XONG.txt` thì dựng video và đẩy vào `<TenTap>/video/`, **đúng 1 file video duy nhất**:
-   - `<TenTap>.mp4`: video ngang duy nhất 16:9 (1920x1080), dài 6–8 phút, dưới 95MB. Không dựng Shorts, clip mồi 11:30 hay bản dọc trọn bộ/TikTok dọc.
-   - Cuối cùng đẩy `XONG.txt` (tiêu đề gợi ý cho video ngang duy nhất). Nếu không dựng được thì đẩy `LOI_DUNG.txt` thay cho `XONG.txt`.
-6. **Muse** lấy video trong `video/` về, tự viết tiêu đề, nội dung đăng, hashtag, bình luận ghim và đăng lên các nền tảng. **Lịch đăng: 20:00 thứ Hai/Tư/Sáu, cùng một video ngang đăng YouTube + Facebook + TikTok. Không đăng hằng ngày, không clip 11:30.** Đăng xong thì **Muse tự xóa video** khỏi kho. Claude không xóa gì trong kho.
+5. **Claude** tự kiểm tra kho 4 tiếng một lần, vào 1:54, 5:54, 9:54, 13:54, 17:54 và 21:54 (giờ Việt Nam). Muốn đăng 20:00 ngày đăng thì đẩy đủ đồ trước 17:50. Thấy tập nào có `SAN_SANG_DUNG.txt` mà chưa có `XONG.txt` thì dựng video và đẩy vào `<TenTap>/video/`, **2 file video**:
+   - `<TenTap>.mp4`: bản đầy đủ ngang 16:9 (1920x1080), dài 6–8 phút, dưới 95MB.
+   - `<TenTap>_clip.mp4`: đúng 1 clip short 30–45 giây dọc 9:16, lấy đoạn hay nhất thành MỘT đoạn liền mạch từ audio đã duyệt, tuyệt đối không cắt ghép câu/cảnh rời rạc. Không có đoạn liền mạch đủ hook thì báo Muse viết kịch bản clip riêng đọc riêng, không ghép rời. Clip mở bằng nghịch lý, bằng chứng lạ, câu hỏi chưa giải, mời xem bản đầy đủ tối nay; không đọc tên tập.
+   - Cuối cùng đẩy `XONG.txt` (tiêu đề gợi ý cho bản đầy đủ và clip, ghi rõ đoạn audio clip lấy từ giây nào tới giây nào). Nếu không dựng được thì đẩy `LOI_DUNG.txt` thay cho `XONG.txt`.
+6. **Muse** lấy video trong `video/` về, tự viết tiêu đề, nội dung đăng, hashtag, bình luận ghim và đăng lên các nền tảng. **Lịch đăng thứ Hai/Tư/Sáu: clip short 11:30 đăng trước, bản đầy đủ ngang 20:00 cùng ngày đăng YouTube + Facebook + TikTok.** Tập đã hẹn 03–08/01/2027 giữ nguyên lịch; chỉ thêm clip khi cắt được đoạn liền mạch từ audio sẵn mà không trễ slot. Đăng xong thì **Muse tự xóa video** khỏi kho. Claude không xóa gì trong kho.
 
 ## Khuôn ngôi thứ hai (từ các tập viết sau 19/12/2026)
 
