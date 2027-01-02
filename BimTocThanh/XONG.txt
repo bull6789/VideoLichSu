@@ -1,0 +1,17 @@
+XONG – BimTocThanh (dựng 02/01/2027)
+
+Format theo QUY_TRINH.md cập nhật 02/01/2027 và BRIEF_DUNG.md: MỘT video ngang duy nhất, không dựng Shorts / TikTok dọc.
+
+File:
+- video/BimTocThanh.mp4 – ngang 1920x1080, H.264 30 fps, AAC 128k, dài 7:05, 87,7 MB (dưới 95 MB). Dùng chung YouTube + Facebook + TikTok.
+
+Tiêu đề gợi ý (theo brief): Bím tóc đầy chấy, nửa năm không gội: Cắt là mất đầu
+Tiêu đề khuôn ngôi thứ hai: Sẽ ra sao nếu bạn phải chọn: giữ bím tóc hay giữ cái đầu? – Lệnh cạo đầu thời Thanh
+Bìa: 03_BIA_NGANG.jpg (trong gói zip) – cũng là khung đầu tiên của video (sáng rõ, không fade đen, không thẻ tiêu đề).
+
+Ghi chú dựng:
+- Căn câu: 102 câu, 0 câu lệch; giọng đọc 6:50, thêm 12,6 giây ngắt chuyển đoạn.
+- 63 shot: 2 ảnh cảnh (canh01, canh02) cắt nhiều khung + 10 thẻ chữ tự vẽ; nhãn HƯ CẤU · VAI CỦA BẠN / SỬ THẬT / LỜI ĐỒN.
+- Nền âm nen_toi -27 dB, tự hạ khi đang đọc; 8 điểm nhấn nhỏ.
+- Vai "bạn" là hư cấu – cần ghi rõ trong mô tả khi đăng. Khai báo nội dung AI, không dành cho trẻ em.
+- plan.py đi kèm trong thư mục tập.
